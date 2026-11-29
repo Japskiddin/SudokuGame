@@ -26,57 +26,59 @@ android {
     } else {
         ""
     }
-    val keystoreProperties: Properties? = if (keysRepo.isNotBlank()) {
-        val projectPropsFile = file("$keysRepo/google-play-publish.properties")
-        if (projectPropsFile.exists()) {
-            Properties().apply {
+    val keystoreProperties = Properties().apply {
+        if (keysRepo.isNotBlank()) {
+            val projectPropsFile = file("$keysRepo/google-play-publish.properties")
+            if (projectPropsFile.exists()) {
                 load(FileInputStream(projectPropsFile))
             }
-        } else {
-            null
         }
-    } else {
-        null
     }
     val secretProperties = Properties().apply {
-        if (keystoreProperties != null) {
-            setProperty(
-                "SIGNING_KEYSTORE_PATH",
-                file(keysRepo + keystoreProperties["RELEASE_STORE_FILE"]).path
-            )
-            setProperty(
-                "SIGNING_KEYSTORE_PASSWORD",
-                keystoreProperties["RELEASE_STORE_PASS"].toString()
-            )
-            setProperty("SIGNING_KEY_ALIAS", keystoreProperties["RELEASE_KEY_ALIAS"].toString())
-            setProperty("SIGNING_KEY_PASSWORD", keystoreProperties["RELEASE_KEY_PASS"].toString())
-        } else {
-            setProperty(
-                "SIGNING_KEYSTORE_PATH",
-                file("../keys/android-signing-keystore.jks").path
-            )
-            setProperty(
-                "SIGNING_KEYSTORE_PASSWORD",
-                System.getenv("SIGNING_KEYSTORE_PASSWORD").orEmpty()
-            )
-            setProperty("SIGNING_KEY_ALIAS", System.getenv("SIGNING_KEY_ALIAS").orEmpty())
-            setProperty("SIGNING_KEY_PASSWORD", System.getenv("SIGNING_KEY_PASSWORD").orEmpty())
+        when {
+            System.getenv("CI").toBoolean() -> {
+                setProperty("SIGNING_KEYSTORE_PATH", System.getenv("CM_KEYSTORE_PATH"))
+                setProperty("SIGNING_KEYSTORE_PASSWORD", System.getenv("CM_KEYSTORE_PASSWORD"))
+                setProperty("SIGNING_KEY_ALIAS", System.getenv("CM_KEY_ALIAS"))
+                setProperty("SIGNING_KEY_PASSWORD", System.getenv("CM_KEY_PASSWORD"))
+            }
+
+            keystoreProperties.isNotEmpty() -> {
+                setProperty(
+                    "SIGNING_KEYSTORE_PATH",
+                    file(keysRepo + keystoreProperties["RELEASE_STORE_FILE"]).path
+                )
+                setProperty(
+                    "SIGNING_KEYSTORE_PASSWORD",
+                    keystoreProperties["RELEASE_STORE_PASS"].toString()
+                )
+                setProperty("SIGNING_KEY_ALIAS", keystoreProperties["RELEASE_KEY_ALIAS"].toString())
+                setProperty("SIGNING_KEY_PASSWORD", keystoreProperties["RELEASE_KEY_PASS"].toString())
+            }
+
+            else -> {
+                setProperty(
+                    "SIGNING_KEYSTORE_PATH",
+                    file("../keys/android-signing-keystore.jks").path
+                )
+                setProperty(
+                    "SIGNING_KEYSTORE_PASSWORD",
+                    System.getenv("SIGNING_KEYSTORE_PASSWORD")
+                )
+                setProperty("SIGNING_KEY_ALIAS", System.getenv("SIGNING_KEY_ALIAS"))
+                setProperty("SIGNING_KEY_PASSWORD", System.getenv("SIGNING_KEY_PASSWORD"))
+            }
         }
     }
-    val signingStore = file(secretProperties["SIGNING_KEYSTORE_PATH"] as String)
-    if (signingStore.exists() && listOf("SIGNING_KEYSTORE_PASSWORD", "SIGNING_KEY_ALIAS", "SIGNING_KEY_PASSWORD")
-            .all { secretProperties.getProperty(it).isNotBlank() }
-    ) {
-        val releaseSigning = signingConfigs.create("release") {
-            storeFile = signingStore
-            keyAlias = secretProperties.getProperty("SIGNING_KEY_ALIAS")
-            storePassword = secretProperties.getProperty("SIGNING_KEYSTORE_PASSWORD")
-            keyPassword = secretProperties.getProperty("SIGNING_KEY_PASSWORD")
-        }
-        buildTypes {
-            release { signingConfig = releaseSigning }
-            debug { signingConfig = releaseSigning }
-        }
+    val releaseSigning = signingConfigs.create("release") {
+        storeFile = file(secretProperties["SIGNING_KEYSTORE_PATH"] as String)
+        keyAlias = secretProperties["SIGNING_KEY_ALIAS"] as String
+        storePassword = secretProperties["SIGNING_KEYSTORE_PASSWORD"] as String
+        keyPassword = secretProperties["SIGNING_KEY_PASSWORD"] as String
+    }
+    buildTypes {
+        release { signingConfig = releaseSigning }
+        debug { signingConfig = releaseSigning }
     }
 }
 
