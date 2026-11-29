@@ -71,7 +71,6 @@ android {
     }
     buildTypes {
         release { signingConfig = releaseSigning }
-        debug { signingConfig = releaseSigning }
     }
 }
 
