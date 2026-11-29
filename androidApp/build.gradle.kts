@@ -36,13 +36,6 @@ android {
     }
     val secretProperties = Properties().apply {
         when {
-            System.getenv("CI").toBoolean() -> {
-                setProperty("SIGNING_KEYSTORE_PATH", System.getenv("CM_KEYSTORE_PATH"))
-                setProperty("SIGNING_KEYSTORE_PASSWORD", System.getenv("CM_KEYSTORE_PASSWORD"))
-                setProperty("SIGNING_KEY_ALIAS", System.getenv("CM_KEY_ALIAS"))
-                setProperty("SIGNING_KEY_PASSWORD", System.getenv("CM_KEY_PASSWORD"))
-            }
-
             keystoreProperties.isNotEmpty() -> {
                 setProperty(
                     "SIGNING_KEYSTORE_PATH",
