@@ -24,10 +24,16 @@ jobs:
           cache-disabled: true
 
       - name: Detekt
+        env:
+          TRACER_PLUGIN_TOKEN: ${{ secrets.TRACER_PLUGIN_TOKEN }}
+          TRACER_APP_TOKEN: ${{ secrets.TRACER_APP_TOKEN }}
         shell: bash
         run: ./gradlew detekt
 
       - name: JVM tests and Android build
+        env:
+          TRACER_PLUGIN_TOKEN: ${{ secrets.TRACER_PLUGIN_TOKEN }}
+          TRACER_APP_TOKEN: ${{ secrets.TRACER_APP_TOKEN }}
         shell: bash
         run: ./gradlew jvmTest :androidApp:assembleDebug
 

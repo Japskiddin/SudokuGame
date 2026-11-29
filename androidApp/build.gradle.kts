@@ -104,11 +104,16 @@ dependencies {
 
 tracer {
     val localProperties = gradleLocalProperties(rootDir, providers)
-    create("defaultConfig") {
-        pluginToken = localProperties.getProperty("tracer-pluginToken")
-        appToken = localProperties.getProperty("tracer-appToken")
 
-        uploadMapping = true
+    create("defaultConfig") {
+        val plugin = providers.environmentVariable("TRACER_PLUGIN_TOKEN").orNull
+        val isLocalBuild = plugin.isNullOrEmpty()
+
+        pluginToken = plugin ?: localProperties.getProperty("tracer-pluginToken")
+        appToken = providers.environmentVariable("TRACER_APP_TOKEN").orNull
+            ?: localProperties.getProperty("tracer-appToken")
+
+        uploadMapping = isLocalBuild
         uploadNativeSymbols = false
     }
 }
