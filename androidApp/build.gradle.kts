@@ -1,5 +1,5 @@
 import com.android.build.gradle.internal.cxx.configure.gradleLocalProperties
-import java.util.Properties
+import java.util.*
 
 plugins {
     alias(libs.plugins.app.android.application)
@@ -50,9 +50,9 @@ android {
             val releaseKeyAlias = signingValue("RELEASE_KEY_ALIAS", "SIGNING_KEY_ALIAS")
             val releaseKeyPassword = signingValue("RELEASE_KEY_PASS", "SIGNING_KEY_PASSWORD")
 
-            if (releaseStorePath != null && !releaseStorePassword.isNullOrBlank() &&
+            val isSigningConfigExists = releaseStorePath != null && !releaseStorePassword.isNullOrBlank() &&
                 !releaseKeyAlias.isNullOrBlank() && !releaseKeyPassword.isNullOrBlank()
-            ) {
+            if (isSigningConfigExists) {
                 signingConfig = signingConfigs.create("release") {
                     storeFile = file(releaseStorePath)
                     storePassword = releaseStorePassword
