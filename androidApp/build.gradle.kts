@@ -1,6 +1,5 @@
 import com.android.build.gradle.internal.cxx.configure.gradleLocalProperties
-import java.io.FileInputStream
-import java.util.*
+import java.util.Properties
 
 plugins {
     alias(libs.plugins.app.android.application)
@@ -23,53 +22,43 @@ android {
 
     buildTypes {
         release {
-            val keysRepo: String = if (project.hasProperty("Keys.repo")) {
-                project.property("Keys.repo") as String
-            } else {
-                ""
-            }
+            val keysRepo = providers.gradleProperty("Keys.repo").orNull.orEmpty()
             val keystoreProperties = Properties().apply {
                 if (keysRepo.isNotBlank()) {
-                    val projectPropsFile = file("$keysRepo/google-play-publish.properties")
-                    if (projectPropsFile.exists()) {
-                        load(FileInputStream(projectPropsFile))
+                    val propertiesFile = file("$keysRepo/google-play-publish.properties")
+                    if (propertiesFile.isFile) {
+                        propertiesFile.inputStream().use { load(it) }
                     }
                 }
             }
-            val secretProperties = Properties().apply {
-                when {
-                    keystoreProperties.isNotEmpty() -> {
-                        setProperty(
-                            "SIGNING_KEYSTORE_PATH",
-                            file(keysRepo + keystoreProperties["RELEASE_STORE_FILE"]).path
-                        )
-                        setProperty(
-                            "SIGNING_KEYSTORE_PASSWORD",
-                            keystoreProperties["RELEASE_STORE_PASS"].toString()
-                        )
-                        setProperty("SIGNING_KEY_ALIAS", keystoreProperties["RELEASE_KEY_ALIAS"].toString())
-                        setProperty("SIGNING_KEY_PASSWORD", keystoreProperties["RELEASE_KEY_PASS"].toString())
-                    }
+            val useLocalKeystore = keystoreProperties.isNotEmpty()
+            fun signingValue(property: String, environmentVariable: String): String? =
+                if (useLocalKeystore) {
+                    keystoreProperties.getProperty(property)
+                } else {
+                    providers.environmentVariable(environmentVariable).orNull
+                }
 
-                    else -> {
-                        setProperty(
-                            "SIGNING_KEYSTORE_PATH",
-                            file("../keys/android-signing-keystore.jks").path
-                        )
-                        setProperty(
-                            "SIGNING_KEYSTORE_PASSWORD",
-                            System.getenv("SIGNING_KEYSTORE_PASSWORD")
-                        )
-                        setProperty("SIGNING_KEY_ALIAS", System.getenv("SIGNING_KEY_ALIAS"))
-                        setProperty("SIGNING_KEY_PASSWORD", System.getenv("SIGNING_KEY_PASSWORD"))
-                    }
-                }
+            val releaseStorePath = if (useLocalKeystore) {
+                keystoreProperties.getProperty("RELEASE_STORE_FILE")
+                    ?.takeIf { it.isNotBlank() }
+                    ?.let { keysRepo + it }
+            } else {
+                "../keys/android-signing-keystore.jks"
             }
-            signingConfig = signingConfigs.create("release") {
-                storeFile = file(secretProperties["SIGNING_KEYSTORE_PATH"] as String)
-                keyAlias = secretProperties["SIGNING_KEY_ALIAS"] as String
-                storePassword = secretProperties["SIGNING_KEYSTORE_PASSWORD"] as String
-                keyPassword = secretProperties["SIGNING_KEY_PASSWORD"] as String
+            val releaseStorePassword = signingValue("RELEASE_STORE_PASS", "SIGNING_KEYSTORE_PASSWORD")
+            val releaseKeyAlias = signingValue("RELEASE_KEY_ALIAS", "SIGNING_KEY_ALIAS")
+            val releaseKeyPassword = signingValue("RELEASE_KEY_PASS", "SIGNING_KEY_PASSWORD")
+
+            if (releaseStorePath != null && !releaseStorePassword.isNullOrBlank() &&
+                !releaseKeyAlias.isNullOrBlank() && !releaseKeyPassword.isNullOrBlank()
+            ) {
+                signingConfig = signingConfigs.create("release") {
+                    storeFile = file(releaseStorePath)
+                    storePassword = releaseStorePassword
+                    keyAlias = releaseKeyAlias
+                    keyPassword = releaseKeyPassword
+                }
             }
         }
     }
