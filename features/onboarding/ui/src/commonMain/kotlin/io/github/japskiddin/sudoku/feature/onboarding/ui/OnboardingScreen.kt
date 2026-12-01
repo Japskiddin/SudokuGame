@@ -42,7 +42,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.github.japskiddin.sudoku.core.designsystem.theme.SudokuTheme
 import io.github.japskiddin.sudoku.core.ui.component.GameButton
-import io.github.japskiddin.sudoku.core.ui.resources.app_name
 import io.github.japskiddin.sudoku.core.ui.utils.PreviewSudoku
 import io.github.japskiddin.sudoku.feature.onboarding.ui.resources.Res
 import io.github.japskiddin.sudoku.feature.onboarding.ui.resources.onboarding_finish
@@ -64,7 +63,6 @@ import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreUiRes
 
 private data class Slide(
     val illustration: DrawableResource,
@@ -128,17 +126,11 @@ public fun OnboardingScreen(
 
 @Composable
 private fun OnboardingHeader(enabled: Boolean, onSkip: () -> Unit) {
-    val brandColor = SudokuTheme.colors.gameButtonBackgroundPressed
     Row(
         modifier = Modifier.widthIn(max = 880.dp).fillMaxWidth().padding(horizontal = 24.dp),
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        horizontalArrangement = Arrangement.End,
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        BasicText(
-            text = stringResource(CoreUiRes.string.app_name),
-            modifier = Modifier.weight(1f),
-            style = SudokuTheme.typography.appBar.copy(color = brandColor),
-        )
         Box(
             modifier = Modifier.clip(RoundedCornerShape(8.dp))
                 .clickable(enabled = enabled, role = Role.Button, onClick = onSkip)
@@ -148,7 +140,7 @@ private fun OnboardingHeader(enabled: Boolean, onSkip: () -> Unit) {
         ) {
             BasicText(
                 text = stringResource(Res.string.onboarding_skip),
-                style = SudokuTheme.typography.info.copy(color = brandColor),
+                style = SudokuTheme.typography.info.copy(color = SudokuTheme.colors.onBackground),
             )
         }
     }
@@ -198,15 +190,18 @@ private fun SlideIllustration(slide: Slide, modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun SlideText(slide: Slide, alignment: TextAlign, modifier: Modifier = Modifier, compact: Boolean = false) {
-    val typography = SudokuTheme.typography
-    val colors = SudokuTheme.colors
+private fun SlideText(
+    slide: Slide,
+    alignment: TextAlign,
+    modifier: Modifier = Modifier,
+    compact: Boolean = false
+) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(10.dp)) {
         BasicText(
             text = stringResource(slide.title),
             modifier = Modifier.fillMaxWidth().semantics { heading() },
-            style = typography.appBar.copy(
-                color = colors.gameButtonBackgroundPressed,
+            style = SudokuTheme.typography.appBar.copy(
+                color = SudokuTheme.colors.onBackground,
                 fontSize = if (compact) 22.sp else 32.sp,
                 textAlign = alignment,
             ),
@@ -214,8 +209,8 @@ private fun SlideText(slide: Slide, alignment: TextAlign, modifier: Modifier = M
         BasicText(
             text = stringResource(slide.description),
             modifier = Modifier.fillMaxWidth(),
-            style = typography.dialog.copy(
-                color = colors.gameButtonBackgroundPressed,
+            style = SudokuTheme.typography.dialog.copy(
+                color = SudokuTheme.colors.onBackground,
                 lineHeight = 24.sp,
                 textAlign = alignment,
             ),
@@ -231,7 +226,7 @@ private fun OnboardingFooter(
     action: StringResource,
     onAdvance: () -> Unit,
 ) {
-    val color = SudokuTheme.colors.gameButtonBackgroundPressed
+    val color = SudokuTheme.colors.onBackground
     val pageDescription = stringResource(Res.string.onboarding_page, page + 1, slides.size)
 
     Column(
