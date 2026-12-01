@@ -1,5 +1,6 @@
 package io.github.japskiddin.sudoku.feature.onboarding.ui
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -18,9 +19,9 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.PagerState
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.verticalScroll
@@ -30,6 +31,9 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -38,6 +42,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -135,7 +140,7 @@ private fun OnboardingContent(
             OnboardingSlide(slides[index])
         }
         OnboardingFooter(
-            page = page,
+            pager = pager,
             saveFailed = saveFailed,
             enabled = !busy && !pager.isScrollInProgress,
             action = if (isLastPage) Res.string.onboarding_finish else Res.string.onboarding_next,
@@ -242,32 +247,20 @@ private fun SlideText(
 
 @Composable
 private fun OnboardingFooter(
-    page: Int,
+    pager: PagerState,
     saveFailed: Boolean,
     enabled: Boolean,
     action: StringResource,
     onAdvance: () -> Unit,
 ) {
     val color = SudokuTheme.colors.onBackground
-    val pageDescription = stringResource(Res.string.onboarding_page, page + 1, slides.size)
 
     Column(
         modifier = Modifier.widthIn(max = 468.dp).fillMaxWidth().padding(horizontal = 24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Row(
-            modifier = Modifier.clearAndSetSemantics { contentDescription = pageDescription },
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            repeat(slides.size) { index ->
-                val selected = index == page
-                Box(
-                    Modifier.width(if (selected) 24.dp else 8.dp).height(8.dp)
-                        .background(if (selected) color else color.copy(alpha = 0.3f), CircleShape),
-                )
-            }
-        }
+        OnboardingProgress(pager)
         if (saveFailed) {
             BasicText(
                 text = stringResource(Res.string.onboarding_save_failed),
@@ -279,6 +272,46 @@ private fun OnboardingFooter(
             text = stringResource(action),
             enabled = enabled,
             onClick = onAdvance,
+        )
+    }
+}
+
+@Composable
+private fun OnboardingProgress(pager: PagerState) {
+    val color = SudokuTheme.colors.onBackground
+    val lastPage = slides.lastIndex
+    val pageDescription = stringResource(Res.string.onboarding_page, pager.settledPage + 1, slides.size)
+    val dotDiameter = 8.dp
+    val activeWidth = 24.dp
+    val pageSpacing = 20.dp
+
+    Canvas(
+        Modifier.width(activeWidth + pageSpacing * lastPage).height(dotDiameter)
+            .clearAndSetSemantics { contentDescription = pageDescription },
+    ) {
+        val spacing = pageSpacing.toPx()
+        val capsuleWidth = activeWidth.toPx()
+        val radius = size.height / 2f
+        repeat(slides.size) { index ->
+            drawCircle(
+                color = color.copy(alpha = 0.3f),
+                radius = radius,
+                center = Offset(capsuleWidth / 2f + spacing * index, radius),
+            )
+        }
+
+        val page = (pager.currentPage + pager.currentPageOffsetFraction).coerceIn(0f, lastPage.toFloat())
+        val position = if (layoutDirection == LayoutDirection.Rtl) lastPage - page else page
+        val previous = position.toInt()
+        val fraction = position - previous
+        // The leading edge moves first, then the trailing edge catches up.
+        val left = spacing * (previous + (2f * fraction - 1f).coerceAtLeast(0f))
+        val right = spacing * (previous + (2f * fraction).coerceAtMost(1f)) + capsuleWidth
+        drawRoundRect(
+            color = color,
+            topLeft = Offset(left, 0f),
+            size = Size(right - left, size.height),
+            cornerRadius = CornerRadius(radius),
         )
     }
 }
