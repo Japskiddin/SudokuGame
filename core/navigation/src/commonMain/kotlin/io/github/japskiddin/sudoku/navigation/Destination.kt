@@ -16,6 +16,8 @@ public sealed class Destination(
         public operator fun invoke(): String = route
     }
 
+    public data object Onboarding : NoArgumentsDestination(DESTINATION_ONBOARDING)
+
     public data object Home : NoArgumentsDestination(DESTINATION_HOME)
 
     public data object Game : Destination(DESTINATION_GAME, KEY_BOARD_UID) {
@@ -29,6 +31,7 @@ public sealed class Destination(
     public data object History : NoArgumentsDestination(DESTINATION_HISTORY)
 
     public companion object {
+        private const val DESTINATION_ONBOARDING = "onboarding"
         private const val DESTINATION_HOME = "home"
         private const val DESTINATION_GAME = "game"
         private const val DESTINATION_SETTINGS = "settings"

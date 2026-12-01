@@ -58,6 +58,7 @@ include(
     ":features:about:ui",
     ":features:about:ui-logic",
     ":features:onboarding:ui",
+    ":features:onboarding:ui-logic",
     ":features:history:ui",
     ":features:history:ui-logic",
     ":features:history:domain",

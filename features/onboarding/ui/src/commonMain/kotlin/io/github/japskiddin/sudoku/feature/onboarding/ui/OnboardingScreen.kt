@@ -25,6 +25,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -40,9 +41,15 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.zacsweers.metrox.viewmodel.metroViewModel
 import io.github.japskiddin.sudoku.core.designsystem.theme.SudokuTheme
 import io.github.japskiddin.sudoku.core.ui.component.GameButton
+import io.github.japskiddin.sudoku.core.ui.component.Loading
+import io.github.japskiddin.sudoku.core.ui.resources.please_wait
 import io.github.japskiddin.sudoku.core.ui.utils.PreviewSudoku
+import io.github.japskiddin.sudoku.feature.onboarding.ui.logic.OnboardingViewModel
+import io.github.japskiddin.sudoku.feature.onboarding.ui.logic.OnboardingViewModel.UiState
 import io.github.japskiddin.sudoku.feature.onboarding.ui.resources.Res
 import io.github.japskiddin.sudoku.feature.onboarding.ui.resources.onboarding_finish
 import io.github.japskiddin.sudoku.feature.onboarding.ui.resources.onboarding_next
@@ -63,6 +70,7 @@ import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
+import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreRes
 
 private data class Slide(
     val illustration: DrawableResource,
@@ -85,6 +93,24 @@ private val slides = listOf(
 
 @Composable
 public fun OnboardingScreen(
+    modifier: Modifier = Modifier,
+    viewModel: OnboardingViewModel = metroViewModel(),
+) {
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
+    if (state == UiState.Loading) {
+        Loading(resId = CoreRes.string.please_wait, modifier = modifier.fillMaxSize())
+    } else {
+        OnboardingContent(
+            busy = state == UiState.Saving,
+            saveFailed = state == UiState.SaveFailed,
+            onFinish = viewModel::onFinish,
+            modifier = modifier,
+        )
+    }
+}
+
+@Composable
+private fun OnboardingContent(
     busy: Boolean,
     saveFailed: Boolean,
     onFinish: () -> Unit,
@@ -265,6 +291,6 @@ private fun OnboardingFooter(
 @Composable
 private fun OnboardingPreview() {
     SudokuTheme {
-        OnboardingScreen(busy = false, saveFailed = false, onFinish = {})
+        OnboardingContent(busy = false, saveFailed = false, onFinish = {})
     }
 }
