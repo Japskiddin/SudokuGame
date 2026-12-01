@@ -30,7 +30,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -79,7 +78,6 @@ private data class Slide(
 )
 
 private const val IllustrationAspectRatio = 5f / 3f
-private const val DarkSystemBarIconsLuminance = 0.179f
 
 private val slides = listOf(
     Slide(Res.drawable.onboarding_rules, Res.string.onboarding_rules_title, Res.string.onboarding_rules_description),
@@ -116,8 +114,6 @@ private fun OnboardingContent(
     onFinish: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val background = SudokuTheme.colors.background
-    OnboardingSystemBars(darkIcons = background.luminance() > DarkSystemBarIconsLuminance)
     val pager = rememberPagerState(pageCount = { slides.size })
     val scope = rememberCoroutineScope()
     val page = pager.currentPage
@@ -125,7 +121,7 @@ private fun OnboardingContent(
 
     Column(
         modifier = modifier.fillMaxSize()
-            .background(background)
+            .background(SudokuTheme.colors.background)
             .safeDrawingPadding()
             .padding(vertical = 12.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
