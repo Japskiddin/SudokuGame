@@ -21,6 +21,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -76,6 +77,8 @@ import io.github.japskiddin.sudoku.feature.game.ui.resources.Res
 import io.github.japskiddin.sudoku.feature.game.ui.resources.ic_game_menu
 import io.github.japskiddin.sudoku.feature.game.ui.utils.ToolAction
 import io.github.japskiddin.sudoku.feature.game.ui.utils.getSampleBoardForPreview
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreUiRes
@@ -97,6 +100,7 @@ private fun GameScreen(viewModel: GameViewModel) {
 
     GameScreenContent(
         state = state,
+        elapsedTime = viewModel.elapsedTime,
         onSelectBoardCell = { cell -> viewModel.onAction(UiAction.SelectBoardCell(cell)) },
         onInputCell = { value -> viewModel.onAction(UiAction.InputCell(value)) },
         onToolClick = { action ->
@@ -136,6 +140,7 @@ private fun GameScreen(viewModel: GameViewModel) {
 @Composable
 private fun GameScreenContent(
     state: UiState,
+    elapsedTime: StateFlow<Long>,
     onSelectBoardCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
     onToolClick: (ToolAction) -> Unit,
@@ -148,6 +153,7 @@ private fun GameScreenContent(
     when (state) {
         is UiState.Game -> Game(
             state = state,
+            elapsedTime = elapsedTime,
             onSelectCell = onSelectBoardCell,
             onInputCell = onInputCell,
             onToolClick = onToolClick,
@@ -181,6 +187,7 @@ private fun GameScreenContent(
 @Composable
 private fun Game(
     state: UiState.Game,
+    elapsedTime: StateFlow<Long>,
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
     onToolClick: (ToolAction) -> Unit,
@@ -209,6 +216,7 @@ private fun Game(
             LandscapeGame(
                 gameState = gameState,
                 preferencesState = preferencesState,
+                elapsedTime = elapsedTime,
                 maxWidth = maxWidth,
                 onSelectCell = onSelectCell,
                 onInputCell = onInputCell,
@@ -220,6 +228,7 @@ private fun Game(
             PortraitGame(
                 gameState = gameState,
                 preferencesState = preferencesState,
+                elapsedTime = elapsedTime,
                 maxHeight = maxHeight,
                 onSelectCell = onSelectCell,
                 onInputCell = onInputCell,
@@ -235,6 +244,7 @@ private fun Game(
 private fun LandscapeGame(
     gameState: GameUiState,
     preferencesState: PreferencesUiState,
+    elapsedTime: StateFlow<Long>,
     maxWidth: Dp,
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
@@ -274,7 +284,7 @@ private fun LandscapeGame(
                 difficulty = gameState.difficulty,
                 actions = gameState.actions,
                 mistakes = gameState.mistakes,
-                time = gameState.time,
+                elapsedTime = elapsedTime,
                 isShowTimer = preferencesState.isShowTimer,
                 isMistakesLimit = preferencesState.isMistakesLimit
             )
@@ -299,6 +309,7 @@ private fun LandscapeGame(
 private fun PortraitGame(
     gameState: GameUiState,
     preferencesState: PreferencesUiState,
+    elapsedTime: StateFlow<Long>,
     maxHeight: Dp,
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
@@ -321,7 +332,7 @@ private fun PortraitGame(
             difficulty = gameState.difficulty,
             actions = gameState.actions,
             mistakes = gameState.mistakes,
-            time = gameState.time,
+            elapsedTime = elapsedTime,
             isShowTimer = preferencesState.isShowTimer,
             isMistakesLimit = preferencesState.isMistakesLimit
         )
@@ -489,6 +500,7 @@ private fun GameContentPreview(
     SudokuTheme {
         GameScreenContent(
             state = state,
+            elapsedTime = remember { MutableStateFlow(0L) },
             onSelectBoardCell = {},
             onInputCell = { _ -> },
             onToolClick = {},
@@ -509,8 +521,7 @@ private class UiStateProvider : PreviewParameterProvider<UiState> {
         type = GameType.DEFAULT9X9,
         difficulty = GameDifficulty.INTERMEDIATE,
         actions = 0,
-        mistakes = 0,
-        time = 0L
+        mistakes = 0
     )
 
     override val values: Sequence<UiState>

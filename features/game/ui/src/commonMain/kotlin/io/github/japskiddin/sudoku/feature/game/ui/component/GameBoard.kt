@@ -38,9 +38,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.github.japskiddin.sudoku.core.designsystem.theme.SudokuTheme
 import io.github.japskiddin.sudoku.core.model.BoardCell
+import io.github.japskiddin.sudoku.core.model.BoardList
 import io.github.japskiddin.sudoku.core.model.BoardNote
 import io.github.japskiddin.sudoku.core.model.GameType
-import io.github.japskiddin.sudoku.core.model.ImmutableBoardList
 import io.github.japskiddin.sudoku.core.model.toImmutable
 import io.github.japskiddin.sudoku.core.ui.utils.BoardRadix
 import io.github.japskiddin.sudoku.core.ui.utils.BoardTextPaint
@@ -59,7 +59,7 @@ private const val MaxZoomRange = 3f
 @Suppress("LongMethod", "CyclomaticComplexMethod")
 @Composable
 internal fun GameBoard(
-    board: ImmutableBoardList,
+    board: BoardList,
     modifier: Modifier = Modifier,
     size: Int = board.size,
     selectedCell: BoardCell = BoardCell.Empty,
@@ -293,7 +293,7 @@ internal fun GameBoard(
 }
 
 private fun DrawScope.fillIdenticalCells(
-    board: ImmutableBoardList,
+    board: BoardList,
     size: Int,
     selectedCell: BoardCell,
     selectedCellColor: Color,
@@ -360,7 +360,7 @@ private fun DrawScope.drawSelectedCell(
 }
 
 private fun DrawScope.fillAllCellsWithBackground(
-    board: ImmutableBoardList,
+    board: BoardList,
     size: Int,
     cornerRadius: CornerRadius,
     cellColor: Color,
@@ -521,7 +521,7 @@ private fun DrawScope.drawRoundCellBackground(
 }
 
 private fun DrawScope.drawNumbers(
-    board: ImmutableBoardList,
+    board: BoardList,
     boardSize: Int,
     isErrorsHighlight: Boolean,
     errorNumberPaint: BoardTextPaint,

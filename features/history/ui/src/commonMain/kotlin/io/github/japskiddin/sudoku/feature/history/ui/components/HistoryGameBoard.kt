@@ -10,9 +10,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
@@ -68,17 +65,10 @@ internal fun HistoryGameBoard(
     ) {
         val maxWidth = constraints.maxWidth.toFloat()
 
-        val cellSize by remember(size) {
-            mutableFloatStateOf(maxWidth / size.toFloat())
-        }
-
-        val verticalInnerStrokeThickness by remember(size) {
-            mutableIntStateOf(floor(sqrt(size.toFloat())).toInt())
-        }
-
-        val horizontalInnerStrokeThickness by remember(size) {
-            mutableIntStateOf(ceil(sqrt(size.toFloat())).toInt())
-        }
+        val cellSize = maxWidth / size
+        val blockSize = sqrt(size.toFloat())
+        val verticalInnerStrokeThickness = floor(blockSize).toInt()
+        val horizontalInnerStrokeThickness = ceil(blockSize).toInt()
 
         val numberTextSizePx = with(LocalDensity.current) { numberTextSize.toPx() }
 
@@ -87,7 +77,7 @@ internal fun HistoryGameBoard(
         val innerStrokeWidthPx: Float = with(LocalDensity.current) { innerStrokeWidth.toPx() }
         val cornerRadius = CornerRadius(outerCornerRadiusPx, outerCornerRadiusPx)
 
-        val numberPaint = remember {
+        val numberPaint = remember(numberColor, numberTextSizePx) {
             BoardTextPaint(numberColor, numberTextSizePx)
         }
 

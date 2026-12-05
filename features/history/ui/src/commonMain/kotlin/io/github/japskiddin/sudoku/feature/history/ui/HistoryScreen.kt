@@ -19,11 +19,12 @@ import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsBottomHeight
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.mapSaver
@@ -119,6 +120,7 @@ private fun HistoryContent(
     history: ImmutableList<HistoryUI>,
     onBack: () -> Unit = {},
 ) {
+    val listState = rememberLazyListState()
     var filters by rememberSaveable(stateSaver = historyFiltersSaver) { mutableStateOf(HistoryFilters()) }
     val visibleHistory = remember(history, filters) { history.filter(filters::matches).toImmutableList() }
 
@@ -140,16 +142,20 @@ private fun HistoryContent(
 
         HistoryFilterBar(
             filters = filters,
-            onFiltersChange = { filters = it },
+            onFiltersChange = {
+                if (filters != it) {
+                    listState.requestScrollToItem(0)
+                    filters = it
+                }
+            },
         )
 
         if (visibleHistory.isNotEmpty()) {
-            key(filters) {
-                HistoryList(
-                    history = visibleHistory,
-                    modifier = Modifier.fillMaxWidth(),
-                )
-            }
+            HistoryList(
+                history = visibleHistory,
+                listState = listState,
+                modifier = Modifier.fillMaxWidth(),
+            )
         } else {
             val message = if (history.isEmpty()) {
                 CoreUiRes.string.history_placeholder
@@ -186,9 +192,11 @@ private fun EmptyHistory(
 @Composable
 private fun HistoryList(
     history: ImmutableList<HistoryUI>,
+    listState: LazyListState,
     modifier: Modifier = Modifier,
 ) {
     LazyColumn(
+        state = listState,
         modifier = if (isLandscape()) {
             modifier.displayCutoutPadding()
         } else {

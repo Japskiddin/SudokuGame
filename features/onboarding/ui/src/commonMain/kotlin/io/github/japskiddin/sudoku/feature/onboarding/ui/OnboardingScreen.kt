@@ -120,9 +120,6 @@ private fun OnboardingContent(
     modifier: Modifier = Modifier,
 ) {
     val pager = rememberPagerState(pageCount = { slides.size })
-    val scope = rememberCoroutineScope()
-    val page = pager.currentPage
-    val isLastPage = page == slides.lastIndex
 
     Column(
         modifier = modifier.fillMaxSize()
@@ -142,11 +139,8 @@ private fun OnboardingContent(
         OnboardingFooter(
             pager = pager,
             saveFailed = saveFailed,
-            enabled = !busy && !pager.isScrollInProgress,
-            action = if (isLastPage) Res.string.onboarding_finish else Res.string.onboarding_next,
-            onAdvance = {
-                if (isLastPage) onFinish() else scope.launch { pager.animateScrollToPage(page + 1) }
-            },
+            busy = busy,
+            onFinish = onFinish,
         )
     }
 }
@@ -249,9 +243,8 @@ private fun SlideText(
 private fun OnboardingFooter(
     pager: PagerState,
     saveFailed: Boolean,
-    enabled: Boolean,
-    action: StringResource,
-    onAdvance: () -> Unit,
+    busy: Boolean,
+    onFinish: () -> Unit,
 ) {
     val color = SudokuTheme.colors.onBackground
 
@@ -268,12 +261,27 @@ private fun OnboardingFooter(
                 style = SudokuTheme.typography.info.copy(color = color, textAlign = TextAlign.Center),
             )
         }
-        GameButton(
-            text = stringResource(action),
-            enabled = enabled,
-            onClick = onAdvance,
-        )
+        OnboardingAction(pager, busy, onFinish)
     }
+}
+
+@Composable
+private fun OnboardingAction(pager: PagerState, busy: Boolean, onFinish: () -> Unit) {
+    val scope = rememberCoroutineScope()
+    val isLastPage = pager.currentPage == slides.lastIndex
+    val action = if (isLastPage) Res.string.onboarding_finish else Res.string.onboarding_next
+    GameButton(
+        text = stringResource(action),
+        enabled = !busy && !pager.isScrollInProgress,
+        onClick = {
+            val page = pager.currentPage
+            if (page == slides.lastIndex) {
+                onFinish()
+            } else {
+                scope.launch { pager.animateScrollToPage(page + 1) }
+            }
+        },
+    )
 }
 
 @Composable

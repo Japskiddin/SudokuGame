@@ -48,6 +48,8 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -113,8 +115,19 @@ public class GameViewModel(
     private var isExiting = false
     private var boardUid: Long = -1L
 
+    public val elapsedTime: StateFlow<Long> = gameState
+        .map { it.time }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, gameState.value.time)
+
+    // The timer text observes elapsedTime. Results still use the final time from GameState.
+    private val screenGameState = gameState
+        .map { state ->
+            if (state.status == GameState.Status.PLAYING && state.time != 0L) state.copy(time = 0L) else state
+        }
+        .distinctUntilChanged()
+
     public val uiState: StateFlow<UiState> = combine(
-        gameState,
+        screenGameState,
         preferencesUiState
     ) { gameState, preferencesUiState ->
         when {
