@@ -26,7 +26,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.mapSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -76,16 +76,21 @@ import org.jetbrains.compose.resources.stringResource
 import kotlin.random.Random
 import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreUiRes
 
-private val historyFiltersSaver = listSaver<HistoryFilters, String>(
+private val historyFiltersSaver = mapSaver<HistoryFilters>(
     save = {
-        listOf(it.type?.name.orEmpty(), it.duration?.name.orEmpty(), it.difficulty?.name.orEmpty(), it.completed.toString())
+        mapOf(
+            "type" to it.type?.name,
+            "duration" to it.duration?.name,
+            "difficulty" to it.difficulty?.name,
+            "completed" to it.completed,
+        )
     },
-    restore = { (type, duration, difficulty, completed) ->
+    restore = { saved ->
         HistoryFilters(
-            type = GameType.entries.find { it.name == type },
-            duration = HistoryDuration.entries.find { it.name == duration },
-            difficulty = GameDifficulty.entries.find { it.name == difficulty },
-            completed = completed.toBooleanStrictOrNull(),
+            type = GameType.entries.find { it.name == saved["type"] },
+            duration = HistoryDuration.entries.find { it.name == saved["duration"] },
+            difficulty = GameDifficulty.entries.find { it.name == saved["difficulty"] },
+            completed = saved["completed"] as? Boolean,
         )
     },
 )
@@ -146,8 +151,13 @@ private fun HistoryContent(
                 )
             }
         } else {
+            val message = if (history.isEmpty()) {
+                CoreUiRes.string.history_placeholder
+            } else {
+                Res.string.history_no_matches
+            }
             EmptyHistory(
-                message = if (history.isEmpty()) CoreUiRes.string.history_placeholder else Res.string.history_no_matches,
+                message = message,
                 modifier = Modifier.fillMaxSize(),
             )
         }

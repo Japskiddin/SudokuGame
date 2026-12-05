@@ -51,8 +51,8 @@ import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_a
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_completed
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_difficulty
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_duration
-import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_duration_five_to_fourteen
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_duration_fifteen_or_more
+import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_duration_five_to_fourteen
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_duration_under_five
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_not_completed
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_size
