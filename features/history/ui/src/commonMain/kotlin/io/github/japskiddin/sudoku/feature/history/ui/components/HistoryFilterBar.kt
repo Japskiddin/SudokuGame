@@ -4,9 +4,11 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
@@ -15,7 +17,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
@@ -26,24 +31,36 @@ import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.positionInWindow
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntRect
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Popup
+import androidx.compose.ui.window.PopupPositionProvider
+import androidx.compose.ui.window.PopupProperties
 import io.github.japskiddin.sudoku.core.designsystem.theme.SudokuTheme
 import io.github.japskiddin.sudoku.core.designsystem.theme.ripple.ripple
 import io.github.japskiddin.sudoku.core.feature.utils.getName
 import io.github.japskiddin.sudoku.core.model.GameDifficulty
 import io.github.japskiddin.sudoku.core.model.GameType
-import io.github.japskiddin.sudoku.core.ui.component.GameDialog
 import io.github.japskiddin.sudoku.feature.history.ui.logic.HistoryDuration
 import io.github.japskiddin.sudoku.feature.history.ui.logic.HistoryFilters
 import io.github.japskiddin.sudoku.feature.history.ui.resources.Res
@@ -58,23 +75,26 @@ import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_n
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_size
 import io.github.japskiddin.sudoku.feature.history.ui.resources.history_filter_status
 import org.jetbrains.compose.resources.stringResource
+import kotlin.math.roundToInt
 
 private val boardTypes = GameType.entries - GameType.UNSPECIFIED
 private val difficulties = GameDifficulty.entries - GameDifficulty.UNSPECIFIED
 private val completionOptions = listOf(true, false)
+private val menuGap = 4.dp
 
 @Composable
 internal fun HistoryFilterBar(
     filters: HistoryFilters,
     onFiltersChange: (HistoryFilters) -> Unit,
 ) {
-    FlowRow(
+    Row(
         modifier = Modifier
             .fillMaxWidth()
             .windowInsetsPadding(WindowInsets.displayCutout.only(WindowInsetsSides.Horizontal))
-            .padding(start = 24.dp, end = 24.dp, bottom = 8.dp),
+            .padding(bottom = 8.dp)
+            .horizontalScroll(rememberScrollState())
+            .padding(horizontal = 24.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
-        verticalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         FilterChip(
             title = stringResource(Res.string.history_filter_size),
@@ -120,7 +140,41 @@ private fun <T : Any> FilterChip(
     optionLabel: @Composable (T) -> String,
 ) {
     var expanded by remember { mutableStateOf(false) }
-    val active = value != null
+    var anchorBottom by remember { mutableIntStateOf(0) }
+    Box(
+        modifier = Modifier.onGloballyPositioned {
+            anchorBottom = (it.positionInWindow().y + it.size.height).roundToInt()
+        },
+    ) {
+        Chip(
+            label = if (value == null) title else optionLabel(value),
+            title = title,
+            active = value != null,
+            onClick = { expanded = true },
+        )
+        if (expanded) {
+            FilterMenu(
+                anchorBottom = anchorBottom,
+                options = options,
+                value = value,
+                onDismiss = { expanded = false },
+                onSelect = {
+                    expanded = false
+                    onSelect(it)
+                },
+                optionLabel = optionLabel,
+            )
+        }
+    }
+}
+
+@Composable
+private fun Chip(
+    label: String,
+    title: String,
+    active: Boolean,
+    onClick: () -> Unit,
+) {
     val colors = SudokuTheme.colors
     val accent = colors.gameButtonBackgroundNormal
     val foreground = if (active) colors.onGameButton else accent
@@ -136,7 +190,7 @@ private fun <T : Any> FilterChip(
                 role = Role.Button,
                 interactionSource = null,
                 indication = ripple(color = foreground),
-                onClick = { expanded = true },
+                onClick = onClick,
             )
             .heightIn(min = 40.dp)
             .padding(horizontal = 12.dp, vertical = 6.dp),
@@ -144,7 +198,7 @@ private fun <T : Any> FilterChip(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         BasicText(
-            text = if (value == null) title else optionLabel(value),
+            text = label,
             style = SudokuTheme.typography.toolButton.copy(color = foreground),
         )
         Canvas(modifier = Modifier.size(width = 8.dp, height = 4.dp)) {
@@ -153,51 +207,55 @@ private fun <T : Any> FilterChip(
             drawLine(foreground, middle, Offset(size.width, 0f), strokeWidth = 1.5.dp.toPx())
         }
     }
-
-    GameDialog(showDialog = expanded, onDismiss = { expanded = false }) {
-        FilterOptions(
-            title = title,
-            options = options,
-            value = value,
-            onSelect = {
-                expanded = false
-                onSelect(it)
-            },
-            optionLabel = optionLabel,
-        )
-    }
 }
 
 @Composable
-private fun <T : Any> FilterOptions(
-    title: String,
+private fun <T : Any> FilterMenu(
+    anchorBottom: Int,
     options: List<T>,
     value: T?,
+    onDismiss: () -> Unit,
     onSelect: (T?) -> Unit,
     optionLabel: @Composable (T) -> String,
 ) {
-    Column(
-        modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).selectableGroup(),
+    val density = LocalDensity.current
+    val gap = with(density) { menuGap.roundToPx() }
+    val windowHeight = LocalWindowInfo.current.containerSize.height
+    val bottomInset = WindowInsets.safeDrawing.getBottom(density)
+    val maxHeight = with(density) {
+        (windowHeight - bottomInset - anchorBottom - gap).coerceAtLeast(0).toDp()
+    }
+    val shape = RoundedCornerShape(12.dp)
+
+    Popup(
+        popupPositionProvider = remember(gap) { BelowChipPositionProvider(gap) },
+        onDismissRequest = onDismiss,
+        properties = PopupProperties(focusable = true),
     ) {
-        BasicText(
-            text = title,
-            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
-            style = SudokuTheme.typography.dialog.copy(
-                color = SudokuTheme.colors.onDialog,
-                fontWeight = FontWeight.Bold,
-            ),
-        )
-        FilterOption(
-            label = stringResource(Res.string.history_filter_all),
-            selected = value == null,
-            onClick = { onSelect(null) },
-        )
-        options.forEach { option ->
+        Column(
+            modifier = Modifier
+                .widthIn(min = 128.dp, max = 260.dp)
+                .width(IntrinsicSize.Max)
+                .heightIn(max = maxHeight)
+                .shadow(8.dp, shape)
+                .clip(shape)
+                .background(SudokuTheme.colors.dialog)
+                .padding(4.dp)
+                .verticalScroll(rememberScrollState())
+                .selectableGroup(),
+        ) {
             FilterOption(
-                label = optionLabel(option),
-                selected = value == option,
-                onClick = { onSelect(option) },
+                label = stringResource(Res.string.history_filter_all),
+                selected = value == null,
+                onClick = { onSelect(null) },
             )
+            options.forEach { option ->
+                FilterOption(
+                    label = optionLabel(option),
+                    selected = value == option,
+                    onClick = { onSelect(option) },
+                )
+            }
         }
     }
 }
@@ -240,4 +298,20 @@ private fun HistoryDuration.labelResource() = when (this) {
     HistoryDuration.UNDER_FIVE_MINUTES -> Res.string.history_filter_duration_under_five
     HistoryDuration.FROM_FIVE_TO_FOURTEEN_MINUTES -> Res.string.history_filter_duration_five_to_fourteen
     HistoryDuration.FIFTEEN_MINUTES_OR_MORE -> Res.string.history_filter_duration_fifteen_or_more
+}
+
+private class BelowChipPositionProvider(private val gap: Int) : PopupPositionProvider {
+    override fun calculatePosition(
+        anchorBounds: IntRect,
+        windowSize: IntSize,
+        layoutDirection: LayoutDirection,
+        popupContentSize: IntSize,
+    ): IntOffset {
+        val start = when (layoutDirection) {
+            LayoutDirection.Ltr -> anchorBounds.left
+            LayoutDirection.Rtl -> anchorBounds.right - popupContentSize.width
+        }
+        val maxX = (windowSize.width - popupContentSize.width).coerceAtLeast(0)
+        return IntOffset(start.coerceIn(0, maxX), anchorBounds.bottom + gap)
+    }
 }
