@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Размер</string>
+    <string name="history_filter_duration">Время игры</string>
+    <string name="history_filter_difficulty">Сложность</string>
+    <string name="history_filter_status">Статус</string>
+    <string name="history_filter_all">Все</string>
+    <string name="history_filter_duration_under_five">Меньше 5 мин</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 мин</string>
+    <string name="history_filter_duration_fifteen_or_more">От 15 мин</string>
+    <string name="history_filter_completed">Пройдено</string>
+    <string name="history_filter_not_completed">Не пройдено</string>
+    <string name="history_no_matches">Нет игр, подходящих под выбранные фильтры</string>
+</resources>

@@ -23,6 +23,12 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
@@ -50,18 +56,39 @@ import io.github.japskiddin.sudoku.core.ui.resources.status
 import io.github.japskiddin.sudoku.core.ui.utils.PreviewSudoku
 import io.github.japskiddin.sudoku.core.ui.utils.isLandscape
 import io.github.japskiddin.sudoku.core.ui.utils.toFormattedTime
+import io.github.japskiddin.sudoku.feature.history.ui.components.HistoryFilterBar
 import io.github.japskiddin.sudoku.feature.history.ui.components.HistoryGameBoard
+import io.github.japskiddin.sudoku.feature.history.ui.logic.HistoryDuration
+import io.github.japskiddin.sudoku.feature.history.ui.logic.HistoryFilters
 import io.github.japskiddin.sudoku.feature.history.ui.logic.HistoryUI
 import io.github.japskiddin.sudoku.feature.history.ui.logic.HistoryViewModel
 import io.github.japskiddin.sudoku.feature.history.ui.logic.UiAction
+import io.github.japskiddin.sudoku.feature.history.ui.resources.Res
+import io.github.japskiddin.sudoku.feature.history.ui.resources.history_no_matches
 import io.github.japskiddin.sudoku.feature.history.ui.utils.cardBackground
 import io.github.japskiddin.sudoku.feature.history.ui.utils.toFormattedDate
 import io.github.japskiddin.sudoku.feature.history.ui.utils.toFormattedString
 import kotlinx.collections.immutable.ImmutableList
 import kotlinx.collections.immutable.persistentListOf
+import kotlinx.collections.immutable.toImmutableList
+import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
 import kotlin.random.Random
 import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreUiRes
+
+private val historyFiltersSaver = listSaver<HistoryFilters, String>(
+    save = {
+        listOf(it.type?.name.orEmpty(), it.duration?.name.orEmpty(), it.difficulty?.name.orEmpty(), it.completed.toString())
+    },
+    restore = { (type, duration, difficulty, completed) ->
+        HistoryFilters(
+            type = GameType.entries.find { it.name == type },
+            duration = HistoryDuration.entries.find { it.name == duration },
+            difficulty = GameDifficulty.entries.find { it.name == difficulty },
+            completed = completed.toBooleanStrictOrNull(),
+        )
+    },
+)
 
 @Composable
 public fun HistoryScreen() {
@@ -87,6 +114,9 @@ private fun HistoryContent(
     history: ImmutableList<HistoryUI>,
     onBack: () -> Unit = {},
 ) {
+    var filters by rememberSaveable(stateSaver = historyFiltersSaver) { mutableStateOf(HistoryFilters()) }
+    val visibleHistory = remember(history, filters) { history.filter(filters::matches).toImmutableList() }
+
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -103,19 +133,30 @@ private fun HistoryContent(
         )
         Spacer(modifier = Modifier.height(6.dp))
 
-        if (history.isNotEmpty()) {
-            HistoryList(
-                history = history,
-                modifier = Modifier.fillMaxWidth(),
-            )
+        HistoryFilterBar(
+            filters = filters,
+            onFiltersChange = { filters = it },
+        )
+
+        if (visibleHistory.isNotEmpty()) {
+            key(filters) {
+                HistoryList(
+                    history = visibleHistory,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
         } else {
-            EmptyHistory(modifier = Modifier.fillMaxSize())
+            EmptyHistory(
+                message = if (history.isEmpty()) CoreUiRes.string.history_placeholder else Res.string.history_no_matches,
+                modifier = Modifier.fillMaxSize(),
+            )
         }
     }
 }
 
 @Composable
 private fun EmptyHistory(
+    message: StringResource,
     modifier: Modifier = Modifier,
 ) {
     Box(
@@ -123,7 +164,7 @@ private fun EmptyHistory(
         contentAlignment = Alignment.Center
     ) {
         BasicText(
-            text = stringResource(resource = CoreUiRes.string.history_placeholder),
+            text = stringResource(resource = message),
             style = SudokuTheme.typography.panel.copy(
                 color = SudokuTheme.colors.onPrimary,
                 textAlign = TextAlign.Center,
