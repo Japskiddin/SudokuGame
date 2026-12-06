@@ -18,9 +18,9 @@ import io.github.japskiddin.sudoku.navigation.Destination
 
 @Composable
 public fun MainScreen(
+    modifier: Modifier = Modifier,
     onRateApp: (() -> Boolean)? = null,
     onShareApp: (() -> Unit)? = null,
-    modifier: Modifier = Modifier,
 ) {
     MainNavigation(onRateApp = onRateApp, onShareApp = onShareApp, modifier = modifier)
 }

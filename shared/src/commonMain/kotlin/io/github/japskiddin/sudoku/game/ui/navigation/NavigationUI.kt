@@ -56,8 +56,9 @@ internal fun NavigationEffect(
         navigationChannel.receiveAsFlow().collect { intent ->
             when (intent) {
                 is NavigationIntent.NavigateBack -> {
-                    if (intent.route != null) {
-                        navHostController.popBackStack(intent.route!!, intent.inclusive)
+                    val route = intent.route
+                    if (route != null) {
+                        navHostController.popBackStack(route, intent.inclusive)
                     } else {
                         navHostController.popBackStack()
                     }
