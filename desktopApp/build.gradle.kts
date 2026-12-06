@@ -8,7 +8,8 @@ plugins {
 dependencies {
     implementation(projects.shared)
     implementation(projects.core.common)
-    implementation(compose.desktop.currentOs)
+    implementation(libs.compose.ui)
+    implementation(libs.compose.foundation)
 }
 
 val appVersion = libs.versions.app.versionName.get()

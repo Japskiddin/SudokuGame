@@ -12,7 +12,8 @@ kotlin {
     }
     sourceSets {
         jvmTest.dependencies {
-            implementation(compose.desktop.currentOs)
+            implementation(libs.compose.ui)
+            implementation(libs.compose.foundation)
         }
         androidMain.dependencies {
             implementation(libs.androidx.navigation.compose)
