@@ -39,10 +39,9 @@ compose.desktop {
             )
             // DataStore's protobuf serializer uses sun.misc.Unsafe on the JVM.
             modules("jdk.unsupported")
-            val iconsDir = project.file("icons")
-            windows { iconFile.set(iconsDir.resolve("icon.ico")) }
-            macOS { iconFile.set(iconsDir.resolve("icon.icns")) }
-            linux { iconFile.set(iconsDir.resolve("icon.png")) }
+            windows { iconFile.set(layout.projectDirectory.file("icons/icon.ico")) }
+            macOS { iconFile.set(layout.projectDirectory.file("icons/icon.icns")) }
+            linux { iconFile.set(layout.projectDirectory.file("icons/icon.png")) }
         }
     }
 }
