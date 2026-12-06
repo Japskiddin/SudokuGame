@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Ukuran</string>
+    <string name="history_filter_duration">Waktu bermain</string>
+    <string name="history_filter_difficulty">Kesulitan</string>
+    <string name="history_filter_status">Statusnya</string>
+    <string name="history_filter_all">Semua</string>
+    <string name="history_filter_duration_under_five">Di bawah 5 menit</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 menit</string>
+    <string name="history_filter_duration_fifteen_or_more">15 menit atau lebih</string>
+    <string name="history_filter_completed">Selesai</string>
+    <string name="history_filter_not_completed">Belum selesai</string>
+    <string name="history_no_matches">Tidak ada game yang cocok dengan filter yang dipilih</string>
+</resources>

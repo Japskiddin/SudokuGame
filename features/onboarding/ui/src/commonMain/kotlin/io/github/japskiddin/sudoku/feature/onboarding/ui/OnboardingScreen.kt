@@ -169,11 +169,12 @@ private fun OnboardingHeader(enabled: Boolean, onSkip: () -> Unit) {
 
 @Composable
 private fun OnboardingSlide(slide: Slide) {
+    val scrollState = rememberScrollState()
     BoxWithConstraints(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         val viewportHeight = maxHeight
-        if (maxWidth > viewportHeight) {
+        if (maxWidth >= 520.dp && maxWidth >= viewportHeight) {
             Row(
-                modifier = Modifier.widthIn(max = 832.dp).fillMaxWidth().verticalScroll(rememberScrollState())
+                modifier = Modifier.widthIn(max = 832.dp).fillMaxWidth().verticalScroll(scrollState)
                     .padding(horizontal = 24.dp, vertical = 12.dp),
                 horizontalArrangement = Arrangement.spacedBy(24.dp),
                 verticalAlignment = Alignment.CenterVertically,
@@ -188,7 +189,7 @@ private fun OnboardingSlide(slide: Slide) {
             }
         } else {
             Column(
-                modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
+                modifier = Modifier.fillMaxWidth().verticalScroll(scrollState)
                     .heightIn(min = viewportHeight)
                     .padding(horizontal = 24.dp, vertical = 12.dp),
                 verticalArrangement = Arrangement.spacedBy(24.dp, Alignment.CenterVertically),

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Trouvez les numéros manquants</string>
+    <string name="onboarding_rules_description">Remplissez la grille de manière à ce que chaque rangée, colonne et case contienne chaque chiffre une fois.</string>
+    <string name="onboarding_notes_title">Essayez vos idées</string>
+    <string name="onboarding_notes_description">Utilisez Notes pour marquer les nombres possibles dans une cellule. Annulez un mouvement chaque fois que vous voulez en essayer un autre.</string>
+    <string name="onboarding_progress_title">Jouez à votre rythme</string>
+    <string name="onboarding_progress_description">Choisissez une taille de grille et une difficulté. Faites une pause quand vous le voulez et reprenez là où vous vous étiez arrêté.</string>
+    <string name="onboarding_skip">Passer</string>
+    <string name="onboarding_next">Suivant</string>
+    <string name="onboarding_finish">Jouer au Sudoku</string>
+    <string name="onboarding_page">Diapositive %1$d de %2$d</string>
+    <string name="onboarding_save_failed">Impossible d'enregistrer votre progression. Essayer de nouveau.</string>
+</resources>

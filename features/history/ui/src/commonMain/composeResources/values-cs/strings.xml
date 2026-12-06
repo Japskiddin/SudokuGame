@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Velikost</string>
+    <string name="history_filter_duration">Doba hraní</string>
+    <string name="history_filter_difficulty">Obtížnost</string>
+    <string name="history_filter_status">Stav</string>
+    <string name="history_filter_all">všechny</string>
+    <string name="history_filter_duration_under_five">Méně než 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min nebo více</string>
+    <string name="history_filter_completed">Dokončeno</string>
+    <string name="history_filter_not_completed">Nedokončeno</string>
+    <string name="history_no_matches">Zvoleným filtrům neodpovídají žádné hry</string>
+</resources>

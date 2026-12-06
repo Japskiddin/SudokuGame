@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Leia puuduvad arvud</string>
+    <string name="onboarding_rules_description">Täitke ruudustik nii, et iga rida, veerg ja kast sisaldaks iga numbrit ühe korra.</string>
+    <string name="onboarding_notes_title">Proovige oma ideid</string>
+    <string name="onboarding_notes_description">Kasutage märkmeid lahtri võimalike numbrite märkimiseks. Võtke liigutus tagasi, kui soovite proovida mõnda teist.</string>
+    <string name="onboarding_progress_title">Mängi omas tempos</string>
+    <string name="onboarding_progress_description">Valige ruudustiku suurus ja raskusaste. Tehke paus igal ajal ja jätkake sealt, kus pooleli jäite.</string>
+    <string name="onboarding_skip">Jäta vahele</string>
+    <string name="onboarding_next">Edasi</string>
+    <string name="onboarding_finish">Mängi sudokut</string>
+    <string name="onboarding_page">Libistage %1$d ja %2$d</string>
+    <string name="onboarding_save_failed">Teie edusamme ei õnnestunud salvestada. Proovi uuesti.</string>
+</resources>

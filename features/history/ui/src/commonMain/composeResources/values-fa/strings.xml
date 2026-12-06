@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">اندازه</string>
+    <string name="history_filter_duration">زمان بازی</string>
+    <string name="history_filter_difficulty">دشواری</string>
+    <string name="history_filter_status">وضعیت</string>
+    <string name="history_filter_all">همه</string>
+    <string name="history_filter_duration_under_five">زیر 5 دقیقه</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 دقیقه</string>
+    <string name="history_filter_duration_fifteen_or_more">15 دقیقه یا بیشتر</string>
+    <string name="history_filter_completed">تکمیل شد</string>
+    <string name="history_filter_not_completed">تکمیل نشده است</string>
+    <string name="history_no_matches">هیچ بازی با فیلترهای انتخاب شده مطابقت ندارد</string>
+</resources>

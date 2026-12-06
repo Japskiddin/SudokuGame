@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">விடுபட்ட எண்களைக் கண்டறியவும்</string>
+    <string name="onboarding_rules_description">ஒவ்வொரு வரிசையும், நெடுவரிசையும், பெட்டியும் ஒவ்வொரு எண்ணை ஒருமுறை கொண்டிருக்கும்படி கட்டத்தை நிரப்பவும்.</string>
+    <string name="onboarding_notes_title">உங்கள் யோசனைகளை முயற்சிக்கவும்</string>
+    <string name="onboarding_notes_description">கலத்தில் சாத்தியமான எண்களைக் குறிக்க குறிப்புகளைப் பயன்படுத்தவும். நீங்கள் வேறு ஒன்றை முயற்சிக்க விரும்பும் போதெல்லாம் ஒரு நகர்வை செயல்தவிர்க்கவும்.</string>
+    <string name="onboarding_progress_title">உங்கள் சொந்த வேகத்தில் விளையாடுங்கள்</string>
+    <string name="onboarding_progress_description">ஒரு கட்டத்தின் அளவு மற்றும் சிரமத்தைத் தேர்ந்தெடுக்கவும். நீங்கள் விரும்பும் போதெல்லாம் ஓய்வு எடுத்துவிட்டு, நீங்கள் விட்ட இடத்திலிருந்து மீண்டும் தொடரவும்.</string>
+    <string name="onboarding_skip">தவிர்க்கவும்</string>
+    <string name="onboarding_next">அடுத்து</string>
+    <string name="onboarding_finish">சுடோகு விளையாடு</string>
+    <string name="onboarding_page">%2$d இன் %1$d ஸ்லைடு</string>
+    <string name="onboarding_save_failed">உங்கள் முன்னேற்றத்தைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+</resources>

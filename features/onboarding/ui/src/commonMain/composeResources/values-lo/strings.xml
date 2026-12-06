@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ຊອກຫາຕົວເລກທີ່ຂາດຫາຍໄປ</string>
+    <string name="onboarding_rules_description">ຕື່ມຂໍ້ມູນໃສ່ຕາຕະລາງເພື່ອໃຫ້ແຕ່ລະແຖວ, ຖັນ, ແລະກ່ອງມີຕົວເລກແຕ່ລະຄັ້ງ.</string>
+    <string name="onboarding_notes_title">ລອງໃຊ້ຄວາມຄິດຂອງເຈົ້າ</string>
+    <string name="onboarding_notes_description">ໃຊ້ Notes ເພື່ອໝາຍຕົວເລກທີ່ເປັນໄປໄດ້ໃນຕາລາງ. ຍົກເລີກການເຄື່ອນໄຫວທຸກຄັ້ງທີ່ທ່ານຕ້ອງການລອງອັນອື່ນ.</string>
+    <string name="onboarding_progress_title">ຫຼິ້ນຢູ່ໃນຈັງຫວະຂອງທ່ານເອງ</string>
+    <string name="onboarding_progress_description">ເລືອກຂະຫນາດຕາຂ່າຍໄຟຟ້າ ແລະຄວາມຫຍຸ້ງຍາກ. ພັກຜ່ອນທຸກຄັ້ງທີ່ເຈົ້າມັກ ແລະສືບຕໍ່ຈາກບ່ອນທີ່ເຈົ້າອອກໄປ.</string>
+    <string name="onboarding_skip">ຂ້າມ</string>
+    <string name="onboarding_next">ຕໍ່ໄປ</string>
+    <string name="onboarding_finish">ຫຼິ້ນ Sudoku</string>
+    <string name="onboarding_page">ສະໄລ້ %1$d ຂອງ %2$d</string>
+    <string name="onboarding_save_failed">ບໍ່ສາມາດບັນທຶກຄວາມຄືບໜ້າຂອງທ່ານໄດ້. ລອງອີກຄັ້ງ.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">사이즈</string>
+    <string name="history_filter_duration">플레이 시간</string>
+    <string name="history_filter_difficulty">난이도</string>
+    <string name="history_filter_status">상태</string>
+    <string name="history_filter_all">모두</string>
+    <string name="history_filter_duration_under_five">5분 이내</string>
+    <string name="history_filter_duration_five_to_fourteen">5~14분</string>
+    <string name="history_filter_duration_fifteen_or_more">15분 이상</string>
+    <string name="history_filter_completed">완료</string>
+    <string name="history_filter_not_completed">완료되지 않음</string>
+    <string name="history_no_matches">선택한 필터와 일치하는 게임이 없습니다.</string>
+</resources>

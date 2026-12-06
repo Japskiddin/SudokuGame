@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ค้นหาตัวเลขที่หายไป</string>
+    <string name="onboarding_rules_description">กรอกตารางเพื่อให้แต่ละแถว คอลัมน์ และกล่องมีตัวเลขทุกตัวเพียงครั้งเดียว</string>
+    <string name="onboarding_notes_title">ลองใช้ความคิดของคุณ</string>
+    <string name="onboarding_notes_description">ใช้บันทึกเพื่อทำเครื่องหมายตัวเลขที่เป็นไปได้ในเซลล์ เลิกทำการเคลื่อนไหวทุกครั้งที่คุณต้องการลองการเคลื่อนไหวอื่น</string>
+    <string name="onboarding_progress_title">เล่นตามจังหวะของคุณเอง</string>
+    <string name="onboarding_progress_description">เลือกขนาดตารางและความยาก หยุดพักเมื่อใดก็ตามที่คุณต้องการและดำเนินการต่อจากจุดที่คุณค้างไว้</string>
+    <string name="onboarding_skip">ข้าม</string>
+    <string name="onboarding_next">ถัดไป</string>
+    <string name="onboarding_finish">เล่นซูโดกุ</string>
+    <string name="onboarding_page">เลื่อน %1$d ของ %2$d</string>
+    <string name="onboarding_save_failed">ไม่สามารถบันทึกความคืบหน้าของคุณได้ ลองอีกครั้ง</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Najděte chybějící čísla</string>
+    <string name="onboarding_rules_description">Vyplňte mřížku tak, aby každý řádek, sloupec a rámeček obsahoval každé číslo jednou.</string>
+    <string name="onboarding_notes_title">Vyzkoušejte své nápady</string>
+    <string name="onboarding_notes_description">Pomocí poznámek označte možná čísla v buňce. Vraťte zpět pohyb, kdykoli budete chtít zkusit jiný.</string>
+    <string name="onboarding_progress_title">Hrajte svým vlastním tempem</string>
+    <string name="onboarding_progress_description">Vyberte velikost mřížky a obtížnost. Udělejte si pauzu, kdykoli budete chtít, a pokračujte tam, kde jste přestali.</string>
+    <string name="onboarding_skip">Přeskočit</string>
+    <string name="onboarding_next">Další</string>
+    <string name="onboarding_finish">Hrajte sudoku</string>
+    <string name="onboarding_page">Snímek %1$d ze %2$d</string>
+    <string name="onboarding_save_failed">Nepodařilo se uložit váš postup. Zkuste to znovu.</string>
+</resources>

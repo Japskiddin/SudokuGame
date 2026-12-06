@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ابحث عن الأرقام المفقودة</string>
+    <string name="onboarding_rules_description">املأ الشبكة بحيث يحتوي كل صف وعمود ومربع على كل رقم مرة واحدة.</string>
+    <string name="onboarding_notes_title">جرب أفكارك</string>
+    <string name="onboarding_notes_description">استخدم الملاحظات لوضع علامة على الأرقام المحتملة في الخلية. قم بالتراجع عن إحدى الحركات عندما تريد تجربة خطوة مختلفة.</string>
+    <string name="onboarding_progress_title">العب بالسرعة التي تناسبك</string>
+    <string name="onboarding_progress_description">اختر حجم الشبكة وصعوبة. خذ قسطًا من الراحة وقتما تشاء واستأنف من حيث توقفت.</string>
+    <string name="onboarding_skip">تخطّي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_finish">العب سودوكو</string>
+    <string name="onboarding_page">الشريحة %1$d من %2$d</string>
+    <string name="onboarding_save_failed">لا يمكن حفظ تقدمك. حاول ثانية.</string>
+</resources>

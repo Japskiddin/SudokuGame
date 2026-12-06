@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">መጠን</string>
+    <string name="history_filter_duration">የጨዋታ ጊዜ</string>
+    <string name="history_filter_difficulty">አስቸጋሪነት</string>
+    <string name="history_filter_status">ሁኔታ</string>
+    <string name="history_filter_all">ሁሉም</string>
+    <string name="history_filter_duration_under_five">ከ 5 ደቂቃዎች በታች</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 ደቂቃ</string>
+    <string name="history_filter_duration_fifteen_or_more">15 ደቂቃ ወይም ከዚያ በላይ</string>
+    <string name="history_filter_completed">ተጠናቀቀ</string>
+    <string name="history_filter_not_completed">አልተጠናቀቀም</string>
+    <string name="history_no_matches">ከተመረጡት ማጣሪያዎች ጋር የሚዛመዱ ጨዋታዎች የሉም</string>
+</resources>

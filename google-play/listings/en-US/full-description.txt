@@ -1,0 +1,5 @@
+Take Sudoku with you and solve a different puzzle every time. Pick the grid size and difficulty that suit you.
+
+• Adjust the board size and difficulty to match how you like to play.
+• Choose which game details appear on screen.
+• Review past games in your history.

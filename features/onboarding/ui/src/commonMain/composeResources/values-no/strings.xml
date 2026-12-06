@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Finn de manglende tallene</string>
+    <string name="onboarding_rules_description">Fyll rutenettet slik at hver rad, kolonne og boks inneholder hvert tall én gang.</string>
+    <string name="onboarding_notes_title">Prøv ut ideene dine</string>
+    <string name="onboarding_notes_description">Bruk Notater til å merke mulige tall i en celle. Angre et trekk når du vil prøve en annen.</string>
+    <string name="onboarding_progress_title">Spill i ditt eget tempo</string>
+    <string name="onboarding_progress_description">Velg rutenettstørrelse og vanskelighetsgrad. Ta en pause når du vil, og fortsett der du slapp.</string>
+    <string name="onboarding_skip">Hopp over</string>
+    <string name="onboarding_next">Neste</string>
+    <string name="onboarding_finish">Spill Sudoku</string>
+    <string name="onboarding_page">Skyv %1$d av %2$d</string>
+    <string name="onboarding_save_failed">Kunne ikke lagre fremgangen din. Prøv igjen.</string>
+</resources>

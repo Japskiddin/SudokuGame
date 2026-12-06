@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Alusta mängu</string>
     <string name="settings">Seaded</string>
+    <string name="about">Teave rakenduse kohta</string>
+    <string name="about_description">Lahendage sudokut erinevatel suurustel ja raskusastmetel. Jätkake mängu sealt, kus pooleli jäite ja vaadake oma tulemused ajaloos üle.</string>
+    <string name="about_version">Versioon %1$s</string>
+    <string name="about_rate_app">Hinda rakendust</string>
+    <string name="about_share_app">Jagage rakendust</string>
+    <string name="about_store_unavailable">Google Play avamine nurjus.</string>
     <string name="history">Ajalugu</string>
     <string name="continue_game">Jätka</string>
     <string name="game_menu">Menüü</string>

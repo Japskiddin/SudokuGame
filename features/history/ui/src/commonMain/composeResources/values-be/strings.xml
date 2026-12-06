@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Памер</string>
+    <string name="history_filter_duration">Час гульні</string>
+    <string name="history_filter_difficulty">Цяжкасць</string>
+    <string name="history_filter_status">Стан</string>
+    <string name="history_filter_all">Усе</string>
+    <string name="history_filter_duration_under_five">Менш за 5 хв</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 хв</string>
+    <string name="history_filter_duration_fifteen_or_more">15 хвілін або больш</string>
+    <string name="history_filter_completed">Завершана</string>
+    <string name="history_filter_not_completed">Не завершана</string>
+    <string name="history_no_matches">Няма гульняў, якія адпавядаюць выбраным фільтрам</string>
+</resources>

@@ -1,0 +1,5 @@
+Võtke Sudoku endaga kaasa ja lahendage iga kord erinev mõistatus. Valige endale sobiv ruudustiku suurus ja raskusaste.
+
+• Reguleerige laua suurust ja raskusastet vastavalt sellele, kuidas teile meeldib mängida.
+• Valige, millised mängu üksikasjad kuvatakse ekraanil.
+• Vaadake oma ajaloo varasemaid mänge üle.

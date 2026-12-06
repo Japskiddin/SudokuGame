@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Tìm các số còn thiếu</string>
+    <string name="onboarding_rules_description">Điền vào lưới sao cho mỗi hàng, cột và hộp chứa mỗi số một lần.</string>
+    <string name="onboarding_notes_title">Hãy thử ý tưởng của bạn</string>
+    <string name="onboarding_notes_description">Sử dụng Ghi chú để đánh dấu các số có thể có trong một ô. Hoàn tác một động thái bất cứ khi nào bạn muốn thử một động thái khác.</string>
+    <string name="onboarding_progress_title">Chơi theo tốc độ của riêng bạn</string>
+    <string name="onboarding_progress_description">Chọn kích thước lưới và độ khó. Hãy nghỉ ngơi bất cứ khi nào bạn muốn và tiếp tục từ nơi bạn đã dừng lại.</string>
+    <string name="onboarding_skip">Bỏ qua</string>
+    <string name="onboarding_next">Tiếp theo</string>
+    <string name="onboarding_finish">Chơi Sudoku</string>
+    <string name="onboarding_page">Trượt %1$d của %2$d</string>
+    <string name="onboarding_save_failed">Không thể lưu tiến trình của bạn. Hãy thử lại.</string>
+</resources>

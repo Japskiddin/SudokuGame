@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Suurus</string>
+    <string name="history_filter_duration">Mänguaeg</string>
+    <string name="history_filter_difficulty">Raskus</string>
+    <string name="history_filter_status">Seisund</string>
+    <string name="history_filter_all">Kõik</string>
+    <string name="history_filter_duration_under_five">Alla 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min või rohkem</string>
+    <string name="history_filter_completed">Lõpetatud</string>
+    <string name="history_filter_not_completed">Lõpetamata</string>
+    <string name="history_no_matches">Valitud filtritele ei vasta ükski mäng</string>
+</resources>

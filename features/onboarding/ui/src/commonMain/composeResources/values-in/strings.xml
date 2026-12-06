@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Temukan nomor yang hilang</string>
+    <string name="onboarding_rules_description">Isilah grid sehingga setiap baris, kolom, dan kotak berisi setiap angka satu kali.</string>
+    <string name="onboarding_notes_title">Cobalah ide-ide Anda</string>
+    <string name="onboarding_notes_description">Gunakan Catatan untuk menandai kemungkinan nomor dalam sel. Batalkan suatu gerakan kapan pun Anda ingin mencoba gerakan lain.</string>
+    <string name="onboarding_progress_title">Mainkan sesuai kecepatan Anda sendiri</string>
+    <string name="onboarding_progress_description">Pilih ukuran dan tingkat kesulitan kotak. Beristirahatlah kapan pun Anda mau dan lanjutkan dari bagian terakhir yang Anda tinggalkan.</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_next">Selanjutnya</string>
+    <string name="onboarding_finish">Mainkan Sudoku</string>
+    <string name="onboarding_page">Geser %1$d dari %2$d</string>
+    <string name="onboarding_save_failed">Tidak dapat menyimpan kemajuan Anda. Coba lagi.</string>
+</resources>

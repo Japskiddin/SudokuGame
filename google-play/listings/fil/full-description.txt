@@ -1,0 +1,5 @@
+Dalhin ang Sudoku at lutasin ang ibang puzzle sa bawat oras. Piliin ang laki ng grid at kahirapan na nababagay sa iyo.
+
+• Ayusin ang laki ng board at kahirapan upang tumugma sa kung paano mo gustong maglaro.
+• Piliin kung aling mga detalye ng laro ang lalabas sa screen.
+• Suriin ang mga nakaraang laro sa iyong kasaysayan.

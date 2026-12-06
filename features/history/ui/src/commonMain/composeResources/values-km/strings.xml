@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">ទំហំ</string>
+    <string name="history_filter_duration">ពេលវេលាលេង</string>
+    <string name="history_filter_difficulty">ការលំបាក</string>
+    <string name="history_filter_status">ស្ថានភាព</string>
+    <string name="history_filter_all">ទាំងអស់។</string>
+    <string name="history_filter_duration_under_five">ក្រោម 5 នាទី។</string>
+    <string name="history_filter_duration_five_to_fourteen">៥–១៤ នាទី។</string>
+    <string name="history_filter_duration_fifteen_or_more">15 នាទី ឬច្រើនជាងនេះ។</string>
+    <string name="history_filter_completed">បានបញ្ចប់</string>
+    <string name="history_filter_not_completed">មិនបានបញ្ចប់</string>
+    <string name="history_no_matches">គ្មានហ្គេមដែលត្រូវគ្នានឹងតម្រងដែលបានជ្រើសរើសទេ។</string>
+</resources>

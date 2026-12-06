@@ -1,0 +1,5 @@
+Spel sudoku kvar som helst. Kvar runde byr på ei ny oppgåve. Vel storleik på brettet og vanskegrad slik du vil.
+
+• Tilpass storleiken på brettet og vanskegraden til måten du likar å spele på.
+• Vel kva informasjon om spelet som skal visast på skjermen.
+• Sjå tidlegare rundar i historikken.

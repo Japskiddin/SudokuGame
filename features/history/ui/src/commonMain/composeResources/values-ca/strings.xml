@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Talla</string>
+    <string name="history_filter_duration">Temps de joc</string>
+    <string name="history_filter_difficulty">Dificultat</string>
+    <string name="history_filter_status">Estat</string>
+    <string name="history_filter_all">Tots</string>
+    <string name="history_filter_duration_under_five">Menys de 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min o més</string>
+    <string name="history_filter_completed">Completat</string>
+    <string name="history_filter_not_completed">No completat</string>
+    <string name="history_no_matches">Cap joc coincideix amb els filtres seleccionats</string>
+</resources>

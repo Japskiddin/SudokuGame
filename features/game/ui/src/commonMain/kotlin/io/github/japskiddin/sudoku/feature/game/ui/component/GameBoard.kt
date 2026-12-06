@@ -118,8 +118,11 @@ internal fun GameBoard(
 
         val density = LocalDensity.current
 
-        val numberTextSizePx = with(density) { numberTextSize.toPx() }
-        val noteTextSizePx = with(density) { noteTextSize.toPx() }
+        val numberTextSizePx = minOf(with(density) { numberTextSize.toPx() }, cellSizePx * 0.72f)
+        val noteTextSizePx = minOf(
+            with(density) { noteTextSize.toPx() },
+            minOf(cellSizeDividerWidth, cellSizeDividerHeight) * 0.72f,
+        )
 
         val outerCornerRadiusPx = with(density) { outerCornerRadius.toPx() }
         val outerStrokeWidthPx = with(density) { outerStrokeWidth.toPx() }

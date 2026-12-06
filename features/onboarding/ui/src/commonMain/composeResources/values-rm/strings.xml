@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Chattà ils dumbers mancants</string>
+    <string name="onboarding_rules_description">Emplenescha il champ uschia che mintga lingia, mintga colonna e mintga bloc cuntegna mintga dumber ina suletta giada.</string>
+    <string name="onboarding_notes_title">Emprova tias ideas</string>
+    <string name="onboarding_notes_description">Dovra las notas per marcar ils dumbers pussaivels en ina cella. Revoca in moviment per empruvar in auter.</string>
+    <string name="onboarding_progress_title">Gioga en tes agen ritmus</string>
+    <string name="onboarding_progress_description">Tscherna la grondezza dal champ e la difficultad. Fa ina pausa cura che ti vuls e cuntinuescha là nua che ti has chalà.</string>
+    <string name="onboarding_skip">Siglir sur</string>
+    <string name="onboarding_next">Vinavant</string>
+    <string name="onboarding_finish">Giugar Sudoku</string>
+    <string name="onboarding_page">Folia %1$d da %2$d</string>
+    <string name="onboarding_save_failed">Impussibel da memorisar tes progress. Emprova anc ina giada.</string>
+</resources>

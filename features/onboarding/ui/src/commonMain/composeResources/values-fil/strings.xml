@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Hanapin ang mga nawawalang numero</string>
+    <string name="onboarding_rules_description">Punan ang grid upang ang bawat row, column, at box ay naglalaman ng bawat numero nang isang beses.</string>
+    <string name="onboarding_notes_title">Subukan ang iyong mga ideya</string>
+    <string name="onboarding_notes_description">Gamitin ang Mga Tala upang markahan ang mga posibleng numero sa isang cell. I-undo ang isang galaw sa tuwing gusto mong sumubok ng iba.</string>
+    <string name="onboarding_progress_title">Maglaro sa sarili mong bilis</string>
+    <string name="onboarding_progress_description">Pumili ng laki ng grid at kahirapan. Magpahinga kung kailan mo gusto at ipagpatuloy kung saan ka tumigil.</string>
+    <string name="onboarding_skip">Laktawan</string>
+    <string name="onboarding_next">Susunod</string>
+    <string name="onboarding_finish">Maglaro ng Sudoku</string>
+    <string name="onboarding_page">Slide %1$d ng %2$d</string>
+    <string name="onboarding_save_failed">Hindi ma-save ang iyong pag-unlad. Subukan muli.</string>
+</resources>

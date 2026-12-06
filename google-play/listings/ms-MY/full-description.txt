@@ -1,0 +1,5 @@
+Bawa Sudoku bersama anda dan selesaikan teka-teki yang berbeza setiap kali. Pilih saiz grid dan kesukaran yang sesuai dengan anda.
+
+• Laraskan saiz papan dan kesukaran untuk dipadankan dengan cara anda suka bermain.
+• Pilih butiran permainan yang muncul pada skrin.
+• Semak permainan lepas dalam sejarah anda.

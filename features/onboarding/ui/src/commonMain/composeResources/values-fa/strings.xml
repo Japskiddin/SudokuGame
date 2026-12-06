@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">اعداد گمشده را پیدا کنید</string>
+    <string name="onboarding_rules_description">شبکه را طوری پر کنید که هر سطر، ستون و کادر شامل هر عدد یک بار باشد.</string>
+    <string name="onboarding_notes_title">ایده های خود را امتحان کنید</string>
+    <string name="onboarding_notes_description">از Notes برای علامت گذاری اعداد ممکن در یک سلول استفاده کنید. هر زمان که می‌خواهید حرکت دیگری را امتحان کنید، یک حرکت را لغو کنید.</string>
+    <string name="onboarding_progress_title">با سرعت خود بازی کنید</string>
+    <string name="onboarding_progress_description">اندازه و سختی شبکه را انتخاب کنید. هر زمان که دوست داشتید استراحت کنید و از همان جایی که کار را رها کرده بودید ادامه دهید.</string>
+    <string name="onboarding_skip">پرش کنید</string>
+    <string name="onboarding_next">بعدی</string>
+    <string name="onboarding_finish">سودوکو بازی کنید</string>
+    <string name="onboarding_page">اسلاید %1$d از %2$d</string>
+    <string name="onboarding_save_failed">نتوانست پیشرفت شما را ذخیره کند. دوباره امتحان کنید.</string>
+</resources>

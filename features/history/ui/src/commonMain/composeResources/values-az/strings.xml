@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Size</string>
+    <string name="history_filter_duration">Play time</string>
+    <string name="history_filter_difficulty">Difficulty</string>
+    <string name="history_filter_status">Status</string>
+    <string name="history_filter_all">Hamısı</string>
+    <string name="history_filter_duration_under_five">Under 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 dəqiqə və ya daha çox</string>
+    <string name="history_filter_completed">Completed</string>
+    <string name="history_filter_not_completed">Tamamlanmamışdır</string>
+    <string name="history_no_matches">Seçilmiş filtrlərə uyğun oyun yoxdur</string>
+</resources>

@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Aloita peli</string>
     <string name="settings">Asetukset</string>
+    <string name="about">Tietoja sovelluksesta</string>
+    <string name="about_description">Ratkaise Sudoku-pulmia erikokoisilla ja vaikeusasteilla. Jatka peliäsi siitä, mihin jäit ja tarkista tulokset historiasta.</string>
+    <string name="about_version">Versio %1$s</string>
+    <string name="about_rate_app">Arvioi sovellus</string>
+    <string name="about_share_app">Jaa sovellus</string>
+    <string name="about_store_unavailable">Google Playta ei voitu avata.</string>
     <string name="history">Historia</string>
     <string name="continue_game">Jatkaa</string>
     <string name="game_menu">Valikko</string>

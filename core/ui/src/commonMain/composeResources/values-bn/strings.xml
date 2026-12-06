@@ -3,6 +3,12 @@
     <string name="app_name">সুডোকু</string>
     <string name="start_game">খেলা শুরু করুন</string>
     <string name="settings">সেটিংস</string>
+    <string name="about">অ্যাপ সম্পর্কে</string>
+    <string name="about_description">বিভিন্ন বোর্ডের আকার এবং অসুবিধা স্তরে সুডোকু পাজলগুলি সমাধান করুন। আপনার গেমটি যেখানে আপনি ছেড়েছিলেন সেখানে পুনরায় শুরু করুন এবং ইতিহাসে আপনার ফলাফল পর্যালোচনা করুন৷</string>
+    <string name="about_version">সংস্করণ %1$s</string>
+    <string name="about_rate_app">অ্যাপটিকে রেট দিন</string>
+    <string name="about_share_app">অ্যাপটি শেয়ার করুন</string>
+    <string name="about_store_unavailable">Google Play খুলতে পারেনি৷</string>
     <string name="history">ইতিহাস</string>
     <string name="continue_game">চালিয়ে যান</string>
     <string name="game_menu">মেনু</string>

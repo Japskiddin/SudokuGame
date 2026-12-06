@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Розмір</string>
+    <string name="history_filter_duration">Ігровий час</string>
+    <string name="history_filter_difficulty">Труднощі</string>
+    <string name="history_filter_status">Статус</string>
+    <string name="history_filter_all">все</string>
+    <string name="history_filter_duration_under_five">Менше 5 хв</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 хв</string>
+    <string name="history_filter_duration_fifteen_or_more">15 хв або більше</string>
+    <string name="history_filter_completed">Виконано</string>
+    <string name="history_filter_not_completed">Не завершено</string>
+    <string name="history_no_matches">Жодна гра не відповідає вибраним фільтрам</string>
+</resources>

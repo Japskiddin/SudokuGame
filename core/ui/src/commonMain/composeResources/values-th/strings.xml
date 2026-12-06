@@ -3,6 +3,12 @@
     <string name="app_name">ซูโดกุ</string>
     <string name="start_game">เริ่มเกม</string>
     <string name="settings">การตั้งค่า</string>
+    <string name="about">เกี่ยวกับแอป</string>
+    <string name="about_description">ไขปริศนา Sudoku บนกระดานขนาดต่างๆ และระดับความยาก เล่นเกมของคุณต่อจากจุดที่คุณค้างไว้และตรวจสอบผลลัพธ์ของคุณในประวัติ</string>
+    <string name="about_version">เวอร์ชัน %1$s</string>
+    <string name="about_rate_app">ให้คะแนนแอป</string>
+    <string name="about_share_app">แชร์แอป</string>
+    <string name="about_store_unavailable">ไม่สามารถเปิด Google Play ได้</string>
     <string name="history">ประวัติ</string>
     <string name="continue_game">ดำเนินการต่อ</string>
     <string name="game_menu">เมนู</string>

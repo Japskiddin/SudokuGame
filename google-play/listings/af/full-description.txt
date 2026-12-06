@@ -1,0 +1,5 @@
+Neem Sudoku saam en los elke keer 'n ander legkaart op. Kies die roostergrootte en moeilikheidsgraad wat jou pas.
+
+• Pas die bordgrootte en moeilikheidsgraad aan om te pas by hoe jy daarvan hou om te speel.
+• Kies watter speletjiebesonderhede op die skerm verskyn.
+• Hersien vorige speletjies in jou geskiedenis.

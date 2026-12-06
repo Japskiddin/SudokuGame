@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Dimensiunea</string>
+    <string name="history_filter_duration">Timp de joacă</string>
+    <string name="history_filter_difficulty">Dificultate</string>
+    <string name="history_filter_status">Stare</string>
+    <string name="history_filter_all">Toate</string>
+    <string name="history_filter_duration_under_five">Sub 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min sau mai mult</string>
+    <string name="history_filter_completed">Terminat</string>
+    <string name="history_filter_not_completed">Nefinalizat</string>
+    <string name="history_no_matches">Niciun joc nu se potrivește cu filtrele selectate</string>
+</resources>

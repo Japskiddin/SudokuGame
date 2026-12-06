@@ -1,0 +1,5 @@
+Merrni Sudoku me vete dhe zgjidhni një enigmë të ndryshme çdo herë. Zgjidhni madhësinë dhe vështirësinë e rrjetit që ju përshtatet.
+
+• Rregulloni madhësinë dhe vështirësinë e tabelës që të përputhet me mënyrën se si ju pëlqen të luani.
+• Zgjidhni detajet e lojës që shfaqen në ekran.
+• Rishikoni lojërat e kaluara në historinë tuaj.

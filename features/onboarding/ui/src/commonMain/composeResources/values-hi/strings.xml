@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">लुप्त संख्याएँ ज्ञात कीजिए</string>
+    <string name="onboarding_rules_description">ग्रिड भरें ताकि प्रत्येक पंक्ति, कॉलम और बॉक्स में प्रत्येक संख्या एक बार हो।</string>
+    <string name="onboarding_notes_title">अपने विचारों को आज़माएं</string>
+    <string name="onboarding_notes_description">सेल में संभावित संख्याओं को चिह्नित करने के लिए नोट्स का उपयोग करें। जब भी आप कोई भिन्न प्रयास करना चाहें तो उसे पूर्ववत कर दें।</string>
+    <string name="onboarding_progress_title">अपनी गति से खेलें</string>
+    <string name="onboarding_progress_description">ग्रिड का आकार और कठिनाई चुनें। जब भी आप चाहें एक ब्रेक लें और वहीं से शुरू करें जहां आपने छोड़ा था।</string>
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">अगला</string>
+    <string name="onboarding_finish">सुडोकू खेलें</string>
+    <string name="onboarding_page">%2$d की स्लाइड %1$d</string>
+    <string name="onboarding_save_failed">आपकी प्रगति सहेजी नहीं जा सकी. पुनः प्रयास करें।</string>
+</resources>

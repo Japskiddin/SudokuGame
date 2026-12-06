@@ -1,0 +1,5 @@
+Leve o Sudoku com você e resolva um quebra-cabeça diferente a cada vez. Escolha o tamanho da grade e a dificuldade que mais lhe convier.
+
+• Ajuste o tamanho e a dificuldade do tabuleiro de acordo com sua preferência de jogo.
+• Escolha quais detalhes do jogo aparecem na tela.
+• Revise os jogos anteriores do seu histórico.

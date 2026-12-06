@@ -16,10 +16,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -32,7 +29,6 @@ import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.github.japskiddin.sudoku.core.designsystem.theme.SudokuTheme
-import io.github.japskiddin.sudoku.core.ui.component.GameDialog
 import io.github.japskiddin.sudoku.core.ui.resources.tool_eraser
 import io.github.japskiddin.sudoku.core.ui.resources.tool_redo
 import io.github.japskiddin.sudoku.core.ui.resources.tool_reset
@@ -53,53 +49,25 @@ internal fun ToolPanel(
     showDescription: Boolean = true,
     onToolClick: (ToolAction) -> Unit
 ) {
-    var showResetDialog by rememberSaveable { mutableStateOf(false) }
-
-    GameDialog(
-        showDialog = showResetDialog,
-        onDismiss = { showResetDialog = false }
-    ) {
-        ResetDialogContent(
-            onDismiss = { showResetDialog = false },
-            onConfirm = {
-                showResetDialog = false
-                onToolClick(ToolAction.RESET)
-            }
-        )
-    }
-
-    ToolPanelContent(
-        modifier = modifier,
-        onShowDialog = { showResetDialog = true },
-        showDescription = showDescription,
-    ) { action ->
-        onToolClick(action)
-    }
-}
-
-@Composable
-private fun ToolPanelContent(
-    showDescription: Boolean,
-    onShowDialog: () -> Unit,
-    modifier: Modifier = Modifier,
-    onToolClick: (ToolAction) -> Unit
-) {
     Row(
         modifier = modifier.fillMaxWidth(),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.SpaceEvenly
     ) {
         ToolButton(
+            modifier = Modifier.weight(1f),
             text = stringResource(resource = CoreUiRes.string.tool_eraser),
             icon = painterResource(resource = Res.drawable.ic_tool_eraser),
             showDescription = showDescription,
         ) { onToolClick(ToolAction.ERASER) }
         ToolButton(
+            modifier = Modifier.weight(1f),
             text = stringResource(resource = CoreUiRes.string.tool_undo),
             icon = painterResource(resource = Res.drawable.ic_tool_undo),
             showDescription = showDescription,
         ) { onToolClick(ToolAction.UNDO) }
         ToolButton(
+            modifier = Modifier.weight(1f),
             text = stringResource(resource = CoreUiRes.string.tool_redo),
             icon = painterResource(resource = Res.drawable.ic_tool_redo),
             showDescription = showDescription,
@@ -109,10 +77,11 @@ private fun ToolPanelContent(
 //            icon = painterResource(resource = Res.drawable.ic_tool_note)
 //        ) { onToolClick(ToolAction.NOTE) }
         ToolButton(
+            modifier = Modifier.weight(1f),
             text = stringResource(resource = CoreUiRes.string.tool_reset),
             icon = painterResource(resource = Res.drawable.ic_tool_reset),
             showDescription = showDescription,
-        ) { onShowDialog() }
+        ) { onToolClick(ToolAction.RESET) }
     }
 }
 
@@ -144,7 +113,7 @@ private fun ToolButton(
                 indication = LocalIndication.current,
                 onClick = onClick,
             )
-            .padding(12.dp),
+            .padding(horizontal = 4.dp, vertical = 12.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Image(

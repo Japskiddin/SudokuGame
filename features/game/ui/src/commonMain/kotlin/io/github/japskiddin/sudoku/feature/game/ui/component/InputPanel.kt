@@ -5,6 +5,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -32,6 +33,7 @@ import io.github.japskiddin.sudoku.core.model.BoardList
 import io.github.japskiddin.sudoku.core.model.GameType
 import io.github.japskiddin.sudoku.feature.game.ui.utils.findGameTypeBySize
 import io.github.japskiddin.sudoku.feature.game.ui.utils.getSampleBoardForPreview
+import kotlin.math.ceil
 
 @Composable
 internal fun InputPanel(
@@ -41,29 +43,20 @@ internal fun InputPanel(
     gameType: GameType = findGameTypeBySize(board.size),
     onClick: (Int) -> Unit,
 ) {
-    if (gameType == GameType.DEFAULT12X12) {
-        Column(
-            modifier = modifier.fillMaxWidth(),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            InputPanelContentRow(
-                values = IntRange(start = 1, endInclusive = 6),
-                board = board,
-                showRemainingNumbers = showRemainingNumbers,
-            ) { value -> onClick(value) }
-            InputPanelContentRow(
-                values = IntRange(start = 7, endInclusive = 12),
-                board = board,
-                showRemainingNumbers = showRemainingNumbers,
-            ) { value -> onClick(value) }
+    BoxWithConstraints(modifier.fillMaxWidth()) {
+        val maxKeysPerRow = (maxWidth / 48.dp).toInt().coerceIn(1, gameType.size)
+        val rowCount = ceil(gameType.size.toFloat() / maxKeysPerRow).toInt()
+        val keysPerRow = ceil(gameType.size.toFloat() / rowCount).toInt()
+        Column {
+            (1..gameType.size).chunked(keysPerRow).forEach { values ->
+                InputPanelContentRow(
+                    values = values,
+                    board = board,
+                    showRemainingNumbers = showRemainingNumbers,
+                    onClick = onClick,
+                )
+            }
         }
-    } else {
-        InputPanelContentRow(
-            modifier = modifier,
-            values = IntRange(start = 1, endInclusive = gameType.size),
-            board = board,
-            showRemainingNumbers = showRemainingNumbers,
-        ) { value -> onClick(value) }
     }
 }
 
@@ -71,7 +64,7 @@ internal fun InputPanel(
 private fun InputPanelContentRow(
     board: BoardList,
     showRemainingNumbers: Boolean,
-    values: IntRange,
+    values: List<Int>,
     modifier: Modifier = Modifier,
     onClick: (Int) -> Unit,
 ) {

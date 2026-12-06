@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Indítsa el a játékot</string>
     <string name="settings">Beállítások elemre</string>
+    <string name="about">Az alkalmazásról</string>
+    <string name="about_description">Oldj meg Sudoku rejtvényeket különböző méretű és nehézségi szintű táblákon. Folytassa a játékot ott, ahol abbahagyta, és tekintse át eredményeit az Előzményekben.</string>
+    <string name="about_version">%1$s verzió</string>
+    <string name="about_rate_app">Értékelje az alkalmazást</string>
+    <string name="about_share_app">Ossza meg az alkalmazást</string>
+    <string name="about_store_unavailable">Nem sikerült megnyitni a Google Playt.</string>
     <string name="history">Történelem</string>
     <string name="continue_game">Folytatás</string>
     <string name="game_menu">Menü</string>

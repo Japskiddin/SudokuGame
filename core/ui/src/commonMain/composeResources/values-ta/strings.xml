@@ -3,6 +3,12 @@
     <string name="app_name">சுடோகு</string>
     <string name="start_game">விளையாட்டைத் தொடங்கு</string>
     <string name="settings">அமைப்புகள்</string>
+    <string name="about">பயன்பாட்டைப் பற்றி</string>
+    <string name="about_description">வெவ்வேறு பலகை அளவுகள் மற்றும் சிரம நிலைகளில் சுடோகு புதிர்களைத் தீர்க்கவும். உங்கள் விளையாட்டை நீங்கள் நிறுத்திய இடத்தில் மீண்டும் தொடங்கவும் மற்றும் வரலாற்றில் உங்கள் முடிவுகளை மதிப்பாய்வு செய்யவும்.</string>
+    <string name="about_version">பதிப்பு %1$s</string>
+    <string name="about_rate_app">பயன்பாட்டை மதிப்பிடவும்</string>
+    <string name="about_share_app">பயன்பாட்டைப் பகிரவும்</string>
+    <string name="about_store_unavailable">Google Play ஐ திறக்க முடியவில்லை.</string>
     <string name="history">வரலாறு</string>
     <string name="continue_game">தொடரவும்</string>
     <string name="game_menu">பட்டி</string>

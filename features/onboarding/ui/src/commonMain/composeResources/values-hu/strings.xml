@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Keresse meg a hiányzó számokat!</string>
+    <string name="onboarding_rules_description">Töltse ki a rácsot úgy, hogy minden sorban, oszlopban és dobozban minden szám egyszer szerepeljen.</string>
+    <string name="onboarding_notes_title">Próbálja ki ötleteit</string>
+    <string name="onboarding_notes_description">A Jegyzetek segítségével jelölje meg a lehetséges számokat egy cellában. Ha egy másikat szeretne kipróbálni, vonjon vissza egy mozdulatot.</string>
+    <string name="onboarding_progress_title">Játssz a saját tempódban</string>
+    <string name="onboarding_progress_description">Válassza ki a rács méretét és nehézségi fokát. Tartson egy kis szünetet, amikor csak akar, és folytassa onnan, ahol abbahagyta.</string>
+    <string name="onboarding_skip">Kihagyás</string>
+    <string name="onboarding_next">Következő</string>
+    <string name="onboarding_finish">Játssz Sudokut</string>
+    <string name="onboarding_page">A %2$d %1$d csúszdája</string>
+    <string name="onboarding_save_failed">Nem sikerült elmenteni az előrehaladást. Próbáld újra.</string>
+</resources>

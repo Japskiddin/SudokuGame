@@ -1,0 +1,5 @@
+Tag Sudoku med dig og løs et andet puslespil hver gang. Vælg den gitterstørrelse og sværhedsgrad, der passer til dig.
+
+• Juster brættets størrelse og sværhedsgrad, så det passer til, hvordan du kan lide at spille.
+• Vælg, hvilke spildetaljer der skal vises på skærmen.
+• Gennemgå tidligere spil i din historie.

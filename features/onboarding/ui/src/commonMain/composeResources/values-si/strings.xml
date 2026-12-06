@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">නැතිවූ අංක සොයන්න</string>
+    <string name="onboarding_rules_description">සෑම පේළියකම, තීරුවකම සහ පෙට්ටියකම සෑම අංකයක්ම එක් වරක් අඩංගු වන පරිදි ජාලකය පුරවන්න.</string>
+    <string name="onboarding_notes_title">ඔබේ අදහස් උත්සාහ කරන්න</string>
+    <string name="onboarding_notes_description">කොටුවක ඇති හැකි සංඛ්‍යා සලකුණු කිරීමට සටහන් භාවිතා කරන්න. ඔබට වෙනත් එකක් උත්සාහ කිරීමට අවශ්‍ය විටක පියවරක් අස් කරන්න.</string>
+    <string name="onboarding_progress_title">ඔබේම වේගයකින් ක්‍රීඩා කරන්න</string>
+    <string name="onboarding_progress_description">ජාලක ප්‍රමාණය සහ දුෂ්කරතාව තෝරන්න. ඔබ කැමති ඕනෑම අවස්ථාවක විවේකයක් ගෙන ඔබ නතර කළ තැනින් නැවත ආරම්භ කරන්න.</string>
+    <string name="onboarding_skip">මඟ හරින්න</string>
+    <string name="onboarding_next">ඊළඟට</string>
+    <string name="onboarding_finish">සුදෝකු සෙල්ලම් කරන්න</string>
+    <string name="onboarding_page">%2$d හි %1$d ස්ලයිඩය</string>
+    <string name="onboarding_save_failed">ඔබේ ප්‍රගතිය සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Find de manglende tal</string>
+    <string name="onboarding_rules_description">Udfyld gitteret, så hver række, kolonne og boks indeholder hvert tal én gang.</string>
+    <string name="onboarding_notes_title">Prøv dine ideer</string>
+    <string name="onboarding_notes_description">Brug Noter til at markere mulige tal i en celle. Fortryd et træk, når du vil prøve en anden.</string>
+    <string name="onboarding_progress_title">Spil i dit eget tempo</string>
+    <string name="onboarding_progress_description">Vælg en gitterstørrelse og sværhedsgrad. Tag en pause, når du vil, og fortsæt fra det sted, hvor du slap.</string>
+    <string name="onboarding_skip">Spring over</string>
+    <string name="onboarding_next">Næste</string>
+    <string name="onboarding_finish">Spil Sudoku</string>
+    <string name="onboarding_page">Skub %1$d af %2$d</string>
+    <string name="onboarding_save_failed">Kunne ikke gemme dine fremskridt. Prøv igen.</string>
+</resources>

@@ -1,0 +1,5 @@
+Ota Sudoku mukaasi ja ratkaise joka kerta erilainen pulma. Valitse sinulle sopiva ruudukon koko ja vaikeusaste.
+
+• Säädä laudan koko ja vaikeusaste vastaamaan sitä, miten haluat pelata.
+• Valitse, mitkä pelin tiedot näkyvät näytöllä.
+• Tarkista historiasi menneet pelit.

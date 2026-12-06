@@ -1,0 +1,5 @@
+Eraman sudokua zurekin eta konpondu puzzle ezberdin bat aldi bakoitzean. Aukeratu egokitzen zaizun sarearen tamaina eta zailtasuna.
+
+• Doitu taularen tamaina eta zailtasuna jolastea gustatzen zaizunarekin bat etor dadin.
+• Aukeratu pantailan agertzen diren jokoaren xehetasunak.
+• Berrikusi iraganeko partidak zure historian.

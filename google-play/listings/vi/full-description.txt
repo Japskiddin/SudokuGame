@@ -1,0 +1,5 @@
+Hãy mang Sudoku theo bên mình và mỗi lần giải một câu đố khác nhau. Chọn kích thước lưới và độ khó phù hợp với bạn.
+
+• Điều chỉnh kích thước bàn cờ và độ khó để phù hợp với cách bạn muốn chơi.
+• Chọn chi tiết trò chơi xuất hiện trên màn hình.
+• Xem lại các trò chơi trong lịch sử của bạn.

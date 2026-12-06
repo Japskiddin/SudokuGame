@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">سائز</string>
+    <string name="history_filter_duration">کھیلنے کا وقت</string>
+    <string name="history_filter_difficulty">مشکل</string>
+    <string name="history_filter_status">حیثیت</string>
+    <string name="history_filter_all">سب</string>
+    <string name="history_filter_duration_under_five">5 منٹ سے کم</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 منٹ</string>
+    <string name="history_filter_duration_fifteen_or_more">15 منٹ یا اس سے زیادہ</string>
+    <string name="history_filter_completed">مکمل</string>
+    <string name="history_filter_not_completed">مکمل نہیں ہوا۔</string>
+    <string name="history_no_matches">کوئی گیمز منتخب فلٹرز سے مماثل نہیں ہیں۔</string>
+</resources>

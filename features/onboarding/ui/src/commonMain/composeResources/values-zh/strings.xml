@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">找到缺失的数字</string>
+    <string name="onboarding_rules_description">填充网格，使每一行、每一列和每个方框都包含一次每个数字。</string>
+    <string name="onboarding_notes_title">尝试你的想法</string>
+    <string name="onboarding_notes_description">使用注释标记单元格中可能的数字。每当您想尝试不同的动作时，请撤消某个动作。</string>
+    <string name="onboarding_progress_title">按照自己的节奏玩</string>
+    <string name="onboarding_progress_description">选择网格大小和难度。您可以随时休息一下，然后从上次中断的地方继续。</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_next">下一个</string>
+    <string name="onboarding_finish">玩数独</string>
+    <string name="onboarding_page">%2$d的幻灯片%1$d</string>
+    <string name="onboarding_save_failed">无法保存您的进度。再试一次。</string>
+</resources>

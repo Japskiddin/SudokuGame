@@ -1,0 +1,5 @@
+Taktu Sudoku með þér og leystu mismunandi þraut í hvert skipti. Veldu ristastærð og erfiðleika sem henta þér.
+
+• Stilltu borðstærð og erfiðleika til að passa við hvernig þér líkar að spila.
+• Veldu hvaða leikjaupplýsingar birtast á skjánum.
+• Skoðaðu fyrri leiki í sögunni þinni.

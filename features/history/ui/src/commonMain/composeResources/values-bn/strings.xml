@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">আকার</string>
+    <string name="history_filter_duration">খেলার সময়</string>
+    <string name="history_filter_difficulty">অসুবিধা</string>
+    <string name="history_filter_status">অবস্থা</string>
+    <string name="history_filter_all">সব</string>
+    <string name="history_filter_duration_under_five">5 মিনিটের নিচে</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 মিনিট</string>
+    <string name="history_filter_duration_fifteen_or_more">15 মিনিট বা তার বেশি</string>
+    <string name="history_filter_completed">সম্পূর্ণ</string>
+    <string name="history_filter_not_completed">সম্পূর্ণ হয়নি</string>
+    <string name="history_no_matches">নির্বাচিত ফিল্টারগুলির সাথে কোনো গেম মেলে না৷</string>
+</resources>

@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Legacy Indonesian locale code used by Android. Keep in sync with values-id. -->
 <resources>
     <string name="app_name">Sudoku</string>
     <string name="start_game">Mulai permainan</string>
     <string name="settings">Pengaturan</string>
+    <string name="about">Tentang aplikasi</string>
+    <string name="about_description">Pecahkan teka-teki Sudoku pada berbagai ukuran papan dan tingkat kesulitan. Lanjutkan permainan Anda dari bagian terakhir yang Anda tinggalkan dan tinjau hasil Anda di Riwayat.</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_rate_app">Nilai aplikasinya</string>
+    <string name="about_share_app">Bagikan aplikasinya</string>
+    <string name="about_store_unavailable">Tidak dapat membuka Google Play.</string>
     <string name="history">Riwayat</string>
     <string name="continue_game">Lanjutkan</string>
     <string name="game_menu">Menu</string>

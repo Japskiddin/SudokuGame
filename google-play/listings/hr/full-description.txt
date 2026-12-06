@@ -1,0 +1,5 @@
+Ponesite Sudoku sa sobom i svaki put riješite drugu zagonetku. Odaberite veličinu mreže i težinu koja vam odgovara.
+
+• Prilagodite veličinu ploče i težinu kako biste odgovarali načinu na koji želite igrati.
+• Odaberite koji se detalji igre pojavljuju na zaslonu.
+• Pregledajte prošle igre u svojoj povijesti.

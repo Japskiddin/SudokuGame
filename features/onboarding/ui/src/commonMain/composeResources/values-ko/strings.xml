@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">빠진 숫자 찾기</string>
+    <string name="onboarding_rules_description">각 행, 열 및 상자에 모든 숫자가 한 번씩 포함되도록 격자를 채우십시오.</string>
+    <string name="onboarding_notes_title">아이디어를 시험해보세요</string>
+    <string name="onboarding_notes_description">셀에 가능한 숫자를 표시하려면 메모를 사용하세요. 다른 동작을 시도하고 싶을 때마다 동작을 취소하세요.</string>
+    <string name="onboarding_progress_title">자신의 속도에 맞춰 플레이하세요</string>
+    <string name="onboarding_progress_description">그리드 크기와 난이도를 선택하세요. 원할 때마다 휴식을 취하고 중단한 부분부터 다시 시작하세요.</string>
+    <string name="onboarding_skip">건너뛰기</string>
+    <string name="onboarding_next">다음</string>
+    <string name="onboarding_finish">스도쿠를 해보세요</string>
+    <string name="onboarding_page">%2$d의 슬라이드 %1$d</string>
+    <string name="onboarding_save_failed">진행 상황을 저장할 수 없습니다. 다시 시도해 보세요.</string>
+</resources>

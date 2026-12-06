@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Starta spelet</string>
     <string name="settings">Inställningar</string>
+    <string name="about">Om appen</string>
+    <string name="about_description">Lös Sudoku-pussel på olika brädstorlekar och svårighetsgrader. Återuppta ditt spel där du slutade och granska dina resultat i historiken.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_rate_app">Betygsätt appen</string>
+    <string name="about_share_app">Dela appen</string>
+    <string name="about_store_unavailable">Kunde inte öppna Google Play.</string>
     <string name="history">Historia</string>
     <string name="continue_game">Fortsätta</string>
     <string name="game_menu">Meny</string>

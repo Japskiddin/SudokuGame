@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Velikost</string>
+    <string name="history_filter_duration">Igralni čas</string>
+    <string name="history_filter_difficulty">Težavnost</string>
+    <string name="history_filter_status">Stanje</string>
+    <string name="history_filter_all">Vse</string>
+    <string name="history_filter_duration_under_five">Pod 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 minut ali več</string>
+    <string name="history_filter_completed">Dokončano</string>
+    <string name="history_filter_not_completed">Ni dokončano</string>
+    <string name="history_no_matches">Nobena igra ne ustreza izbranim filtrom</string>
+</resources>

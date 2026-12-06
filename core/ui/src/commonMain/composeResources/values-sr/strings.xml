@@ -3,6 +3,12 @@
     <string name="app_name">Судоку</string>
     <string name="start_game">Започните игру</string>
     <string name="settings">Подешавања</string>
+    <string name="about">О апликацији</string>
+    <string name="about_description">Решите судоку загонетке на различитим величинама плоча и нивоима тежине. Наставите са игром тамо где сте стали и прегледајте резултате у историји.</string>
+    <string name="about_version">Верзија %1$s</string>
+    <string name="about_rate_app">Оцени апликацију</string>
+    <string name="about_share_app">Подели апликацију</string>
+    <string name="about_store_unavailable">Није могуће отворити Гоогле Плаи.</string>
     <string name="history">Историја</string>
     <string name="continue_game">Настави</string>
     <string name="game_menu">Мени</string>

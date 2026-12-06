@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">తప్పిపోయిన సంఖ్యలను కనుగొనండి</string>
+    <string name="onboarding_rules_description">గ్రిడ్‌ను పూరించండి, తద్వారా ప్రతి అడ్డు వరుస, నిలువు వరుస మరియు పెట్టె ప్రతి సంఖ్యను ఒకసారి కలిగి ఉంటుంది.</string>
+    <string name="onboarding_notes_title">మీ ఆలోచనలను ప్రయత్నించండి</string>
+    <string name="onboarding_notes_description">సెల్‌లో సాధ్యమయ్యే సంఖ్యలను గుర్తించడానికి గమనికలను ఉపయోగించండి. మీరు వేరొక దానిని ప్రయత్నించాలనుకున్నప్పుడు చర్యను రద్దు చేయండి.</string>
+    <string name="onboarding_progress_title">మీ స్వంత వేగంతో ఆడండి</string>
+    <string name="onboarding_progress_description">గ్రిడ్ పరిమాణం మరియు కష్టాన్ని ఎంచుకోండి. మీకు నచ్చినప్పుడల్లా విరామం తీసుకోండి మరియు మీరు వదిలిపెట్టిన చోటు నుండి పునఃప్రారంభించండి.</string>
+    <string name="onboarding_skip">దాటవేయి</string>
+    <string name="onboarding_next">తదుపరి</string>
+    <string name="onboarding_finish">సుడోకు ఆడండి</string>
+    <string name="onboarding_page">%2$d యొక్క %1$d స్లయిడ్</string>
+    <string name="onboarding_save_failed">మీ పురోగతిని సేవ్ చేయడం సాధ్యపడలేదు. మళ్లీ ప్రయత్నించండి.</string>
+</resources>

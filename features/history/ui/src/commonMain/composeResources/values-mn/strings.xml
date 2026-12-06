@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Хэмжээ</string>
+    <string name="history_filter_duration">Тоглох цаг</string>
+    <string name="history_filter_difficulty">Хэцүү байдал</string>
+    <string name="history_filter_status">Статус</string>
+    <string name="history_filter_all">Бүгд</string>
+    <string name="history_filter_duration_under_five">5 минутаас бага</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 мин</string>
+    <string name="history_filter_duration_fifteen_or_more">15 минут ба түүнээс дээш</string>
+    <string name="history_filter_completed">Дууссан</string>
+    <string name="history_filter_not_completed">Дуусаагүй</string>
+    <string name="history_no_matches">Сонгосон шүүлтүүртэй тохирох тоглоом алга</string>
+</resources>

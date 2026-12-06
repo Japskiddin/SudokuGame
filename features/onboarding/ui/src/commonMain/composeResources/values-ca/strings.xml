@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Troba els nombres que falten</string>
+    <string name="onboarding_rules_description">Omple la graella de manera que cada fila, columna i caixa contingui cada nombre una vegada.</string>
+    <string name="onboarding_notes_title">Prova les teves idees</string>
+    <string name="onboarding_notes_description">Utilitzeu Notes per marcar possibles números en una cel·la. Desfés un moviment sempre que vulguis provar-ne un de diferent.</string>
+    <string name="onboarding_progress_title">Juga al teu ritme</string>
+    <string name="onboarding_progress_description">Trieu una mida i una dificultat de graella. Fes una pausa quan vulguis i reprèn des d'on ho vas deixar.</string>
+    <string name="onboarding_skip">Saltar</string>
+    <string name="onboarding_next">A continuació</string>
+    <string name="onboarding_finish">Jugar al Sudoku</string>
+    <string name="onboarding_page">Diapositiva %1$d de %2$d</string>
+    <string name="onboarding_save_failed">No s'ha pogut desar el vostre progrés. Torna-ho a provar.</string>
+</resources>

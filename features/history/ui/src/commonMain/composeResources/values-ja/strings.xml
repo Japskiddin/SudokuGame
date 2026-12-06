@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">サイズ</string>
+    <string name="history_filter_duration">プレイタイム</string>
+    <string name="history_filter_difficulty">困難</string>
+    <string name="history_filter_status">ステータス</string>
+    <string name="history_filter_all">全て</string>
+    <string name="history_filter_duration_under_five">5分以内</string>
+    <string name="history_filter_duration_five_to_fourteen">5 ～ 14 分</string>
+    <string name="history_filter_duration_fifteen_or_more">15分以上</string>
+    <string name="history_filter_completed">完了</string>
+    <string name="history_filter_not_completed">未完成</string>
+    <string name="history_no_matches">選択したフィルターに一致するゲームはありません</string>
+</resources>

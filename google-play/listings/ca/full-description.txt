@@ -1,0 +1,5 @@
+Porta Sudoku amb tu i resol un trencaclosques diferent cada vegada. Trieu la mida i la dificultat de la graella que us convingui.
+
+• Ajusta la mida i la dificultat del tauler perquè coincideixi amb com t'agrada jugar.
+• Trieu quins detalls del joc apareixeran a la pantalla.
+• Revisa els jocs passats de la teva història.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Dydis</string>
+    <string name="history_filter_duration">Žaidimo laikas</string>
+    <string name="history_filter_difficulty">Sunkumas</string>
+    <string name="history_filter_status">Būsena</string>
+    <string name="history_filter_all">Visi</string>
+    <string name="history_filter_duration_under_five">Iki 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min ir daugiau</string>
+    <string name="history_filter_completed">Užbaigta</string>
+    <string name="history_filter_not_completed">Nebaigtas</string>
+    <string name="history_no_matches">Jokie žaidimai neatitinka pasirinktų filtrų</string>
+</resources>

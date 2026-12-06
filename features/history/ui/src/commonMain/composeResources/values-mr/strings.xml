@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">आकार</string>
+    <string name="history_filter_duration">खेळण्याची वेळ</string>
+    <string name="history_filter_difficulty">अडचण</string>
+    <string name="history_filter_status">स्थिती</string>
+    <string name="history_filter_all">सर्व</string>
+    <string name="history_filter_duration_under_five">5 मिनिटांपेक्षा कमी</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 मि</string>
+    <string name="history_filter_duration_fifteen_or_more">15 मिनिटे किंवा अधिक</string>
+    <string name="history_filter_completed">पूर्ण झाले</string>
+    <string name="history_filter_not_completed">पूर्ण झाले नाही</string>
+    <string name="history_no_matches">निवडलेल्या फिल्टरशी कोणतेही गेम जुळत नाहीत</string>
+</resources>

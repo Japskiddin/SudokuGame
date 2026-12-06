@@ -4,20 +4,18 @@ package io.github.japskiddin.sudoku.feature.history.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.WindowInsets
-import androidx.compose.foundation.layout.displayCutoutPadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.windowInsetsBottomHeight
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
@@ -55,7 +53,6 @@ import io.github.japskiddin.sudoku.core.ui.resources.play_time
 import io.github.japskiddin.sudoku.core.ui.resources.started_at
 import io.github.japskiddin.sudoku.core.ui.resources.status
 import io.github.japskiddin.sudoku.core.ui.utils.PreviewSudoku
-import io.github.japskiddin.sudoku.core.ui.utils.isLandscape
 import io.github.japskiddin.sudoku.core.ui.utils.toFormattedTime
 import io.github.japskiddin.sudoku.feature.history.ui.components.HistoryFilterBar
 import io.github.japskiddin.sudoku.feature.history.ui.components.HistoryGameBoard
@@ -128,13 +125,14 @@ private fun HistoryContent(
         modifier = Modifier
             .fillMaxSize()
             .background(SudokuTheme.colors.primary)
+            .safeDrawingPadding(),
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         AppBar(
             title = stringResource(resource = CoreUiRes.string.history),
             modifier = Modifier
+                .widthIn(max = 920.dp)
                 .fillMaxWidth()
-                .statusBarsPadding()
-                .displayCutoutPadding()
                 .padding(12.dp),
             onBack = onBack,
         )
@@ -142,6 +140,7 @@ private fun HistoryContent(
 
         HistoryFilterBar(
             filters = filters,
+            modifier = Modifier.widthIn(max = 920.dp),
             onFiltersChange = {
                 if (filters != it) {
                     listState.requestScrollToItem(0)
@@ -154,7 +153,7 @@ private fun HistoryContent(
             HistoryList(
                 history = visibleHistory,
                 listState = listState,
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier.widthIn(max = 920.dp).fillMaxWidth(),
             )
         } else {
             val message = if (history.isEmpty()) {
@@ -195,34 +194,19 @@ private fun HistoryList(
     listState: LazyListState,
     modifier: Modifier = Modifier,
 ) {
-    LazyColumn(
-        state = listState,
-        modifier = if (isLandscape()) {
-            modifier.displayCutoutPadding()
-        } else {
-            modifier
-        },
-    ) {
-        items(
-            items = history,
-            key = { it.uid },
-        ) { history ->
-            HistoryItem(
-                item = history,
-                modifier = Modifier.padding(
-                    start = 24.dp,
-                    end = 24.dp,
-                    top = 6.dp,
-                    bottom = 6.dp
-                ),
-            )
-        }
-        item {
-            Spacer(
-                Modifier.windowInsetsBottomHeight(
-                    WindowInsets.systemBars
+    BoxWithConstraints(modifier) {
+        val wideCards = maxWidth >= 600.dp
+        LazyColumn(state = listState) {
+            items(
+                items = history,
+                key = { it.uid },
+            ) { history ->
+                HistoryItem(
+                    item = history,
+                    wideCard = wideCards,
+                    modifier = Modifier.padding(horizontal = 24.dp, vertical = 6.dp),
                 )
-            )
+            }
         }
     }
 }
@@ -230,13 +214,14 @@ private fun HistoryList(
 @Composable
 private fun HistoryItem(
     item: HistoryUI,
+    wideCard: Boolean,
     modifier: Modifier = Modifier,
 ) {
     val textStyle = SudokuTheme.typography.history.copy(
         color = SudokuTheme.colors.onCard,
     )
 
-    if (isLandscape()) {
+    if (wideCard) {
         LandscapeHistoryItem(
             item = item,
             textStyle = textStyle,
@@ -273,7 +258,7 @@ private fun LandscapeHistoryItem(
             textStyle = textStyle,
             modifier = Modifier.weight(1f)
         )
-        Spacer(modifier = Modifier.height(6.dp))
+        Spacer(modifier = Modifier.width(6.dp))
         GameplayInformation(
             item = item,
             textStyle = textStyle,

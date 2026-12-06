@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Gjeni numrat që mungojnë</string>
+    <string name="onboarding_rules_description">Plotësoni rrjetën në mënyrë që çdo rresht, kolonë dhe kuti të përmbajë çdo numër një herë.</string>
+    <string name="onboarding_notes_title">Provoni idetë tuaja</string>
+    <string name="onboarding_notes_description">Përdorni Shënimet për të shënuar numrat e mundshëm në një qelizë. Anuloni një lëvizje sa herë që dëshironi të provoni një tjetër.</string>
+    <string name="onboarding_progress_title">Luaj me ritmin tënd</string>
+    <string name="onboarding_progress_description">Zgjidhni një madhësi dhe vështirësi në rrjet. Bëni një pushim sa herë të doni dhe rifilloni nga ku e keni lënë.</string>
+    <string name="onboarding_skip">Kapërce</string>
+    <string name="onboarding_next">Tjetra</string>
+    <string name="onboarding_finish">Luaj Sudoku</string>
+    <string name="onboarding_page">Rrëshqitje %1$d e %2$d</string>
+    <string name="onboarding_save_failed">Nuk mund ta ruani përparimin tuaj. Provo sërish.</string>
+</resources>

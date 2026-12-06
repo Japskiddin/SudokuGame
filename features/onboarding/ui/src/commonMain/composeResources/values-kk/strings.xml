@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Түсіп қалған сандарды табыңыз</string>
+    <string name="onboarding_rules_description">Әрбір жол, баған және ұяшық әрбір санды бір рет қамтитындай етіп торды толтырыңыз.</string>
+    <string name="onboarding_notes_title">Өз идеяларыңызды сынап көріңіз</string>
+    <string name="onboarding_notes_description">Ұяшықтағы мүмкін сандарды белгілеу үшін Notes қолданбасын пайдаланыңыз. Басқасын қолданғыңыз келген кезде қозғалысты болдырмаңыз.</string>
+    <string name="onboarding_progress_title">Өз қарқыныңызбен ойнаңыз</string>
+    <string name="onboarding_progress_description">Тор өлшемін және қиындығын таңдаңыз. Қалаған уақытта үзіліс жасап, тоқтаған жеріңізден жалғастырыңыз.</string>
+    <string name="onboarding_skip">Өткізіп жіберу</string>
+    <string name="onboarding_next">Келесі</string>
+    <string name="onboarding_finish">Судоку ойнаңыз</string>
+    <string name="onboarding_page">%2$d слайдының %1$d</string>
+    <string name="onboarding_save_failed">Прогрессіңізді сақтау мүмкін болмады. Қайтадан байқап көріңіз.</string>
+</resources>

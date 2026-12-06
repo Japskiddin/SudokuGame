@@ -1,0 +1,5 @@
+Emportez Sudoku avec vous et résolvez un puzzle différent à chaque fois. Choisissez la taille de la grille et la difficulté qui vous conviennent.
+
+• Ajustez la taille et la difficulté du plateau en fonction de votre façon de jouer.
+• Choisissez les détails du jeu qui apparaissent à l'écran.
+• Passez en revue les jeux passés dans votre historique.

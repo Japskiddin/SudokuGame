@@ -1,0 +1,5 @@
+Vigye magával a Sudoku-t, és minden alkalommal más-más rejtvényt oldjon meg. Válassza ki az Önnek megfelelő rácsméretet és nehézségi fokot.
+
+• Állítsa be a tábla méretét és nehézségi fokát, hogy megfeleljen a kívánt játékmódnak.
+• Válassza ki, hogy mely játék részletei jelenjenek meg a képernyőn.
+• Tekintse át a múltbeli játékokat a történelemben.

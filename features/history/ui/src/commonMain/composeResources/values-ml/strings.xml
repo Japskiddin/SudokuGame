@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">വലിപ്പം</string>
+    <string name="history_filter_duration">കളി സമയം</string>
+    <string name="history_filter_difficulty">ബുദ്ധിമുട്ട്</string>
+    <string name="history_filter_status">നില</string>
+    <string name="history_filter_all">എല്ലാം</string>
+    <string name="history_filter_duration_under_five">5 മിനിറ്റിൽ താഴെ</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 മിനിറ്റ്</string>
+    <string name="history_filter_duration_fifteen_or_more">15 മിനിറ്റോ അതിൽ കൂടുതലോ</string>
+    <string name="history_filter_completed">പൂർത്തിയായി</string>
+    <string name="history_filter_not_completed">പൂർത്തിയായിട്ടില്ല</string>
+    <string name="history_no_matches">തിരഞ്ഞെടുത്ത ഫിൽട്ടറുകളുമായി പൊരുത്തപ്പെടുന്ന ഗെയിമുകളൊന്നുമില്ല</string>
+</resources>

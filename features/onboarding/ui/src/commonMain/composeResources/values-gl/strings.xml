@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Busca os números que faltan</string>
+    <string name="onboarding_rules_description">Enche a grella de xeito que cada fila, columna e caixa conteña cada número unha vez.</string>
+    <string name="onboarding_notes_title">Proba as túas ideas</string>
+    <string name="onboarding_notes_description">Use Notas para marcar posibles números nunha cela. Desface un movemento sempre que queiras probar con outro.</string>
+    <string name="onboarding_progress_title">Xoga ao teu ritmo</string>
+    <string name="onboarding_progress_description">Escolle un tamaño de cuadrícula e unha dificultade. Fai un descanso cando queiras e retoma desde onde o deixaches.</string>
+    <string name="onboarding_skip">Saltar</string>
+    <string name="onboarding_next">A continuación</string>
+    <string name="onboarding_finish">Xogar ao sudoku</string>
+    <string name="onboarding_page">Diapositiva %1$d de %2$d</string>
+    <string name="onboarding_save_failed">Non se puido gardar o teu progreso. Téntao de novo.</string>
+</resources>

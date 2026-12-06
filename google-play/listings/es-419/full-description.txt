@@ -1,0 +1,5 @@
+Lleva el Sudoku contigo y resuelve un rompecabezas diferente cada vez. Elija el tamaño de cuadrícula y la dificultad que más le convengan.
+
+• Ajusta el tamaño del tablero y la dificultad para que coincida con tu forma de jugar.
+• Elige qué detalles del juego aparecen en la pantalla.
+• Revisa juegos pasados ​​en tu historial.

@@ -1,0 +1,5 @@
+Gioga Sudoku dapertut. Mintga partida è in nov legn. Tscherna la grondezza dal champ da gieu ed il grad da difficultad che ta plaschan.
+
+• Adattescha la grondezza dal champ e la difficultad a tes stil da gieu.
+• Tscherna tge infurmaziuns davart il gieu che vegnan mussadas.
+• Guarda tias partidas precedentas en la cronologia.

@@ -1,0 +1,5 @@
+Leve o Sudoku consigo e resolva um puzzle diferente de cada vez. Escolha o tamanho da grelha e a dificuldade que mais lhe convém.
+
+• Ajuste o tamanho e a dificuldade do tabuleiro de acordo com a sua preferência de jogo.
+• Escolha quais os detalhes do jogo que aparecem no ecrã.
+• Reveja os jogos anteriores do seu histórico.

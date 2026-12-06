@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">足りない数字を探す</string>
+    <string name="onboarding_rules_description">各行、列、ボックスにすべての数字が 1 回ずつ含まれるようにグリッドを埋めます。</string>
+    <string name="onboarding_notes_title">アイデアを試してみる</string>
+    <string name="onboarding_notes_description">メモを使用して、セル内の可能な数値をマークします。別の動作を試したいときはいつでも、動作を元に戻します。</string>
+    <string name="onboarding_progress_title">自分のペースでプレイする</string>
+    <string name="onboarding_progress_description">グリッドのサイズと難易度を選択します。好きなときに休憩を取って、中断したところから再開してください。</string>
+    <string name="onboarding_skip">スキップ</string>
+    <string name="onboarding_next">次</string>
+    <string name="onboarding_finish">数独で遊ぶ</string>
+    <string name="onboarding_page">%2$d の %1$d をスライド</string>
+    <string name="onboarding_save_failed">進行状況を保存できませんでした。もう一度やり直してください。</string>
+</resources>

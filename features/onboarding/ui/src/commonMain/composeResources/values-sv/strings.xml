@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Hitta de saknade siffrorna</string>
+    <string name="onboarding_rules_description">Fyll rutnätet så att varje rad, kolumn och ruta innehåller varje nummer en gång.</string>
+    <string name="onboarding_notes_title">Pröva dina idéer</string>
+    <string name="onboarding_notes_description">Använd Notes för att markera möjliga nummer i en cell. Ångra ett drag när du vill prova en annan.</string>
+    <string name="onboarding_progress_title">Spela i din egen takt</string>
+    <string name="onboarding_progress_description">Välj en rutnätsstorlek och svårighetsgrad. Ta en paus när du vill och fortsätt där du slutade.</string>
+    <string name="onboarding_skip">Hoppa över</string>
+    <string name="onboarding_next">Nästa</string>
+    <string name="onboarding_finish">Spela Sudoku</string>
+    <string name="onboarding_page">Skjut %1$d av %2$d</string>
+    <string name="onboarding_save_failed">Det gick inte att spara dina framsteg. Försök igen.</string>
+</resources>

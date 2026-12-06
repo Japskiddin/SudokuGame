@@ -7,7 +7,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -44,8 +44,8 @@ internal fun DifficultyDialogContent(
         GameType.DEFAULT12X12
     )
 
-    var difficulty by remember { mutableStateOf(gameMode.difficulty) }
-    var type by remember { mutableStateOf(gameMode.type) }
+    var difficulty by rememberSaveable { mutableStateOf(gameMode.difficulty) }
+    var type by rememberSaveable { mutableStateOf(gameMode.type) }
 
     Column(
         modifier = Modifier.fillMaxWidth(),

@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Începe jocul</string>
     <string name="settings">Setări</string>
+    <string name="about">Despre aplicație</string>
+    <string name="about_description">Rezolvă puzzle-uri Sudoku pe diferite dimensiuni de tablă și niveluri de dificultate. Reluați jocul de unde l-ați lăsat și revizuiți rezultatele în Istoric.</string>
+    <string name="about_version">Versiunea %1$s</string>
+    <string name="about_rate_app">Evaluează aplicația</string>
+    <string name="about_share_app">Distribuiți aplicația</string>
+    <string name="about_store_unavailable">Google Play nu a putut fi deschis.</string>
     <string name="history">Istorie</string>
     <string name="continue_game">Continua</string>
     <string name="game_menu">Meniu</string>

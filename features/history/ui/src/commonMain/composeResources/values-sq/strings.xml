@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Madhësia</string>
+    <string name="history_filter_duration">Koha e lojës</string>
+    <string name="history_filter_difficulty">Vështirësi</string>
+    <string name="history_filter_status">Statusi</string>
+    <string name="history_filter_all">Të gjitha</string>
+    <string name="history_filter_duration_under_five">Nën 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min ose më shumë</string>
+    <string name="history_filter_completed">Përfunduar</string>
+    <string name="history_filter_not_completed">Pa plotësuar</string>
+    <string name="history_no_matches">Asnjë lojë nuk përputhet me filtrat e zgjedhur</string>
+</resources>

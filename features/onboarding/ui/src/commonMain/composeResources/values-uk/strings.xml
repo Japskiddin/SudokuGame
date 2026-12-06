@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Знайди пропущені числа</string>
+    <string name="onboarding_rules_description">Заповніть сітку так, щоб кожен рядок, стовпець і поле містили кожне число один раз.</string>
+    <string name="onboarding_notes_title">Спробуйте свої ідеї</string>
+    <string name="onboarding_notes_description">За допомогою Приміток позначте можливі числа в клітинці. Скасуйте хід, коли захочете спробувати інший.</string>
+    <string name="onboarding_progress_title">Грайте у своєму власному темпі</string>
+    <string name="onboarding_progress_description">Виберіть розмір сітки та складність. Робіть перерву, коли забажаєте, і продовжуйте з того місця, де зупинилися.</string>
+    <string name="onboarding_skip">Пропустити</string>
+    <string name="onboarding_next">Далі</string>
+    <string name="onboarding_finish">Грати в судоку</string>
+    <string name="onboarding_page">Слайд %1$d з %2$d</string>
+    <string name="onboarding_save_failed">Не вдалося зберегти ваш прогрес. Спробуйте знову.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Izmērs</string>
+    <string name="history_filter_duration">Spēles laiks</string>
+    <string name="history_filter_difficulty">Grūtības</string>
+    <string name="history_filter_status">Statuss</string>
+    <string name="history_filter_all">Visi</string>
+    <string name="history_filter_duration_under_five">Zem 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min vai vairāk</string>
+    <string name="history_filter_completed">Pabeigts</string>
+    <string name="history_filter_not_completed">Nav pabeigts</string>
+    <string name="history_no_matches">Neviena spēle neatbilst atlasītajiem filtriem</string>
+</resources>

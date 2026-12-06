@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Trova i numeri mancanti</string>
+    <string name="onboarding_rules_description">Riempi la griglia in modo che ogni riga, colonna e casella contenga ogni numero una volta.</string>
+    <string name="onboarding_notes_title">Prova le tue idee</string>
+    <string name="onboarding_notes_description">Utilizza Notes per contrassegnare i possibili numeri in una cella. Annulla una mossa ogni volta che vuoi provarne una diversa.</string>
+    <string name="onboarding_progress_title">Gioca al tuo ritmo</string>
+    <string name="onboarding_progress_description">Scegli una dimensione della griglia e una difficoltà. Prenditi una pausa quando vuoi e riprendi da dove avevi interrotto.</string>
+    <string name="onboarding_skip">Salta</string>
+    <string name="onboarding_next">Avanti</string>
+    <string name="onboarding_finish">Gioca a Sudoku</string>
+    <string name="onboarding_page">Scorri %1$d di %2$d</string>
+    <string name="onboarding_save_failed">Impossibile salvare i tuoi progressi. Riprova.</string>
+</resources>

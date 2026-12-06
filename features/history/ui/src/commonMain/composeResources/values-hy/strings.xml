@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Չափ</string>
+    <string name="history_filter_duration">Խաղի ժամանակ</string>
+    <string name="history_filter_difficulty">Դժվարություն</string>
+    <string name="history_filter_status">Կարգավիճակ</string>
+    <string name="history_filter_all">Բոլորը</string>
+    <string name="history_filter_duration_under_five">Մինչև 5 րոպե</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 ր</string>
+    <string name="history_filter_duration_fifteen_or_more">15 րոպե կամ ավելի</string>
+    <string name="history_filter_completed">Ավարտված</string>
+    <string name="history_filter_not_completed">Ավարտված չէ</string>
+    <string name="history_no_matches">Ոչ մի խաղ չի համապատասխանում ընտրված ֆիլտրերին</string>
+</resources>

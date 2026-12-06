@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Sukat</string>
+    <string name="history_filter_duration">Oras ng paglalaro</string>
+    <string name="history_filter_difficulty">Kahirapan</string>
+    <string name="history_filter_status">Katayuan</string>
+    <string name="history_filter_all">Lahat</string>
+    <string name="history_filter_duration_under_five">Wala pang 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min o higit pa</string>
+    <string name="history_filter_completed">Nakumpleto</string>
+    <string name="history_filter_not_completed">Hindi natapos</string>
+    <string name="history_no_matches">Walang mga larong tumutugma sa mga napiling filter</string>
+</resources>

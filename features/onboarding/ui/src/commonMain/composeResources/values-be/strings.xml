@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Знайдзіце прапушчаныя лікі</string>
+    <string name="onboarding_rules_description">Запоўніце сетку так, каб кожны радок, слупок і поле ўтрымлівалі кожную лічбу адзін раз.</string>
+    <string name="onboarding_notes_title">Паспрабуйце свае ідэі</string>
+    <string name="onboarding_notes_description">Выкарыстоўвайце нататкі, каб адзначыць магчымыя лічбы ў клетцы. Адмяняйце ход кожны раз, калі хочаце паспрабаваць іншы.</string>
+    <string name="onboarding_progress_title">Гуляйце ў сваім уласным тэмпе</string>
+    <string name="onboarding_progress_description">Выберыце памер сеткі і складанасць. Рабіце перапынак у любы час і працягвайце з таго месца, дзе спыніліся.</string>
+    <string name="onboarding_skip">Прапусціць</string>
+    <string name="onboarding_next">Далей</string>
+    <string name="onboarding_finish">Гуляць у судоку</string>
+    <string name="onboarding_page">Слайд %1$d з %2$d</string>
+    <string name="onboarding_save_failed">Не ўдалося захаваць ваш прагрэс. Паспрабуйце яшчэ раз.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Kích thước</string>
+    <string name="history_filter_duration">Giờ chơi</string>
+    <string name="history_filter_difficulty">Khó khăn</string>
+    <string name="history_filter_status">Trạng thái</string>
+    <string name="history_filter_all">Tất cả</string>
+    <string name="history_filter_duration_under_five">Dưới 5 phút</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 phút</string>
+    <string name="history_filter_duration_fifteen_or_more">15 phút trở lên</string>
+    <string name="history_filter_completed">Đã hoàn thành</string>
+    <string name="history_filter_not_completed">Chưa hoàn thành</string>
+    <string name="history_no_matches">Không có trò chơi nào phù hợp với bộ lọc đã chọn</string>
+</resources>

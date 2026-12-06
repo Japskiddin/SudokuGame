@@ -3,18 +3,18 @@ package io.github.japskiddin.sudoku.feature.settings.ui
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.displayCutoutPadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.PreviewParameter
 import androidx.compose.ui.tooling.preview.PreviewParameterProvider
@@ -44,7 +44,6 @@ import io.github.japskiddin.sudoku.core.ui.resources.show_remaining_numbers
 import io.github.japskiddin.sudoku.core.ui.resources.show_remaining_numbers_desc
 import io.github.japskiddin.sudoku.core.ui.resources.show_timer
 import io.github.japskiddin.sudoku.core.ui.utils.PreviewSudoku
-import io.github.japskiddin.sudoku.core.ui.utils.isLandscape
 import io.github.japskiddin.sudoku.core.ui.utils.supportsKeepScreenOn
 import io.github.japskiddin.sudoku.feature.settings.ui.components.CheckableSettingsItem
 import io.github.japskiddin.sudoku.feature.settings.ui.logic.SettingsViewModel
@@ -81,30 +80,23 @@ private fun SettingsContent(
         modifier = Modifier
             .fillMaxSize()
             .background(SudokuTheme.colors.primary)
+            .safeDrawingPadding(),
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         AppBar(
             title = stringResource(resource = CoreUiRes.string.settings),
             modifier = Modifier
+                .widthIn(max = 680.dp)
                 .fillMaxWidth()
-                .statusBarsPadding()
-                .displayCutoutPadding()
                 .padding(top = 12.dp, bottom = 12.dp),
             onBack = { onAction(UiAction.Back) },
         )
 
-        val scrollState = rememberScrollState()
-        val insetsModifier = if (isLandscape()) {
-            Modifier
-                .navigationBarsPadding()
-                .displayCutoutPadding()
-        } else {
-            Modifier.navigationBarsPadding()
-        }
         Column(
             modifier = Modifier
+                .widthIn(max = 680.dp)
                 .fillMaxWidth()
-                .verticalScroll(scrollState)
-                .then(insetsModifier)
+                .verticalScroll(rememberScrollState())
                 .padding(12.dp)
         ) {
             SectionGeneral(

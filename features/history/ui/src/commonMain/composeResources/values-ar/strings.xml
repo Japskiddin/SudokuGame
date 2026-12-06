@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">الحجم</string>
+    <string name="history_filter_duration">وقت اللعب</string>
+    <string name="history_filter_difficulty">الصعوبة</string>
+    <string name="history_filter_status">الحالة</string>
+    <string name="history_filter_all">الكل</string>
+    <string name="history_filter_duration_under_five">أقل من 5 دقائق</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 دقيقة</string>
+    <string name="history_filter_duration_fifteen_or_more">15 دقيقة أو أكثر</string>
+    <string name="history_filter_completed">مكتمل</string>
+    <string name="history_filter_not_completed">لم يكتمل</string>
+    <string name="history_no_matches">لا توجد ألعاب تتطابق مع المرشحات المحددة</string>
+</resources>

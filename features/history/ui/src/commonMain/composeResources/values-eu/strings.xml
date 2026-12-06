@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Tamaina</string>
+    <string name="history_filter_duration">Jolas denbora</string>
+    <string name="history_filter_difficulty">Zailtasuna</string>
+    <string name="history_filter_status">Egoera</string>
+    <string name="history_filter_all">Denak</string>
+    <string name="history_filter_duration_under_five">5 min baino gutxiago</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min edo gehiago</string>
+    <string name="history_filter_completed">Osatua</string>
+    <string name="history_filter_not_completed">Osatu gabe</string>
+    <string name="history_no_matches">Ez dago jokorik bat datorren iragazkiekin</string>
+</resources>

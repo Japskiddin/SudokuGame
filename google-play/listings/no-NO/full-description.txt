@@ -1,0 +1,5 @@
+Ta Sudoku med deg og løs et annet puslespill hver gang. Velg rutenettstørrelsen og vanskelighetsgraden som passer deg.
+
+• Juster brettstørrelsen og vanskelighetsgraden for å matche hvordan du liker å spille.
+• Velg hvilke spilldetaljer som skal vises på skjermen.
+• Gjennomgå tidligere spill i historien din.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Çatışmayan rəqəmləri tapın</string>
+    <string name="onboarding_rules_description">Şəbəkəni elə doldurun ki, hər sətir, sütun və qutuda hər nömrə bir dəfə olsun.</string>
+    <string name="onboarding_notes_title">Fikirlərinizi sınayın</string>
+    <string name="onboarding_notes_description">Xanaya mümkün rəqəmləri qeyd etmək üçün Qeydlərdən istifadə edin. Başqasını sınamaq istədiyiniz zaman hərəkəti geri alın.</string>
+    <string name="onboarding_progress_title">Öz sürətinizlə oynayın</string>
+    <string name="onboarding_progress_description">Şəbəkə ölçüsünü və çətinliyini seçin. İstədiyiniz zaman fasilə verin və qaldığınız yerdən davam edin.</string>
+    <string name="onboarding_skip">Keç</string>
+    <string name="onboarding_next">Sonrakı</string>
+    <string name="onboarding_finish">Sudoku oynayın</string>
+    <string name="onboarding_page">%2$d-dən %1$d slayd</string>
+    <string name="onboarding_save_failed">Tərəqqinizi saxlamaq mümkün olmadı. Yenidən cəhd edin.</string>
+</resources>

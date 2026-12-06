@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Најдете ги броевите што недостасуваат</string>
+    <string name="onboarding_rules_description">Пополнете ја решетката така што секој ред, колона и кутија го содржи секој број по еднаш.</string>
+    <string name="onboarding_notes_title">Испробајте ги вашите идеи</string>
+    <string name="onboarding_notes_description">Користете Забелешки за означување на можни броеви во ќелија. Откажете го потегот секогаш кога сакате да пробате друг.</string>
+    <string name="onboarding_progress_title">Играјте со свое темпо</string>
+    <string name="onboarding_progress_description">Изберете големина и тежина на мрежата. Направете пауза кога сакате и продолжете од таму каде што сте застанале.</string>
+    <string name="onboarding_skip">Прескокни</string>
+    <string name="onboarding_next">Следно</string>
+    <string name="onboarding_finish">Играјте Судоку</string>
+    <string name="onboarding_page">Слајд %1$d од %2$d</string>
+    <string name="onboarding_save_failed">Не можев да го зачувам вашиот напредок. Обидете се повторно.</string>
+</resources>

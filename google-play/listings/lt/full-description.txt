@@ -1,0 +1,5 @@
+Pasiimkite Sudoku su savimi ir kiekvieną kartą spręskite vis kitą galvosūkį. Pasirinkite jums tinkantį tinklelio dydį ir sudėtingumą.
+
+• Sureguliuokite lentos dydį ir sudėtingumą, kad jie atitiktų tai, kaip jums patinka žaisti.
+• Pasirinkite, kuri žaidimo informacija bus rodoma ekrane.
+• Peržiūrėkite ankstesnius žaidimus savo istorijoje.

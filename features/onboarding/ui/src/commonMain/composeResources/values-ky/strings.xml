@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Жетишпеген сандарды табыңыз</string>
+    <string name="onboarding_rules_description">Ар бир катар, тилке жана кутуча ар бир санды бир жолу камтыгандай торду толтуруңуз.</string>
+    <string name="onboarding_notes_title">Идеяларыңызды сынап көрүңүз</string>
+    <string name="onboarding_notes_description">Клеткадагы мүмкүн болгон сандарды белгилөө үчүн Эскертүүлөрдү колдонуңуз. Башкасын сынап көргүңүз келсе, кыймылды артка кайтарыңыз.</string>
+    <string name="onboarding_progress_title">Өзүңүздүн темпиңиз менен ойноңуз</string>
+    <string name="onboarding_progress_description">Тордун өлчөмүн жана кыйынчылыгын тандаңыз. Каалаган убакта тыныгуу алып, токтогон жерден улантыңыз.</string>
+    <string name="onboarding_skip">Өткөрүп жибер</string>
+    <string name="onboarding_next">Кийинки</string>
+    <string name="onboarding_finish">Судоку ойноо</string>
+    <string name="onboarding_page">%2$d слайдынын %1$d</string>
+    <string name="onboarding_save_failed">Прогрессиңизди сактай алган жок. Кайра аракет кыл.</string>
+</resources>

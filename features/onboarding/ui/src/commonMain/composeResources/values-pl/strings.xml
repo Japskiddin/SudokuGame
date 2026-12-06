@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Znajdź brakujące liczby</string>
+    <string name="onboarding_rules_description">Wypełnij siatkę tak, aby każdy wiersz, kolumna i pole zawierały raz każdą liczbę.</string>
+    <string name="onboarding_notes_title">Wypróbuj swoje pomysły</string>
+    <string name="onboarding_notes_description">Użyj Notatek, aby zaznaczyć możliwe liczby w komórce. Cofaj ruch, jeśli chcesz wypróbować inny.</string>
+    <string name="onboarding_progress_title">Graj we własnym tempie</string>
+    <string name="onboarding_progress_description">Wybierz rozmiar siatki i stopień trudności. Zrób sobie przerwę, kiedy tylko masz na to ochotę, i kontynuuj od miejsca, w którym przerwałeś.</string>
+    <string name="onboarding_skip">Pominąć</string>
+    <string name="onboarding_next">Następny</string>
+    <string name="onboarding_finish">Zagraj w Sudoku</string>
+    <string name="onboarding_page">Przesuń %1$d lub %2$d</string>
+    <string name="onboarding_save_failed">Nie udało się zapisać Twoich postępów. Spróbuj ponownie.</string>
+</resources>

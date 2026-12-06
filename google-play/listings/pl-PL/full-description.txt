@@ -1,0 +1,5 @@
+Zabierz ze sobą Sudoku i za każdym razem rozwiązuj inną łamigłówkę. Wybierz rozmiar siatki i poziom trudności, który Ci odpowiada.
+
+• Dostosuj rozmiar planszy i stopień trudności do swojego stylu gry.
+• Wybierz, które szczegóły gry mają być wyświetlane na ekranie.
+• Przejrzyj poprzednie gry w swojej historii.

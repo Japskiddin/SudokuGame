@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Grootte</string>
+    <string name="history_filter_duration">Speeltijd</string>
+    <string name="history_filter_difficulty">Moeilijkheidsgraad</string>
+    <string name="history_filter_status">Status</string>
+    <string name="history_filter_all">Allemaal</string>
+    <string name="history_filter_duration_under_five">Minder dan 5 minuten</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 minuten</string>
+    <string name="history_filter_duration_fifteen_or_more">15 minuten of langer</string>
+    <string name="history_filter_completed">Voltooid</string>
+    <string name="history_filter_not_completed">Niet voltooid</string>
+    <string name="history_no_matches">Er zijn geen games die overeenkomen met de geselecteerde filters</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">尺寸</string>
+    <string name="history_filter_duration">遊戲時間</string>
+    <string name="history_filter_difficulty">困難</string>
+    <string name="history_filter_status">狀態</string>
+    <string name="history_filter_all">全部</string>
+    <string name="history_filter_duration_under_five">5分鐘以下</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 分鐘</string>
+    <string name="history_filter_duration_fifteen_or_more">15 分鐘或以上</string>
+    <string name="history_filter_completed">完成</string>
+    <string name="history_filter_not_completed">未完成</string>
+    <string name="history_no_matches">沒有遊戲符合所選的濾鏡</string>
+</resources>

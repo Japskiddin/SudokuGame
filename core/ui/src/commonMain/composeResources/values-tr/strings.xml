@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Oyunu başlat</string>
     <string name="settings">Ayarlar</string>
+    <string name="about">Uygulama hakkında</string>
+    <string name="about_description">Farklı tahta boyutlarında ve zorluk seviyelerinde Sudoku bulmacalarını çözün. Oyununuza kaldığınız yerden devam edin ve sonuçlarınızı Geçmiş'te inceleyin.</string>
+    <string name="about_version">Sürüm %1$s</string>
+    <string name="about_rate_app">Uygulamayı değerlendir</string>
+    <string name="about_share_app">Uygulamayı paylaş</string>
+    <string name="about_store_unavailable">Google Play açılamadı.</string>
     <string name="history">Geçmiş</string>
     <string name="continue_game">Devam et</string>
     <string name="game_menu">Menü</string>

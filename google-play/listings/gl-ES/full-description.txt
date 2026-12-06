@@ -1,0 +1,5 @@
+Leva o Sudoku contigo e resolve un crebacabezas diferente cada vez. Escolle o tamaño da reixa e a dificultade que che convén.
+
+• Axusta o tamaño e a dificultade do taboleiro para que coincida coa forma en que che gusta xogar.
+• Escolle os detalles do xogo que aparecen na pantalla.
+• Revisa os xogos anteriores da túa historia.

@@ -3,6 +3,12 @@
     <string name="app_name">Судоку</string>
     <string name="start_game">Започнете играта</string>
     <string name="settings">Настройки</string>
+    <string name="about">Относно приложението</string>
+    <string name="about_description">Solve Sudoku puzzles on different board sizes and difficulty levels. Продължете играта си там, където сте я спрели, и прегледайте резултатите си в История.</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_rate_app">Оценете приложението</string>
+    <string name="about_share_app">Споделете приложението</string>
+    <string name="about_store_unavailable">Google Play не може да се отвори.</string>
     <string name="history">История</string>
     <string name="continue_game">Продължи</string>
     <string name="game_menu">Меню</string>

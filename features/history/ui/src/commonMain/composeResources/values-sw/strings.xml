@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Ukubwa</string>
+    <string name="history_filter_duration">Muda wa kucheza</string>
+    <string name="history_filter_difficulty">Ugumu</string>
+    <string name="history_filter_status">Hali</string>
+    <string name="history_filter_all">Wote</string>
+    <string name="history_filter_duration_under_five">Chini ya dakika 5</string>
+    <string name="history_filter_duration_five_to_fourteen">Dakika 5–14</string>
+    <string name="history_filter_duration_fifteen_or_more">Dakika 15 au zaidi</string>
+    <string name="history_filter_completed">Imekamilika</string>
+    <string name="history_filter_not_completed">Haijakamilika</string>
+    <string name="history_no_matches">Hakuna michezo inayolingana na vichujio vilivyochaguliwa</string>
+</resources>

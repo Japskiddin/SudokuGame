@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Намерете липсващите числа</string>
+    <string name="onboarding_rules_description">Попълнете мрежата така, че всеки ред, колона и кутия да съдържа всяко число по веднъж.</string>
+    <string name="onboarding_notes_title">Изпробвайте идеите си</string>
+    <string name="onboarding_notes_description">Използвайте Бележки, за да маркирате възможните числа в клетка. Отменете ход, когато искате да опитате друг.</string>
+    <string name="onboarding_progress_title">Играйте със собствено темпо</string>
+    <string name="onboarding_progress_description">Изберете размер на мрежата и трудност. Направете почивка, когато пожелаете, и продължете от там, където сте спрели.</string>
+    <string name="onboarding_skip">Пропускане</string>
+    <string name="onboarding_next">Следваща</string>
+    <string name="onboarding_finish">Играйте судоку</string>
+    <string name="onboarding_page">Слайд %1$d от %2$d</string>
+    <string name="onboarding_save_failed">Не можах да запазя напредъка ви. Опитайте отново.</string>
+</resources>

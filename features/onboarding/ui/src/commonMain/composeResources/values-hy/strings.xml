@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Գտի՛ր բաց թողնված թվերը</string>
+    <string name="onboarding_rules_description">Լրացրեք ցանցը այնպես, որ յուրաքանչյուր տող, սյունակ և տուփ պարունակի յուրաքանչյուր թիվը մեկ անգամ:</string>
+    <string name="onboarding_notes_title">Փորձեք ձեր գաղափարները</string>
+    <string name="onboarding_notes_description">Օգտագործեք Նշումներ՝ վանդակում հնարավոր թվերը նշելու համար: Չեղարկել քայլը, երբ ուզում եք մեկ այլ քայլ փորձել:</string>
+    <string name="onboarding_progress_title">Խաղացեք ձեր սեփական տեմպերով</string>
+    <string name="onboarding_progress_description">Ընտրեք ցանցի չափը և դժվարությունը: Ընդմիջեք, երբ ցանկանում եք և վերսկսեք այնտեղից, որտեղ դադարեցրել եք:</string>
+    <string name="onboarding_skip">Բաց թողնել</string>
+    <string name="onboarding_next">Հաջորդը</string>
+    <string name="onboarding_finish">Խաղացեք սուդոկու</string>
+    <string name="onboarding_page">Slide %1$d %2$d-ից</string>
+    <string name="onboarding_save_failed">Չհաջողվեց պահպանել ձեր առաջընթացը: Նորից փորձեք:</string>
+</resources>

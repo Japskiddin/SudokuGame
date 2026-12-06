@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">ขนาด</string>
+    <string name="history_filter_duration">เวลาเล่น</string>
+    <string name="history_filter_difficulty">ความยากลำบาก</string>
+    <string name="history_filter_status">สถานะ</string>
+    <string name="history_filter_all">ทั้งหมด</string>
+    <string name="history_filter_duration_under_five">ต่ำกว่า 5 นาที</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 นาที</string>
+    <string name="history_filter_duration_fifteen_or_more">15 นาทีขึ้นไป</string>
+    <string name="history_filter_completed">เสร็จสมบูรณ์</string>
+    <string name="history_filter_not_completed">ยังไม่เสร็จ</string>
+    <string name="history_no_matches">ไม่มีเกมที่ตรงกับตัวกรองที่เลือก</string>
+</resources>

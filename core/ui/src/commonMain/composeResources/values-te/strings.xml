@@ -3,6 +3,12 @@
     <string name="app_name">సుడోకు</string>
     <string name="start_game">ఆటను ప్రారంభించండి</string>
     <string name="settings">సెట్టింగ్‌లు</string>
+    <string name="about">యాప్ గురించి</string>
+    <string name="about_description">సుడోకు పజిల్‌లను వేర్వేరు బోర్డు పరిమాణాలు మరియు కష్ట స్థాయిలలో పరిష్కరించండి. మీరు ఆపివేసిన మీ గేమ్‌ను మళ్లీ ప్రారంభించండి మరియు చరిత్రలో మీ ఫలితాలను సమీక్షించండి.</string>
+    <string name="about_version">వెర్షన్ %1$s</string>
+    <string name="about_rate_app">యాప్‌ను రేట్ చేయండి</string>
+    <string name="about_share_app">యాప్‌ను షేర్ చేయండి</string>
+    <string name="about_store_unavailable">Google Playని తెరవడం సాధ్యపడలేదు.</string>
     <string name="history">చరిత్ర</string>
     <string name="continue_game">కొనసాగించు</string>
     <string name="game_menu">మెనూ</string>

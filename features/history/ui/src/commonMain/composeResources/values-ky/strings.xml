@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Өлчөмү</string>
+    <string name="history_filter_duration">Оюн убактысы</string>
+    <string name="history_filter_difficulty">Кыйынчылык</string>
+    <string name="history_filter_status">Статус</string>
+    <string name="history_filter_all">Баары</string>
+    <string name="history_filter_duration_under_five">5 мин</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 мүн</string>
+    <string name="history_filter_duration_fifteen_or_more">15 мүнөт же андан көп</string>
+    <string name="history_filter_completed">Аякталды</string>
+    <string name="history_filter_not_completed">Аяктаган жок</string>
+    <string name="history_no_matches">Тандалган чыпкаларга эч кандай оюндар дал келбейт</string>
+</resources>

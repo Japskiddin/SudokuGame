@@ -1,0 +1,5 @@
+Vezmite si sudoku so sebou a vyriešte zakaždým inú hádanku. Vyberte si veľkosť mriežky a obtiažnosť, ktorá vám vyhovuje.
+
+• Upravte veľkosť dosky a obtiažnosť tak, aby zodpovedala tomu, ako chcete hrať.
+• Vyberte, ktoré detaily hry sa zobrazia na obrazovke.
+• Skontrolujte minulé hry vo svojej histórii.

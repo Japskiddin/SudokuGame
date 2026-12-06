@@ -3,6 +3,12 @@
     <string name="app_name">sudoku</string>
     <string name="start_game">Spustit hru</string>
     <string name="settings">Nastavení</string>
+    <string name="about">O aplikaci</string>
+    <string name="about_description">Řešte sudoku na různých velikostech hracích ploch a úrovních obtížnosti. Pokračujte ve hře tam, kde jste skončili, a zkontrolujte své výsledky v historii.</string>
+    <string name="about_version">Verze %1$s</string>
+    <string name="about_rate_app">Ohodnoťte aplikaci</string>
+    <string name="about_share_app">Sdílejte aplikaci</string>
+    <string name="about_store_unavailable">Nelze otevřít Google Play.</string>
     <string name="history">Dějiny</string>
     <string name="continue_game">Pokračovat</string>
     <string name="game_menu">Nabídka</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ખૂટતી સંખ્યાઓ શોધો</string>
+    <string name="onboarding_rules_description">ગ્રીડ ભરો જેથી દરેક પંક્તિ, કૉલમ અને બૉક્સમાં દરેક નંબર એક વાર સમાવે.</string>
+    <string name="onboarding_notes_title">તમારા વિચારો અજમાવી જુઓ</string>
+    <string name="onboarding_notes_description">કોષમાં સંભવિત સંખ્યાઓને ચિહ્નિત કરવા માટે નોંધોનો ઉપયોગ કરો. જ્યારે પણ તમે કોઈ અલગ પ્રયાસ કરવા માંગતા હોવ ત્યારે ચાલને પૂર્વવત્ કરો.</string>
+    <string name="onboarding_progress_title">તમારી પોતાની ગતિએ રમો</string>
+    <string name="onboarding_progress_description">ગ્રીડનું કદ અને મુશ્કેલી પસંદ કરો. જ્યારે પણ તમને ગમે ત્યારે વિરામ લો અને તમે જ્યાંથી છોડ્યું હતું ત્યાંથી ફરી શરૂ કરો.</string>
+    <string name="onboarding_skip">છોડો</string>
+    <string name="onboarding_next">આગળ</string>
+    <string name="onboarding_finish">સુડોકુ રમો</string>
+    <string name="onboarding_page">%2$d ની સ્લાઇડ %1$d</string>
+    <string name="onboarding_save_failed">તમારી પ્રગતિ સાચવી શકાઈ નથી. ફરી પ્રયાસ કરો.</string>
+</resources>

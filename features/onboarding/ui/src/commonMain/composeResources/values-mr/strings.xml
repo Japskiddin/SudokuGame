@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">गहाळ संख्या शोधा</string>
+    <string name="onboarding_rules_description">ग्रिड भरा जेणेकरून प्रत्येक पंक्ती, स्तंभ आणि बॉक्समध्ये प्रत्येक संख्या एकदा असेल.</string>
+    <string name="onboarding_notes_title">तुमच्या कल्पना वापरून पहा</string>
+    <string name="onboarding_notes_description">सेलमधील संभाव्य संख्या चिन्हांकित करण्यासाठी नोट्स वापरा. जेव्हा तुम्हाला एखादी वेगळी चाल वापरायची असेल तेव्हा ती पूर्ववत करा.</string>
+    <string name="onboarding_progress_title">स्वतःच्या गतीने खेळा</string>
+    <string name="onboarding_progress_description">ग्रिड आकार आणि अडचण निवडा. तुम्हाला आवडेल तेव्हा ब्रेक घ्या आणि तुम्ही जिथे सोडले होते तेथून पुन्हा सुरू करा.</string>
+    <string name="onboarding_skip">वगळा</string>
+    <string name="onboarding_next">पुढे</string>
+    <string name="onboarding_finish">सुडोकू खेळा</string>
+    <string name="onboarding_page">%2$d ची %1$d स्लाइड करा</string>
+    <string name="onboarding_save_failed">तुमची प्रगती जतन करू शकलो नाही. पुन्हा प्रयत्न करा.</string>
+</resources>

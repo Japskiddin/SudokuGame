@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">º Encontre os números que faltam</string>
+    <string name="onboarding_rules_description">º Preencha a grelha de modo a que cada linha, coluna e caixa contenha todos os números uma vez.</string>
+    <string name="onboarding_notes_title">Experimente as suas ideias</string>
+    <string name="onboarding_notes_description">Utilize Notas para marcar números possíveis numa célula. Desfaça um movimento sempre que quiser experimentar outro.</string>
+    <string name="onboarding_progress_title">º Jogue ao seu próprio ritmo</string>
+    <string name="onboarding_progress_description">º Escolha o tamanho e a dificuldade da grelha. Faça uma pausa sempre que quiser e retome a partir do ponto onde parou.</string>
+    <string name="onboarding_skip">Pular</string>
+    <string name="onboarding_next">Próximo</string>
+    <string name="onboarding_finish">Jogue Sudoku</string>
+    <string name="onboarding_page">Página %1$d de %2$d</string>
+    <string name="onboarding_save_failed">Não foi possível guardar o seu progresso. Tente novamente.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Größe</string>
+    <string name="history_filter_duration">Spielzeit</string>
+    <string name="history_filter_difficulty">Schwierigkeit</string>
+    <string name="history_filter_status">Status</string>
+    <string name="history_filter_all">Alle</string>
+    <string name="history_filter_duration_under_five">Unter 5 Min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 Min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 Minuten oder mehr</string>
+    <string name="history_filter_completed">Abgeschlossen</string>
+    <string name="history_filter_not_completed">Nicht abgeschlossen</string>
+    <string name="history_no_matches">Keine Spiele entsprechen den ausgewählten Filtern</string>
+</resources>

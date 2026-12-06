@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">מידה</string>
+    <string name="history_filter_duration">זמן משחק</string>
+    <string name="history_filter_difficulty">קושי</string>
+    <string name="history_filter_status">סטטוס</string>
+    <string name="history_filter_all">הכל</string>
+    <string name="history_filter_duration_under_five">פחות מ-5 דקות</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 דקות</string>
+    <string name="history_filter_duration_fifteen_or_more">15 דקות או יותר</string>
+    <string name="history_filter_completed">הושלם</string>
+    <string name="history_filter_not_completed">לא הושלם</string>
+    <string name="history_no_matches">אין משחקים תואמים למסננים שנבחרו</string>
+</resources>

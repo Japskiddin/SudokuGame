@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">အရွယ်အစား</string>
+    <string name="history_filter_duration">ကစားချိန်</string>
+    <string name="history_filter_difficulty">ခက်ခဲခြင်း။</string>
+    <string name="history_filter_status">အဆင့်အတန်း</string>
+    <string name="history_filter_all">အားလုံး</string>
+    <string name="history_filter_duration_under_five">၅ မိနစ်အောက်</string>
+    <string name="history_filter_duration_five_to_fourteen">၅–၁၄ မိနစ်</string>
+    <string name="history_filter_duration_fifteen_or_more">15 မိနစ် သို့မဟုတ် ထို့ထက်မက</string>
+    <string name="history_filter_completed">ပြီးပါပြီ။</string>
+    <string name="history_filter_not_completed">မပြီးသေးပါ။</string>
+    <string name="history_no_matches">ရွေးချယ်ထားသော စစ်ထုတ်မှုများနှင့် ကိုက်ညီသည့် ဂိမ်းမရှိပါ။</string>
+</resources>

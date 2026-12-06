@@ -17,7 +17,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -30,12 +33,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
 import io.github.japskiddin.sudoku.core.designsystem.theme.SudokuTheme
 import io.github.japskiddin.sudoku.core.ui.utils.dialogBackground
-import io.github.japskiddin.sudoku.core.ui.utils.isLandscape
 
-private const val DialogWidthPercentLandscape: Float = .6f
-private const val DialogWidthPercentPortrait: Float = .8f
+private const val DialogWidthFraction: Float = .9f
 private const val SlideOutOffsetY: Int = 8
 
 @Composable
@@ -61,12 +63,6 @@ private fun GameDialogContent(
     content: @Composable () -> Unit,
 ) {
     val dismiss by rememberUpdatedState(onDismiss)
-    val contentWidth = if (isLandscape()) {
-        DialogWidthPercentLandscape
-    } else {
-        DialogWidthPercentPortrait
-    }
-
     Box(
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
@@ -101,7 +97,8 @@ private fun GameDialogContent(
         ) {
             Box(
                 Modifier
-                    .fillMaxWidth(contentWidth)
+                    .widthIn(max = 480.dp)
+                    .fillMaxWidth(DialogWidthFraction)
                     .dialogBackground()
                     .pointerInput(Unit) {
                         detectTapGestures { }
@@ -114,6 +111,7 @@ private fun GameDialogContent(
 
                 AnimatedVisibility(
                     visible = graphicVisible,
+                    modifier = Modifier.verticalScroll(rememberScrollState()),
                     enter = expandVertically(
                         animationSpec = spring(
                             stiffness = Spring.StiffnessMediumLow

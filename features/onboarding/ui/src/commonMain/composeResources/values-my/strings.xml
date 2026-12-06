@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ပျောက်ဆုံးနေသောနံပါတ်များကိုရှာပါ။</string>
+    <string name="onboarding_rules_description">အတန်း၊ ကော်လံနှင့် အကွက်တစ်ခုစီတွင် နံပါတ်တိုင်းကို တစ်ကြိမ်စီပါရှိစေရန် ဇယားကွက်ကို ဖြည့်ပါ။</string>
+    <string name="onboarding_notes_title">သင်၏အကြံဥာဏ်များကို စမ်းကြည့်ပါ။</string>
+    <string name="onboarding_notes_description">ဆဲလ်တစ်ခုအတွင်း ဖြစ်နိုင်သောနံပါတ်များကို အမှတ်အသားပြုရန် မှတ်စုများကို အသုံးပြုပါ။ အခြားတစ်ခုကို စမ်းကြည့်ချင်သည့်အခါတိုင်း ရွေ့လျားမှုတစ်ခုကို ပြန်ဖျက်ပါ။</string>
+    <string name="onboarding_progress_title">သင့်ကိုယ်ပိုင် အရှိန်အဟုန်ဖြင့် ကစားပါ။</string>
+    <string name="onboarding_progress_description">ဇယားကွက်အရွယ်အစားနှင့် အခက်အခဲတစ်ခုကို ရွေးပါ။ သင်နှစ်သက်သည့်အခါတိုင်း အနားယူပြီး သင်ထွက်ခွာသွားသည့်နေရာမှ ပြန်လည်စတင်ပါ။</string>
+    <string name="onboarding_skip">ကျော်သွားပါ။</string>
+    <string name="onboarding_next">နောက်တစ်ခု</string>
+    <string name="onboarding_finish">Sudoku ကစားပါ။</string>
+    <string name="onboarding_page">%2$d ၏ %1$d ဆလိုက်</string>
+    <string name="onboarding_save_failed">သင်၏တိုးတက်မှုကို မသိမ်းဆည်းနိုင်ပါ။ ထပ်ကြိုးစားပါ။</string>
+</resources>

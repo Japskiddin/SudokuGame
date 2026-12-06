@@ -1,0 +1,5 @@
+Sudoku'yu yanınıza alın ve her seferinde farklı bir bulmaca çözün. Size uygun ızgara boyutunu ve zorluğunu seçin.
+
+• Oyun tahtasının boyutunu ve zorluk derecesini istediğiniz oyun tarzına uyacak şekilde ayarlayın.
+• Ekranda hangi oyun ayrıntılarının görüneceğini seçin.
+• Geçmişinizdeki geçmiş oyunları inceleyin.

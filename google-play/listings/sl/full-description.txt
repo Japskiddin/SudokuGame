@@ -1,0 +1,5 @@
+S seboj vzemite sudoku in vsakič rešite drugo uganko. Izberite velikost mreže in težavnost, ki vam ustreza.
+
+• Prilagodite velikost in težavnost plošče, da se ujemajo z vašimi željami.
+• Izberite, katere podrobnosti igre se prikažejo na zaslonu.
+• Preglejte pretekle igre v svoji zgodovini.

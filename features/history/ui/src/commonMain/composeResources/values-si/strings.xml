@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">ප්රමාණය</string>
+    <string name="history_filter_duration">සෙල්ලම් කාලය</string>
+    <string name="history_filter_difficulty">දුෂ්කරතා</string>
+    <string name="history_filter_status">තත්ත්වය</string>
+    <string name="history_filter_all">සියල්ල</string>
+    <string name="history_filter_duration_under_five">විනාඩි 5 ට අඩු</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 විනාඩි</string>
+    <string name="history_filter_duration_fifteen_or_more">විනාඩි 15ක් හෝ ඊට වැඩි</string>
+    <string name="history_filter_completed">සම්පූර්ණ කරන ලදී</string>
+    <string name="history_filter_not_completed">සම්පූර්ණ කර නැත</string>
+    <string name="history_no_matches">තෝරාගත් පෙරහන් සමඟ ගැළපෙන ක්‍රීඩා නැත</string>
+</resources>

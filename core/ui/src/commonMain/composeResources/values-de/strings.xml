@@ -3,6 +3,12 @@
     <string name="app_name">Sudoku</string>
     <string name="start_game">Spiel starten</string>
     <string name="settings">Einstellungen</string>
+    <string name="about">Über die App</string>
+    <string name="about_description">Lösen Sie Sudoku-Rätsel auf verschiedenen Brettgrößen und Schwierigkeitsgraden. Setzen Sie Ihr Spiel dort fort, wo Sie aufgehört haben, und sehen Sie sich Ihre Ergebnisse im Verlauf an.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_rate_app">Bewerten Sie die App</string>
+    <string name="about_share_app">Teilen Sie die App</string>
+    <string name="about_store_unavailable">Google Play konnte nicht geöffnet werden.</string>
     <string name="history">Verlauf</string>
     <string name="continue_game">Fortfahren</string>
     <string name="game_menu">Menü</string>

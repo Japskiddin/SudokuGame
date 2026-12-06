@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Finndu tölurnar sem vantar</string>
+    <string name="onboarding_rules_description">Fylltu út ristina þannig að hver röð, dálkur og kassi innihaldi hvert númer einu sinni.</string>
+    <string name="onboarding_notes_title">Prófaðu hugmyndir þínar</string>
+    <string name="onboarding_notes_description">Notaðu Notes til að merkja mögulegar tölur í reit. Afturkalla hreyfingu hvenær sem þú vilt prófa aðra.</string>
+    <string name="onboarding_progress_title">Spilaðu á þínum eigin hraða</string>
+    <string name="onboarding_progress_description">Veldu ristastærð og erfiðleika. Taktu þér hlé hvenær sem þú vilt og haltu áfram þar sem frá var horfið.</string>
+    <string name="onboarding_skip">Sleppa</string>
+    <string name="onboarding_next">Næst</string>
+    <string name="onboarding_finish">Spila Sudoku</string>
+    <string name="onboarding_page">Renndu %1$d af %2$d</string>
+    <string name="onboarding_save_failed">Ekki tókst að vista framfarir þínar. Reyndu aftur.</string>
+</resources>

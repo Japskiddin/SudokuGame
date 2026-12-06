@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ស្វែងរកលេខដែលបាត់</string>
+    <string name="onboarding_rules_description">បំពេញក្រឡាចត្រង្គដើម្បីឱ្យជួរដេក ជួរឈរ និងប្រអប់នីមួយៗមានលេខនីមួយៗម្តង។</string>
+    <string name="onboarding_notes_title">សាកល្បងគំនិតរបស់អ្នក។</string>
+    <string name="onboarding_notes_description">ប្រើ Notes ដើម្បីសម្គាល់លេខដែលអាចធ្វើបាននៅក្នុងក្រឡាមួយ។ មិន​ធ្វើ​ការ​ផ្លាស់ទី​នៅ​ពេល​ណា​ដែល​អ្នក​ចង់​សាកល្បង​មួយ​ផ្សេង​ទៀត។</string>
+    <string name="onboarding_progress_title">លេងក្នុងល្បឿនផ្ទាល់ខ្លួនរបស់អ្នក។</string>
+    <string name="onboarding_progress_description">ជ្រើសរើសទំហំក្រឡាចត្រង្គ និងការលំបាក។ សម្រាកនៅពេលណាដែលអ្នកចូលចិត្ត ហើយបន្តពីកន្លែងដែលអ្នកចាកចេញ។</string>
+    <string name="onboarding_skip">រំលង</string>
+    <string name="onboarding_next">បន្ទាប់</string>
+    <string name="onboarding_finish">លេង Sudoku</string>
+    <string name="onboarding_page">ស្លាយ %1$d នៃ %2$d</string>
+    <string name="onboarding_save_failed">មិនអាចរក្សាទុកដំណើរការរបស់អ្នកបានទេ។ ព្យាយាមម្តងទៀត។</string>
+</resources>

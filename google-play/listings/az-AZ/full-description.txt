@@ -1,0 +1,5 @@
+Sudoku özünüzlə aparın və hər dəfə fərqli tapmaca həll edin. Sizə uyğun olan şəbəkə ölçüsünü və çətinliyini seçin.
+
+• Oynamağı sevdiyinizə uyğun olaraq lövhənin ölçüsünü və çətinliyini tənzimləyin.
+• Ekranda hansı oyun təfərrüatlarının görünəcəyini seçin.
+• Tarixinizdə keçmiş oyunları nəzərdən keçirin.

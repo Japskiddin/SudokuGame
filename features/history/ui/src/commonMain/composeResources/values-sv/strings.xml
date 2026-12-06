@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Storlek</string>
+    <string name="history_filter_duration">Speltid</string>
+    <string name="history_filter_difficulty">Svårighet</string>
+    <string name="history_filter_status">Status</string>
+    <string name="history_filter_all">Alla</string>
+    <string name="history_filter_duration_under_five">Under 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 min eller mer</string>
+    <string name="history_filter_completed">Avslutad</string>
+    <string name="history_filter_not_completed">Ej avslutad</string>
+    <string name="history_no_matches">Inga spel matchar de valda filtren</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Stærð</string>
+    <string name="history_filter_duration">Leiktími</string>
+    <string name="history_filter_difficulty">Erfiðleikar</string>
+    <string name="history_filter_status">Staða</string>
+    <string name="history_filter_all">Allt</string>
+    <string name="history_filter_duration_under_five">Undir 5 mín</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 mín</string>
+    <string name="history_filter_duration_fifteen_or_more">15 mín eða meira</string>
+    <string name="history_filter_completed">Lokið</string>
+    <string name="history_filter_not_completed">Ekki lokið</string>
+    <string name="history_no_matches">Engir leikir passa við valdar síur</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">گمشدہ نمبر تلاش کریں۔</string>
+    <string name="onboarding_rules_description">گرڈ کو بھریں تاکہ ہر قطار، کالم اور باکس میں ہر نمبر ایک بار شامل ہو۔</string>
+    <string name="onboarding_notes_title">اپنے خیالات کو آزمائیں۔</string>
+    <string name="onboarding_notes_description">سیل میں ممکنہ نمبروں کو نشان زد کرنے کے لیے نوٹس کا استعمال کریں۔ جب بھی آپ کسی دوسرے کو آزمانا چاہیں ایک حرکت کو کالعدم کریں۔</string>
+    <string name="onboarding_progress_title">اپنی رفتار سے کھیلیں</string>
+    <string name="onboarding_progress_description">ایک گرڈ سائز اور مشکل کا انتخاب کریں۔ جب چاہیں وقفہ لیں اور جہاں سے چھوڑا تھا وہاں سے دوبارہ شروع کریں۔</string>
+    <string name="onboarding_skip">چھوڑیں</string>
+    <string name="onboarding_next">اگلا</string>
+    <string name="onboarding_finish">سوڈوکو کھیلیں</string>
+    <string name="onboarding_page">سلائیڈ %1$d از %2$d</string>
+    <string name="onboarding_save_failed">آپ کی پیشرفت کو محفوظ نہیں کیا جا سکا۔ دوبارہ کوشش کریں۔</string>
+</resources>

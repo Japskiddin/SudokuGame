@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">పరిమాణం</string>
+    <string name="history_filter_duration">ప్లే సమయం</string>
+    <string name="history_filter_difficulty">కష్టం</string>
+    <string name="history_filter_status">స్థితి</string>
+    <string name="history_filter_all">అన్నీ</string>
+    <string name="history_filter_duration_under_five">5 నిమిషాలలోపు</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 నిమి</string>
+    <string name="history_filter_duration_fifteen_or_more">15 నిమిషాలు లేదా అంతకంటే ఎక్కువ</string>
+    <string name="history_filter_completed">పూర్తయింది</string>
+    <string name="history_filter_not_completed">పూర్తి కాలేదు</string>
+    <string name="history_no_matches">ఎంచుకున్న ఫిల్టర్‌లకు ఏ గేమ్‌లు సరిపోలడం లేదు</string>
+</resources>

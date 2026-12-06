@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Koko</string>
+    <string name="history_filter_duration">Peliaika</string>
+    <string name="history_filter_difficulty">Vaikeus</string>
+    <string name="history_filter_status">Tila</string>
+    <string name="history_filter_all">Kaikki</string>
+    <string name="history_filter_duration_under_five">Alle 5 min</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 min</string>
+    <string name="history_filter_duration_fifteen_or_more">15 minuuttia tai enemmän</string>
+    <string name="history_filter_completed">Valmis</string>
+    <string name="history_filter_not_completed">Ei täytetty</string>
+    <string name="history_no_matches">Yksikään peli ei vastaa valittuja suodattimia</string>
+</resources>

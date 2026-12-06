@@ -1,0 +1,5 @@
+Paņemiet līdzi Sudoku un katru reizi atrisiniet citu mīklu. Izvēlieties sev piemērotu režģa izmēru un grūtības pakāpi.
+
+• Pielāgojiet dēļa izmēru un grūtības pakāpi, lai tas atbilstu tam, kā jums patīk spēlēt.
+• Izvēlieties, kura spēles informācija parādās ekrānā.
+• Pārskatiet iepriekšējās spēles savā vēsturē.

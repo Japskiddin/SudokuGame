@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Βρείτε τους αριθμούς που λείπουν</string>
+    <string name="onboarding_rules_description">Συμπληρώστε το πλέγμα έτσι ώστε κάθε γραμμή, στήλη και πλαίσιο να περιέχει κάθε αριθμό μία φορά.</string>
+    <string name="onboarding_notes_title">Δοκιμάστε τις ιδέες σας</string>
+    <string name="onboarding_notes_description">Χρησιμοποιήστε τις Σημειώσεις για να επισημάνετε πιθανούς αριθμούς σε ένα κελί. Αναιρέστε μια κίνηση όποτε θέλετε να δοκιμάσετε μια διαφορετική.</string>
+    <string name="onboarding_progress_title">Παίξτε με τον δικό σας ρυθμό</string>
+    <string name="onboarding_progress_description">Επιλέξτε μέγεθος και δυσκολία πλέγματος. Κάντε ένα διάλειμμα όποτε θέλετε και συνεχίστε από εκεί που το σταματήσατε.</string>
+    <string name="onboarding_skip">Παράλειψη</string>
+    <string name="onboarding_next">Επόμενο</string>
+    <string name="onboarding_finish">Παίξτε Sudoku</string>
+    <string name="onboarding_page">Διαφάνεια %1$d από %2$d</string>
+    <string name="onboarding_save_failed">Δεν ήταν δυνατή η αποθήκευση της προόδου σας. Προσπαθήστε ξανά.</string>
+</resources>

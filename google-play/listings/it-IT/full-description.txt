@@ -1,0 +1,5 @@
+Porta il Sudoku con te e risolvi ogni volta un puzzle diverso. Scegli la dimensione della griglia e la difficoltà più adatte a te.
+
+• Modifica le dimensioni del tabellone e la difficoltà in base al tuo modo di giocare.
+• Scegli quali dettagli del gioco visualizzare sullo schermo.
+• Rivedi le partite passate nella tua cronologia.

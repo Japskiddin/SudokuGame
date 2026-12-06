@@ -3,6 +3,12 @@
     <string name="app_name">सुडोकू</string>
     <string name="start_game">गेम शुरू करें</string>
     <string name="settings">सेटिंग्स</string>
+    <string name="about">ऐप के बारे में</string>
+    <string name="about_description">विभिन्न बोर्ड आकारों और कठिनाई स्तरों पर सुडोकू पहेलियाँ हल करें। अपना खेल वहीं से शुरू करें जहां आपने छोड़ा था और इतिहास में अपने परिणामों की समीक्षा करें।</string>
+    <string name="about_version">संस्करण %1$s</string>
+    <string name="about_rate_app">ऐप को रेट करें</string>
+    <string name="about_share_app">ऐप साझा करें</string>
+    <string name="about_store_unavailable">Google Play नहीं खुल सका.</string>
     <string name="history">इतिहास</string>
     <string name="continue_game">जारी रखें</string>
     <string name="game_menu">मेनू</string>

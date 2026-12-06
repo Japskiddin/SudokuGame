@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">அளவு</string>
+    <string name="history_filter_duration">விளையாடும் நேரம்</string>
+    <string name="history_filter_difficulty">சிரமம்</string>
+    <string name="history_filter_status">நிலை</string>
+    <string name="history_filter_all">அனைத்து</string>
+    <string name="history_filter_duration_under_five">5 நிமிடங்களுக்கு கீழ்</string>
+    <string name="history_filter_duration_five_to_fourteen">5-14 நிமிடம்</string>
+    <string name="history_filter_duration_fifteen_or_more">15 நிமிடம் அல்லது அதற்கு மேல்</string>
+    <string name="history_filter_completed">முடிந்தது</string>
+    <string name="history_filter_not_completed">முடிக்கப்படவில்லை</string>
+    <string name="history_no_matches">தேர்ந்தெடுக்கப்பட்ட வடிப்பான்களுடன் எந்த கேம்களும் பொருந்தவில்லை</string>
+</resources>

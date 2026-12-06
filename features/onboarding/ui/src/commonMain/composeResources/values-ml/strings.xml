@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">വിട്ടുപോയ നമ്പറുകൾ കണ്ടെത്തുക</string>
+    <string name="onboarding_rules_description">ഗ്രിഡ് പൂരിപ്പിക്കുക, അങ്ങനെ ഓരോ വരിയിലും കോളത്തിലും ബോക്സിലും ഓരോ സംഖ്യയും ഒരിക്കൽ അടങ്ങിയിരിക്കുന്നു.</string>
+    <string name="onboarding_notes_title">നിങ്ങളുടെ ആശയങ്ങൾ പരീക്ഷിക്കുക</string>
+    <string name="onboarding_notes_description">ഒരു സെല്ലിൽ സാധ്യമായ സംഖ്യകൾ അടയാളപ്പെടുത്താൻ കുറിപ്പുകൾ ഉപയോഗിക്കുക. നിങ്ങൾക്ക് വേറൊന്ന് ശ്രമിക്കാൻ താൽപ്പര്യപ്പെടുമ്പോഴെല്ലാം ഒരു നീക്കം പഴയപടിയാക്കുക.</string>
+    <string name="onboarding_progress_title">നിങ്ങളുടെ സ്വന്തം വേഗതയിൽ കളിക്കുക</string>
+    <string name="onboarding_progress_description">ഒരു ഗ്രിഡ് വലുപ്പവും ബുദ്ധിമുട്ടും തിരഞ്ഞെടുക്കുക. നിങ്ങൾക്ക് ഇഷ്ടമുള്ളപ്പോഴെല്ലാം ഇടവേള എടുത്ത് നിർത്തിയിടത്ത് നിന്ന് പുനരാരംഭിക്കുക.</string>
+    <string name="onboarding_skip">ഒഴിവാക്കുക</string>
+    <string name="onboarding_next">അടുത്തത്</string>
+    <string name="onboarding_finish">സുഡോകു കളിക്കുക</string>
+    <string name="onboarding_page">%2$d-ൻ്റെ %1$d സ്ലൈഡ്</string>
+    <string name="onboarding_save_failed">നിങ്ങളുടെ പുരോഗതി സംരക്ഷിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+</resources>

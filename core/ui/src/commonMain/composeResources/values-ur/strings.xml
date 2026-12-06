@@ -3,6 +3,12 @@
     <string name="app_name">سڈوکو</string>
     <string name="start_game">کھیل شروع کریں۔</string>
     <string name="settings">ترتیبات</string>
+    <string name="about">ایپ کے بارے میں</string>
+    <string name="about_description">بورڈ کے مختلف سائز اور مشکل کی سطحوں پر سوڈوکو پہیلیاں حل کریں۔ اپنا گیم دوبارہ شروع کریں جہاں آپ نے چھوڑا تھا اور تاریخ میں اپنے نتائج کا جائزہ لیں۔</string>
+    <string name="about_version">ورژن %1$s</string>
+    <string name="about_rate_app">ایپ کی درجہ بندی کریں</string>
+    <string name="about_share_app">ایپ شیئر کریں</string>
+    <string name="about_store_unavailable">گوگل پلے نہیں کھول سکا۔</string>
     <string name="history">تاریخ</string>
     <string name="continue_game">جاری رکھیں</string>
     <string name="game_menu">مینو</string>

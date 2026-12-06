@@ -1,0 +1,5 @@
+Nehmen Sie Sudoku mit und lösen Sie jedes Mal ein anderes Rätsel. Wählen Sie die Rastergröße und den Schwierigkeitsgrad, die zu Ihnen passen.
+
+• Passen Sie die Größe und den Schwierigkeitsgrad des Spielbretts an Ihre Spielvorlieben an.
+• Wählen Sie aus, welche Spieldetails auf dem Bildschirm angezeigt werden sollen.
+• Überprüfen Sie vergangene Spiele in Ihrem Verlauf.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">Boyut</string>
+    <string name="history_filter_duration">Oyun zamanı</string>
+    <string name="history_filter_difficulty">Zorluk</string>
+    <string name="history_filter_status">Durum</string>
+    <string name="history_filter_all">Tümü</string>
+    <string name="history_filter_duration_under_five">5 dakikadan az</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 dakika</string>
+    <string name="history_filter_duration_fifteen_or_more">15 dakika veya daha fazla</string>
+    <string name="history_filter_completed">Tamamlandı</string>
+    <string name="history_filter_not_completed">Tamamlanmadı</string>
+    <string name="history_no_matches">Seçilen filtrelerle eşleşen oyun yok</string>
+</resources>

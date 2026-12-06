@@ -1,0 +1,5 @@
+Ta med dig Sudoku och lös ett annat pussel varje gång. Välj den rutstorlek och svårighetsgrad som passar dig.
+
+• Justera brädets storlek och svårighetsgrad för att matcha hur du gillar att spela.
+• Välj vilka speldetaljer som ska visas på skärmen.
+• Granska tidigare spel i din historia.

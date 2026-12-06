@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">ਗੁੰਮ ਹੋਏ ਨੰਬਰ ਲੱਭੋ</string>
+    <string name="onboarding_rules_description">ਗਰਿੱਡ ਨੂੰ ਭਰੋ ਤਾਂ ਜੋ ਹਰੇਕ ਕਤਾਰ, ਕਾਲਮ ਅਤੇ ਬਕਸੇ ਵਿੱਚ ਹਰੇਕ ਨੰਬਰ ਇੱਕ ਵਾਰ ਸ਼ਾਮਲ ਹੋਵੇ।</string>
+    <string name="onboarding_notes_title">ਆਪਣੇ ਵਿਚਾਰ ਅਜ਼ਮਾਓ</string>
+    <string name="onboarding_notes_description">ਇੱਕ ਸੈੱਲ ਵਿੱਚ ਸੰਭਾਵਿਤ ਸੰਖਿਆਵਾਂ ਨੂੰ ਚਿੰਨ੍ਹਿਤ ਕਰਨ ਲਈ ਨੋਟਸ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਇੱਕ ਵੱਖਰੀ ਕੋਸ਼ਿਸ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਇੱਕ ਚਾਲ ਨੂੰ ਵਾਪਸ ਕਰੋ।</string>
+    <string name="onboarding_progress_title">ਆਪਣੀ ਰਫਤਾਰ ਨਾਲ ਖੇਡੋ</string>
+    <string name="onboarding_progress_description">ਗਰਿੱਡ ਦਾ ਆਕਾਰ ਅਤੇ ਮੁਸ਼ਕਲ ਚੁਣੋ। ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਚਾਹੋ ਇੱਕ ਬ੍ਰੇਕ ਲਓ ਅਤੇ ਜਿੱਥੋਂ ਤੁਸੀਂ ਛੱਡਿਆ ਸੀ ਉੱਥੇ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ।</string>
+    <string name="onboarding_skip">ਛੱਡੋ</string>
+    <string name="onboarding_next">ਅਗਲਾ</string>
+    <string name="onboarding_finish">ਸੁਡੋਕੁ ਚਲਾਓ</string>
+    <string name="onboarding_page">%2$d ਦੀ ਸਲਾਈਡ %1$d</string>
+    <string name="onboarding_save_failed">ਤੁਹਾਡੀ ਤਰੱਕੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ.</string>
+</resources>

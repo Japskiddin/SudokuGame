@@ -1,0 +1,5 @@
+Ia Sudoku cu tine și rezolvă un puzzle diferit de fiecare dată. Alegeți dimensiunea și dificultatea grilei care vi se potrivesc.
+
+• Reglați dimensiunea și dificultatea tablei pentru a se potrivi cu modul în care vă place să jucați.
+• Alegeți detaliile jocului care apar pe ecran.
+• Examinați jocurile anterioare din istoria dvs.

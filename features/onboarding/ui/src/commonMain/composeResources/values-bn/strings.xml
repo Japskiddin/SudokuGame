@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">অনুপস্থিত সংখ্যা খুঁজুন</string>
+    <string name="onboarding_rules_description">গ্রিডটি পূরণ করুন যাতে প্রতিটি সারি, কলাম এবং বাক্সে প্রতিটি সংখ্যা একবার থাকে।</string>
+    <string name="onboarding_notes_title">আপনার ধারণা চেষ্টা করুন</string>
+    <string name="onboarding_notes_description">একটি ঘরে সম্ভাব্য সংখ্যা চিহ্নিত করতে নোট ব্যবহার করুন। যখনই আপনি একটি ভিন্ন একটি চেষ্টা করতে চান একটি সরানো পূর্বাবস্থায়.</string>
+    <string name="onboarding_progress_title">আপনার নিজের গতিতে খেলুন</string>
+    <string name="onboarding_progress_description">একটি গ্রিড আকার এবং অসুবিধা চয়ন করুন। আপনি যখনই চান তখন বিরতি নিন এবং আপনি যেখান থেকে ছেড়েছিলেন সেখান থেকে আবার শুরু করুন।</string>
+    <string name="onboarding_skip">এড়িয়ে যান</string>
+    <string name="onboarding_next">পরবর্তী</string>
+    <string name="onboarding_finish">সুডোকু খেলুন</string>
+    <string name="onboarding_page">%2$d এর %1$d স্লাইড করুন</string>
+    <string name="onboarding_save_failed">আপনার অগ্রগতি সংরক্ষণ করা যায়নি. আবার চেষ্টা করুন</string>
+</resources>

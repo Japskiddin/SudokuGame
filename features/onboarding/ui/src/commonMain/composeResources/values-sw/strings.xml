@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Tafuta nambari ambazo hazipo</string>
+    <string name="onboarding_rules_description">Jaza gridi ya taifa ili kila safu, safu na kisanduku iwe na kila nambari mara moja.</string>
+    <string name="onboarding_notes_title">Jaribu mawazo yako</string>
+    <string name="onboarding_notes_description">Tumia Vidokezo kuashiria nambari zinazowezekana katika seli. Tendua hatua wakati wowote unapotaka kujaribu tofauti.</string>
+    <string name="onboarding_progress_title">Cheza kwa kasi yako mwenyewe</string>
+    <string name="onboarding_progress_description">Chagua saizi ya gridi na ugumu. Pumzika wakati wowote unapopenda na uendelee kutoka pale ulipoishia.</string>
+    <string name="onboarding_skip">Ruka</string>
+    <string name="onboarding_next">Inayofuata</string>
+    <string name="onboarding_finish">Cheza Sudoku</string>
+    <string name="onboarding_page">Telezesha %1$d ya %2$d</string>
+    <string name="onboarding_save_failed">Haikuweza kuhifadhi maendeleo yako. Jaribu tena.</string>
+</resources>

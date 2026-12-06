@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">Etsi puuttuvat luvut</string>
+    <string name="onboarding_rules_description">Täytä ruudukko siten, että jokainen rivi, sarake ja laatikko sisältää jokaisen numeron kerran.</string>
+    <string name="onboarding_notes_title">Kokeile ideoitasi</string>
+    <string name="onboarding_notes_description">Käytä Muistiinpanoja merkitäksesi mahdolliset numerot soluun. Kumoa liike aina, kun haluat kokeilla toista.</string>
+    <string name="onboarding_progress_title">Pelaa omassa tahdissasi</string>
+    <string name="onboarding_progress_description">Valitse ruudukon koko ja vaikeusaste. Pidä tauko milloin haluat ja jatka siitä, mihin jäit.</string>
+    <string name="onboarding_skip">Ohita</string>
+    <string name="onboarding_next">Seuraavaksi</string>
+    <string name="onboarding_finish">Pelaa Sudokua</string>
+    <string name="onboarding_page">Liu'uta %1$d/%2$d</string>
+    <string name="onboarding_save_failed">Edistymistäsi ei voitu tallentaa. Yritä uudelleen.</string>
+</resources>

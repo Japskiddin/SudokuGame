@@ -16,12 +16,17 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.wrapContentWidth
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -59,7 +64,6 @@ import io.github.japskiddin.sudoku.core.ui.resources.level_creation
 import io.github.japskiddin.sudoku.core.ui.resources.logo
 import io.github.japskiddin.sudoku.core.ui.resources.play_time
 import io.github.japskiddin.sudoku.core.ui.utils.PreviewSudoku
-import io.github.japskiddin.sudoku.core.ui.utils.isLandscape
 import io.github.japskiddin.sudoku.core.ui.utils.panelBackground
 import io.github.japskiddin.sudoku.core.ui.utils.supportsKeepScreenOn
 import io.github.japskiddin.sudoku.core.ui.utils.toFormattedTime
@@ -67,6 +71,7 @@ import io.github.japskiddin.sudoku.feature.game.ui.component.GameBoard
 import io.github.japskiddin.sudoku.feature.game.ui.component.GameMenuContent
 import io.github.japskiddin.sudoku.feature.game.ui.component.InfoPanel
 import io.github.japskiddin.sudoku.feature.game.ui.component.InputPanel
+import io.github.japskiddin.sudoku.feature.game.ui.component.ResetDialogContent
 import io.github.japskiddin.sudoku.feature.game.ui.component.ToolPanel
 import io.github.japskiddin.sudoku.feature.game.ui.logic.GameUiState
 import io.github.japskiddin.sudoku.feature.game.ui.logic.GameViewModel
@@ -82,6 +87,9 @@ import kotlinx.coroutines.flow.StateFlow
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreUiRes
+
+private val BoardMaxSize = 600.dp
+private val SidePanelSpacing = 12.dp
 
 @Composable
 public fun GameScreen() {
@@ -196,6 +204,10 @@ private fun Game(
 ) {
     val gameState = state.gameState
     val preferencesState = state.preferencesState
+    var showResetDialog by rememberSaveable { mutableStateOf(false) }
+    val onToolSelected: (ToolAction) -> Unit = { action ->
+        if (action == ToolAction.RESET) showResetDialog = true else onToolClick(action)
+    }
 
     val wakeModifier = if (supportsKeepScreenOn && preferencesState.isKeepScreenOn) {
         Modifier.keepScreenOn()
@@ -209,52 +221,67 @@ private fun Game(
             .then(wakeModifier)
             .pauseOnEscape(onMenuClick)
             .safeDrawingPadding()
-            .padding(12.dp)
+            .padding(12.dp),
+        contentAlignment = Alignment.Center,
     ) {
-        val gameModifier = Modifier.fillMaxSize()
-        if (isLandscape()) {
-            LandscapeGame(
+        val sideBySide = maxWidth >= 520.dp && (maxWidth >= maxHeight || maxWidth >= 720.dp)
+        if (sideBySide) {
+            val panelWidth = (maxWidth * 0.42f).coerceIn(240.dp, 420.dp)
+            SideBySideGame(
                 gameState = gameState,
                 preferencesState = preferencesState,
                 elapsedTime = elapsedTime,
-                maxWidth = maxWidth,
+                boardSize = minOf(maxWidth - panelWidth - SidePanelSpacing, maxHeight, BoardMaxSize),
+                panelWidth = panelWidth,
                 onSelectCell = onSelectCell,
                 onInputCell = onInputCell,
-                onToolClick = onToolClick,
+                onToolClick = onToolSelected,
                 onMenuClick = onMenuClick,
-                modifier = gameModifier,
             )
         } else {
-            PortraitGame(
+            StackedGame(
                 gameState = gameState,
                 preferencesState = preferencesState,
                 elapsedTime = elapsedTime,
-                maxHeight = maxHeight,
+                scrollable = maxHeight < 460.dp,
+                showToolLabels = maxWidth >= 300.dp && maxHeight >= 540.dp,
                 onSelectCell = onSelectCell,
                 onInputCell = onInputCell,
-                onToolClick = onToolClick,
+                onToolClick = onToolSelected,
                 onMenuClick = onMenuClick,
-                modifier = gameModifier,
             )
         }
+    }
+
+    GameDialog(
+        showDialog = showResetDialog,
+        onDismiss = { showResetDialog = false },
+    ) {
+        ResetDialogContent(
+            onDismiss = { showResetDialog = false },
+            onConfirm = {
+                showResetDialog = false
+                onToolClick(ToolAction.RESET)
+            },
+        )
     }
 }
 
 @Composable
-private fun LandscapeGame(
+private fun SideBySideGame(
     gameState: GameUiState,
     preferencesState: PreferencesUiState,
     elapsedTime: StateFlow<Long>,
-    maxWidth: Dp,
+    boardSize: Dp,
+    panelWidth: Dp,
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
     onToolClick: (ToolAction) -> Unit,
     onMenuClick: () -> Unit,
-    modifier: Modifier = Modifier,
 ) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
-        modifier = modifier
+        horizontalArrangement = Arrangement.spacedBy(SidePanelSpacing),
     ) {
         GameBoard(
             board = gameState.board,
@@ -262,24 +289,19 @@ private fun LandscapeGame(
             isErrorsHighlight = preferencesState.isHighlightErrorCells,
             isIdenticalNumbersHighlight = preferencesState.isHighlightSimilarCells,
             isPositionCells = preferencesState.isHighlightSelectedCell,
-            modifier = Modifier
-                .fillMaxHeight()
-                .wrapContentWidth(),
+            modifier = Modifier.size(boardSize),
         ) { boardCell ->
             onSelectCell(boardCell)
         }
-        Spacer(modifier = Modifier.weight(1f))
-        Spacer(modifier = Modifier.width(6.dp))
         Column(
-            modifier = Modifier.fillMaxHeight()
+            modifier = Modifier.width(panelWidth).verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             GameMenuButton(
                 modifier = Modifier.align(Alignment.End),
                 onMenuClick = onMenuClick,
             )
-            Spacer(modifier = Modifier.height(6.dp))
             InfoPanel(
-                modifier = Modifier.padding(start = 12.dp, end = 12.dp),
                 type = gameState.type,
                 difficulty = gameState.difficulty,
                 actions = gameState.actions,
@@ -288,16 +310,14 @@ private fun LandscapeGame(
                 isShowTimer = preferencesState.isShowTimer,
                 isMistakesLimit = preferencesState.isMistakesLimit
             )
-            Spacer(modifier = Modifier.weight(1f))
             InputPanel(
                 board = gameState.board,
                 showRemainingNumbers = preferencesState.isShowRemainingNumbers,
             ) { value ->
                 onInputCell(value)
             }
-            Spacer(modifier = Modifier.height(6.dp))
             ToolPanel(
-                showDescription = maxWidth >= 580.dp
+                showDescription = panelWidth >= 300.dp,
             ) { action ->
                 onToolClick(action)
             }
@@ -306,21 +326,22 @@ private fun LandscapeGame(
 }
 
 @Composable
-private fun PortraitGame(
+private fun StackedGame(
     gameState: GameUiState,
     preferencesState: PreferencesUiState,
     elapsedTime: StateFlow<Long>,
-    maxHeight: Dp,
+    scrollable: Boolean,
+    showToolLabels: Boolean,
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
     onToolClick: (ToolAction) -> Unit,
     onMenuClick: () -> Unit,
-    modifier: Modifier = Modifier,
 ) {
+    val heightModifier = if (scrollable) Modifier.verticalScroll(rememberScrollState()) else Modifier.fillMaxHeight()
     Column(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = modifier
+        modifier = Modifier.widthIn(max = BoardMaxSize).then(heightModifier),
     ) {
         GameMenuButton(
             modifier = Modifier.align(Alignment.End),
@@ -342,9 +363,8 @@ private fun PortraitGame(
             isErrorsHighlight = preferencesState.isHighlightErrorCells,
             isIdenticalNumbersHighlight = preferencesState.isHighlightSimilarCells,
             isPositionCells = preferencesState.isHighlightSelectedCell,
-            modifier = Modifier
-                .weight(1f)
-                .padding(top = 6.dp, bottom = 6.dp),
+            modifier = (if (scrollable) Modifier else Modifier.weight(1f, fill = false))
+                .padding(vertical = 6.dp),
         ) { boardCell ->
             onSelectCell(boardCell)
         }
@@ -355,7 +375,7 @@ private fun PortraitGame(
             onInputCell(value)
         }
         Spacer(modifier = Modifier.height(6.dp))
-        ToolPanel(showDescription = maxHeight >= 560.dp) { action ->
+        ToolPanel(showDescription = showToolLabels) { action ->
             onToolClick(action)
         }
     }
@@ -369,8 +389,9 @@ private fun GameMenuButton(
     Image(
         modifier = modifier
             .clip(CircleShape)
-            .size(36.dp)
-            .clickable(role = Role.Button, onClick = onMenuClick),
+            .size(48.dp)
+            .clickable(role = Role.Button, onClick = onMenuClick)
+            .padding(6.dp),
         painter = painterResource(resource = Res.drawable.ic_game_menu),
         contentDescription = stringResource(resource = CoreUiRes.string.game_menu),
     )

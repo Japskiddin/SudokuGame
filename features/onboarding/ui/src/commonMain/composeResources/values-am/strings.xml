@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_rules_title">የጎደሉትን ቁጥሮች ያግኙ</string>
+    <string name="onboarding_rules_description">እያንዳንዱ ረድፍ, አምድ እና ሳጥን እያንዳንዱን ቁጥር አንድ ጊዜ እንዲይዝ ፍርግርግ ይሙሉ.</string>
+    <string name="onboarding_notes_title">ሃሳቦችዎን ይሞክሩ</string>
+    <string name="onboarding_notes_description">በሴል ውስጥ ሊሆኑ የሚችሉ ቁጥሮችን ለማመልከት ማስታወሻዎችን ይጠቀሙ። የተለየ መሞከር በፈለጉበት ጊዜ እንቅስቃሴን ይቀልብሱ።</string>
+    <string name="onboarding_progress_title">በእራስዎ ፍጥነት ይጫወቱ</string>
+    <string name="onboarding_progress_description">የፍርግርግ መጠን እና አስቸጋሪነት ይምረጡ. በፈለጉት ጊዜ እረፍት ይውሰዱ እና ካቆሙበት ይቀጥሉ።</string>
+    <string name="onboarding_skip">ዝለል</string>
+    <string name="onboarding_next">ቀጥሎ</string>
+    <string name="onboarding_finish">ሱዶኩን ይጫወቱ</string>
+    <string name="onboarding_page">የ%2$d ስላይድ %1$d</string>
+    <string name="onboarding_save_failed">እድገትዎን ማዳን አልተቻለም። እንደገና ይሞክሩ።</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_filter_size">ზომა</string>
+    <string name="history_filter_duration">თამაშის დრო</string>
+    <string name="history_filter_difficulty">სირთულე</string>
+    <string name="history_filter_status">სტატუსი</string>
+    <string name="history_filter_all">ყველა</string>
+    <string name="history_filter_duration_under_five">5 წთ-მდე</string>
+    <string name="history_filter_duration_five_to_fourteen">5–14 წთ</string>
+    <string name="history_filter_duration_fifteen_or_more">15 წთ ან მეტი</string>
+    <string name="history_filter_completed">დასრულებული</string>
+    <string name="history_filter_not_completed">არ დასრულებულა</string>
+    <string name="history_no_matches">არცერთი თამაში არ შეესაბამება არჩეულ ფილტრებს</string>
+</resources>
