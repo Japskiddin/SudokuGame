@@ -2,6 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <queries>
+        <package android:name="com.android.vending" />
+        <package android:name="ru.vk.store" />
+    </queries>
+
     <application
         android:name=".App"
         android:allowBackup="true"
