@@ -62,7 +62,6 @@ class TestConventionPlugin : Plugin<Project> {
 
     private fun Project.configureAndroidTests() {
         dependencies {
-            androidTestImplementation(libs.androidx.test.espresso.core)
             androidTestImplementation(libs.androidx.test.ext.junit)
             androidTestImplementation(libs.androidx.arch.core.testing)
             androidTestImplementation(libs.google.truth)

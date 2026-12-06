@@ -12,12 +12,10 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             api(libs.kotlinx.coroutines.core)
-            api(libs.kotlinx.immutable)
             implementation(libs.androidx.lifecycle.viewmodel)
         }
 
         androidMain.dependencies {
-            implementation(libs.androidx.core.ktx)
             api(libs.kotlinx.coroutines.android)
         }
 

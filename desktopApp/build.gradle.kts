@@ -10,7 +10,6 @@ plugins {
 
 dependencies {
     implementation(projects.shared)
-    implementation(projects.core.common)
     implementation(libs.compose.ui)
     implementation(libs.compose.foundation)
 }

@@ -18,7 +18,7 @@ kotlin {
             implementation(libs.navigationevent.compose.multiplatform)
         }
         androidMain.dependencies {
-            implementation(libs.androidx.core.ktx)
+            implementation(libs.androidx.core)
         }
     }
 }

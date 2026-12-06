@@ -10,6 +10,12 @@ kotlin {
     android {
         namespace = "io.github.japskiddin.sudoku.core.designsystem"
     }
+    sourceSets {
+        commonMain.dependencies {
+            implementation(libs.androidx.collection)
+            implementation(libs.kotlinx.coroutines.core)
+        }
+    }
 }
 
 compose.resources {

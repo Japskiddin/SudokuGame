@@ -66,18 +66,16 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.annotation)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.splashscreen)
-    implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.core)
 
     implementation(platform(libs.tracer))
     implementation(libs.bundles.tracer)
 
     implementation(libs.metro.runtime)
     implementation(libs.metrox.viewmodel)
-    implementation(libs.metrox.viewmodel.compose)
 
     implementation(projects.shared)
     implementation(projects.core.common)

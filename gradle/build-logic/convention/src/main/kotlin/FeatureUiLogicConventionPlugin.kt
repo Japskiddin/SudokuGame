@@ -14,7 +14,7 @@ class FeatureUiLogicConventionPlugin : Plugin<Project> {
         extensions.configure<KotlinMultiplatformExtension> {
             sourceSets.matching { it.name == "androidMain" }.configureEach {
                 dependencies {
-                    implementation(libs.androidx.core.ktx)
+                    implementation(libs.androidx.core)
                 }
             }
             sourceSets.named("commonMain") {
