@@ -10,7 +10,6 @@ import dev.zacsweers.metrox.viewmodel.ViewModelKey
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlin.time.Duration.Companion.milliseconds
@@ -19,17 +18,15 @@ import kotlin.time.Duration.Companion.milliseconds
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
 internal class SplashViewModel : ViewModel() {
-    private val _isShowSplashScreen = MutableStateFlow(true)
-
     val isShowSplashScreen: StateFlow<Boolean>
-        get() = _isShowSplashScreen.asStateFlow()
+        field = MutableStateFlow(true)
 
     init {
         viewModelScope.launch {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                 delay(SPLASH_SCREEN_DURATION.milliseconds)
             }
-            _isShowSplashScreen.update { false }
+            isShowSplashScreen.update { false }
         }
     }
 
