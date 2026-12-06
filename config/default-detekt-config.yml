@@ -26,13 +26,15 @@ naming:
     constantPattern: '[A-Z][A-Za-z0-9]*'
 
 performance:
-  ForEachOnRange:
-    excludes: *testSources
   SpreadOperator:
     excludes: *testSources
 
 potential-bugs:
   UnsafeCallOnNullableType:
+    excludes: *testSources
+
+standard-library:
+  ForEachOnRange:
     excludes: *testSources
 
 style:
