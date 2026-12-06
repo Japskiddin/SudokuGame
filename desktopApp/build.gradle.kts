@@ -1,3 +1,5 @@
+import org.jetbrains.compose.desktop.application.dsl.TargetFormat
+
 plugins {
     alias(libs.plugins.app.jvm)
     alias(libs.plugins.app.compose)
@@ -14,16 +16,12 @@ dependencies {
 }
 
 val appVersion = libs.versions.app.versionName.get()
-val appIcon = rootProject.file("shared/src/main/ic_launcher-playstore.png")
 
 tasks.processResources {
     val version = appVersion
     inputs.property("appVersion", version)
     filesMatching("sudoku-version.txt") {
         expand("appVersion" to version)
-    }
-    from(appIcon) {
-        rename { "sudoku-icon.png" }
     }
 }
 
@@ -33,17 +31,18 @@ compose.desktop {
         nativeDistributions {
             packageName = "Sudoku"
             packageVersion = appVersion
+            targetFormats(
+                TargetFormat.Msi,
+                TargetFormat.Exe,
+                TargetFormat.Dmg,
+                TargetFormat.Deb
+            )
             // DataStore's protobuf serializer uses sun.misc.Unsafe on the JVM.
             modules("jdk.unsupported")
-            windows {
-                iconFile.set(layout.projectDirectory.file("icons/sudoku.ico"))
-            }
-            macOS {
-                iconFile.set(layout.projectDirectory.file("icons/sudoku.icns"))
-            }
-            linux {
-                iconFile.set(appIcon)
-            }
+            val iconsDir = project.file("icons")
+            windows { iconFile.set(iconsDir.resolve("icon.ico")) }
+            macOS { iconFile.set(iconsDir.resolve("icon.icns")) }
+            linux { iconFile.set(iconsDir.resolve("icon.png")) }
         }
     }
 }

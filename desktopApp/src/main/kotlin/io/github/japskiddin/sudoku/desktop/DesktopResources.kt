@@ -8,7 +8,7 @@ object DesktopResources {
     val version: String = open("/sudoku-version.txt")
         .bufferedReader().use { it.readText().trim() }
 
-    val icon = open("/sudoku-icon.png").use {
+    val icon = open("/app-icon.png").use {
         BitmapPainter(ImageIO.read(it).toComposeImageBitmap())
     }
 
