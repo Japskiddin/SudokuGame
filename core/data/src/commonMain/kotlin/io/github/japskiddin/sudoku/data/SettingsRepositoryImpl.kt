@@ -15,6 +15,10 @@ import kotlinx.coroutines.flow.Flow
 public class SettingsRepositoryImpl(
     private val settingsDataSource: SettingsDataSource
 ) : SettingsRepository {
+    override fun isOnboardingCompleted(): Flow<Boolean> = settingsDataSource.isOnboardingCompleted()
+
+    override suspend fun completeOnboarding(): Boolean = settingsDataSource.completeOnboarding()
+
     override suspend fun setMistakesLimit(enabled: Boolean): Unit = settingsDataSource.setMistakesLimit(enabled)
 
     override fun isMistakesLimit(): Flow<Boolean> = settingsDataSource.isMistakesLimit()

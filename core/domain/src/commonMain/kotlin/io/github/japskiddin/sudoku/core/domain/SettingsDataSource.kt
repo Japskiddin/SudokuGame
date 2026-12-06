@@ -6,6 +6,10 @@ import kotlinx.coroutines.flow.Flow
 
 @Suppress("TooManyFunctions")
 public interface SettingsDataSource {
+    public fun isOnboardingCompleted(): Flow<Boolean>
+
+    public suspend fun completeOnboarding(): Boolean
+
     public suspend fun setMistakesLimit(enabled: Boolean)
 
     public fun isMistakesLimit(): Flow<Boolean>

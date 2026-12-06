@@ -1,5 +1,6 @@
 package io.github.japskiddin.sudoku.data
 
+import androidx.datastore.core.IOException
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
@@ -11,6 +12,7 @@ import io.github.japskiddin.sudoku.data.utils.toGameMode
 import io.github.japskiddin.sudoku.data.utils.toGameModeDSO
 import io.github.japskiddin.sudoku.datastore.SettingsDatastore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map
 
 @Suppress("TooManyFunctions")
@@ -19,6 +21,19 @@ import kotlinx.coroutines.flow.map
 public class SettingsDataSourceImpl(
     private val dataStore: SettingsDatastore
 ) : SettingsDataSource {
+    override fun isOnboardingCompleted(): Flow<Boolean> = dataStore.isOnboardingCompleted
+        .catch { exception ->
+            if (exception !is IOException) throw exception
+            emit(false)
+        }
+
+    override suspend fun completeOnboarding(): Boolean = try {
+        dataStore.completeOnboarding()
+        true
+    } catch (_: IOException) {
+        false
+    }
+
     override suspend fun setMistakesLimit(enabled: Boolean) {
         dataStore.setMistakesLimit(enabled)
     }

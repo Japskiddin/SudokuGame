@@ -1,13 +1,12 @@
 package io.github.japskiddin.sudoku.feature.onboarding.ui.logic
 
-import androidx.datastore.core.IOException
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metrox.viewmodel.ViewModelKey
-import io.github.japskiddin.sudoku.datastore.SettingsDatastore
+import io.github.japskiddin.sudoku.core.domain.SettingsRepository
 import io.github.japskiddin.sudoku.navigation.AppNavigator
 import io.github.japskiddin.sudoku.navigation.Destination
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -19,7 +18,7 @@ import kotlinx.coroutines.launch
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
 public class OnboardingViewModel(
-    private val settingsDatastore: SettingsDatastore,
+    private val settingsRepository: SettingsRepository,
     private val appNavigator: AppNavigator,
 ) : ViewModel() {
     public val uiState: StateFlow<UiState>
@@ -27,12 +26,7 @@ public class OnboardingViewModel(
 
     init {
         viewModelScope.launch {
-            val isCompleted = try {
-                settingsDatastore.isOnboardingCompleted.first()
-            } catch (_: IOException) {
-                false
-            }
-            if (isCompleted) {
+            if (settingsRepository.isOnboardingCompleted().first()) {
                 openHome()
             } else {
                 uiState.value = UiState.Ready
@@ -46,9 +40,7 @@ public class OnboardingViewModel(
         if (!uiState.compareAndSet(state, UiState.Saving)) return
 
         viewModelScope.launch {
-            try {
-                settingsDatastore.completeOnboarding()
-            } catch (_: IOException) {
+            if (!settingsRepository.completeOnboarding()) {
                 uiState.value = UiState.SaveFailed
                 return@launch
             }

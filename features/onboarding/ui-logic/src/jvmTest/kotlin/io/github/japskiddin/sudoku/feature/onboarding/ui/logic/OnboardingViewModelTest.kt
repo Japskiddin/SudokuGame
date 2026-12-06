@@ -4,6 +4,8 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.core.IOException
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.emptyPreferences
+import io.github.japskiddin.sudoku.data.SettingsDataSourceImpl
+import io.github.japskiddin.sudoku.data.SettingsRepositoryImpl
 import io.github.japskiddin.sudoku.datastore.SettingsDatastore
 import io.github.japskiddin.sudoku.feature.onboarding.ui.logic.OnboardingViewModel.UiState
 import io.github.japskiddin.sudoku.navigation.AppNavigatorImpl
@@ -30,7 +32,7 @@ class OnboardingViewModelTest {
         Dispatchers.setMain(StandardTestDispatcher(testScheduler))
         try {
             val dataStore = TestPreferences()
-            val settings = SettingsDatastore(dataStore)
+            val settings = SettingsRepositoryImpl(SettingsDataSourceImpl(SettingsDatastore(dataStore)))
             val navigator = AppNavigatorImpl()
             val viewModel = OnboardingViewModel(settings, navigator)
             val openHome = NavigationIntent.NavigateTo(
@@ -47,14 +49,14 @@ class OnboardingViewModelTest {
             viewModel.onFinish()
             runCurrent()
             assertEquals(UiState.SaveFailed, viewModel.uiState.value)
-            assertFalse(settings.isOnboardingCompleted.first())
+            assertFalse(settings.isOnboardingCompleted().first())
             assertTrue(navigator.navigationChannel.tryReceive().isFailure)
 
             dataStore.canWrite = true
             viewModel.onFinish()
             viewModel.onFinish()
             runCurrent()
-            assertTrue(settings.isOnboardingCompleted.first())
+            assertTrue(settings.isOnboardingCompleted().first())
             assertEquals(openHome, navigator.navigationChannel.tryReceive().getOrThrow())
             assertTrue(navigator.navigationChannel.tryReceive().isFailure)
 

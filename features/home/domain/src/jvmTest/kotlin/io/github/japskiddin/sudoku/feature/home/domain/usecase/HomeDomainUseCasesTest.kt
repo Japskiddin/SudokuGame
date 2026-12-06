@@ -79,6 +79,8 @@ private class FakeSettingsRepository(
     private val gameMode: MutableStateFlow<GameMode>,
     val isSaveGameMode: MutableStateFlow<Boolean>,
 ) : SettingsRepository {
+    override fun isOnboardingCompleted(): Flow<Boolean> = flowOf(false)
+    override suspend fun completeOnboarding(): Boolean = true
     override suspend fun setMistakesLimit(enabled: Boolean) = Unit
     override fun isMistakesLimit(): Flow<Boolean> = flowOf(false)
     override suspend fun setShowTimer(enabled: Boolean) = Unit

@@ -6,6 +6,11 @@ import kotlinx.coroutines.flow.Flow
 
 @Suppress("TooManyFunctions")
 public interface SettingsRepository {
+    public fun isOnboardingCompleted(): Flow<Boolean>
+
+    /** Returns false if the completion could not be saved due to an I/O error. */
+    public suspend fun completeOnboarding(): Boolean
+
     public suspend fun setMistakesLimit(enabled: Boolean)
 
     public fun isMistakesLimit(): Flow<Boolean>
