@@ -10,16 +10,14 @@ import kotlinx.coroutines.flow.combine
 public class GetGameModePreferenceUseCase(
     private val settingsRepository: SettingsRepository
 ) {
-    public operator fun invoke(): Flow<GameMode> {
-        return combine(
-            settingsRepository.getGameMode(),
-            settingsRepository.isSaveGameMode()
-        ) { gameMode, isSave ->
-            if (isSave) {
-                gameMode
-            } else {
-                GameMode.Initial
-            }
+    public operator fun invoke(): Flow<GameMode> = combine(
+        settingsRepository.getGameMode(),
+        settingsRepository.isSaveGameMode()
+    ) { gameMode, isSave ->
+        if (isSave) {
+            gameMode
+        } else {
+            GameMode.Initial
         }
     }
 }
