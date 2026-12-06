@@ -77,7 +77,7 @@ import org.jetbrains.compose.resources.stringResource
 import kotlin.random.Random
 import io.github.japskiddin.sudoku.core.ui.resources.Res as CoreUiRes
 
-private val historyFiltersSaver = mapSaver<HistoryFilters>(
+private val historyFiltersSaver = mapSaver(
     save = {
         mapOf(
             "type" to it.type?.name,
