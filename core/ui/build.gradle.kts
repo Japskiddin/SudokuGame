@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.app.compose)
     alias(libs.plugins.app.test)
     alias(libs.plugins.app.detekt)
+    alias(libs.plugins.compose.stability.analyzer)
 }
 
 kotlin {

@@ -39,6 +39,8 @@ tracer = "1.6.1"
 
 caupain = "1.11.2"
 
+compose-stability-analyzer = "0.15.0"
+
 # Used directly in gradle plugins
 
 android-minSdk = "26"
@@ -171,6 +173,7 @@ androidx-room = { id = "androidx.room", version.ref = "androidx-room" }
 detekt = { id = "dev.detekt", version.ref = "detekt" }
 tracer = { id = "ru.ok.tracer", version.ref = "tracer" }
 caupain = { id = "com.deezer.caupain", version.ref = "caupain" }
+compose-stability-analyzer = { id = "com.github.skydoves.compose.stability.analyzer", version.ref = "compose-stability-analyzer" }
 
 # region Project internal convention plugins
 app-multiplatform = { id = "app.multiplatform", version = "unspecified" }

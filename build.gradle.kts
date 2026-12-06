@@ -13,6 +13,7 @@ plugins {
     alias(libs.plugins.androidx.room) apply false
     alias(libs.plugins.detekt) apply false
     alias(libs.plugins.caupain)
+    alias(libs.plugins.compose.stability.analyzer) apply false
 }
 
 tasks.register("clean", Delete::class) {
