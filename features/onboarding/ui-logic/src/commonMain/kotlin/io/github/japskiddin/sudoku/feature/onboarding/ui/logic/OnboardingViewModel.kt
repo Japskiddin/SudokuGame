@@ -12,7 +12,6 @@ import io.github.japskiddin.sudoku.navigation.AppNavigator
 import io.github.japskiddin.sudoku.navigation.Destination
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
@@ -23,8 +22,8 @@ public class OnboardingViewModel(
     private val settingsDatastore: SettingsDatastore,
     private val appNavigator: AppNavigator,
 ) : ViewModel() {
-    private val mutableUiState = MutableStateFlow(UiState.Loading)
-    public val uiState: StateFlow<UiState> = mutableUiState.asStateFlow()
+    public val uiState: StateFlow<UiState>
+        field = MutableStateFlow(UiState.Loading)
 
     init {
         viewModelScope.launch {
@@ -36,21 +35,21 @@ public class OnboardingViewModel(
             if (isCompleted) {
                 openHome()
             } else {
-                mutableUiState.value = UiState.Ready
+                uiState.value = UiState.Ready
             }
         }
     }
 
     public fun onFinish() {
-        val state = mutableUiState.value
+        val state = uiState.value
         if (state != UiState.Ready && state != UiState.SaveFailed) return
-        if (!mutableUiState.compareAndSet(state, UiState.Saving)) return
+        if (!uiState.compareAndSet(state, UiState.Saving)) return
 
         viewModelScope.launch {
             try {
                 settingsDatastore.completeOnboarding()
             } catch (_: IOException) {
-                mutableUiState.value = UiState.SaveFailed
+                uiState.value = UiState.SaveFailed
                 return@launch
             }
             openHome()
