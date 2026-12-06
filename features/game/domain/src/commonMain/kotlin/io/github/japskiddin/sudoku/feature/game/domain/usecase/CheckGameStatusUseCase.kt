@@ -16,13 +16,11 @@ public class CheckGameStatusUseCase(
         solvedBoard: BoardList,
         mistakes: Int,
         difficulty: GameDifficulty
-    ): GameStatus {
-        return withContext(appDispatchers.default) {
-            when {
-                isGameFailed(mistakes, difficulty) -> GameStatus.FAILED
-                isGameCompleted(board, solvedBoard) -> GameStatus.COMPLETED
-                else -> GameStatus.IN_PROGRESS
-            }
+    ): GameStatus = withContext(appDispatchers.default) {
+        when {
+            isGameFailed(mistakes, difficulty) -> GameStatus.FAILED
+            isGameCompleted(board, solvedBoard) -> GameStatus.COMPLETED
+            else -> GameStatus.IN_PROGRESS
         }
     }
 

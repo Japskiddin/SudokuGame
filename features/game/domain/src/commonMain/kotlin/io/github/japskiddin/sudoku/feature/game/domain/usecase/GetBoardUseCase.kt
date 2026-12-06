@@ -9,7 +9,6 @@ import io.github.japskiddin.sudoku.core.model.Board
 public class GetBoardUseCase(
     private val boardRepository: BoardRepository
 ) {
-    public suspend operator fun invoke(uid: Long): Board {
-        return boardRepository.get(uid) ?: throw BoardNotFoundException("Board with $uid not found")
-    }
+    public suspend operator fun invoke(uid: Long): Board =
+        boardRepository.get(uid) ?: throw BoardNotFoundException("Board with $uid not found")
 }
