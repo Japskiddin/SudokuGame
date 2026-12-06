@@ -209,16 +209,10 @@ private fun Game(
         if (action == ToolAction.RESET) showResetDialog = true else onToolClick(action)
     }
 
-    val wakeModifier = if (supportsKeepScreenOn && preferencesState.isKeepScreenOn) {
-        Modifier.keepScreenOn()
-    } else {
-        Modifier
-    }
-
+    val shouldKeepScreenOn = supportsKeepScreenOn && preferencesState.isKeepScreenOn
     BoxWithConstraints(
-        modifier = Modifier
-            .then(modifier)
-            .then(wakeModifier)
+        modifier = modifier
+            .then(if (shouldKeepScreenOn) Modifier.keepScreenOn() else Modifier)
             .pauseOnEscape(onMenuClick)
             .safeDrawingPadding()
             .padding(12.dp),

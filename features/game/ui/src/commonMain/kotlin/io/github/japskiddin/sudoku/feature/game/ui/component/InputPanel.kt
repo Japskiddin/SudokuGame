@@ -48,9 +48,10 @@ internal fun InputPanel(
         val rowCount = ceil(gameType.size.toFloat() / maxKeysPerRow).toInt()
         val keysPerRow = ceil(gameType.size.toFloat() / rowCount).toInt()
         Column {
-            (1..gameType.size).chunked(keysPerRow).forEach { values ->
+            for (firstKey in 1..gameType.size step keysPerRow) {
+                val lastKey = minOf(firstKey + keysPerRow - 1, gameType.size)
                 InputPanelContentRow(
-                    values = values,
+                    values = firstKey..lastKey,
                     board = board,
                     showRemainingNumbers = showRemainingNumbers,
                     onClick = onClick,
@@ -64,7 +65,7 @@ internal fun InputPanel(
 private fun InputPanelContentRow(
     board: BoardList,
     showRemainingNumbers: Boolean,
-    values: List<Int>,
+    values: IntRange,
     modifier: Modifier = Modifier,
     onClick: (Int) -> Unit,
 ) {
@@ -72,7 +73,7 @@ private fun InputPanelContentRow(
         modifier = modifier.fillMaxWidth(),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        values.forEach { value ->
+        for (value in values) {
             val counter = board.countByValue(value)
             InputButton(
                 modifier = Modifier.weight(1f),
