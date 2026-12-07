@@ -202,49 +202,32 @@ private fun Game(
     onMenuClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val gameState = state.gameState
-    val preferencesState = state.preferencesState
     var showResetDialog by rememberSaveable { mutableStateOf(false) }
     val onToolSelected: (ToolAction) -> Unit = { action ->
         if (action == ToolAction.RESET) showResetDialog = true else onToolClick(action)
     }
 
-    val shouldKeepScreenOn = supportsKeepScreenOn && preferencesState.isKeepScreenOn
-    BoxWithConstraints(
+    val shouldKeepScreenOn = supportsKeepScreenOn && state.preferencesState.isKeepScreenOn
+    Column(
         modifier = modifier
             .then(if (shouldKeepScreenOn) Modifier.keepScreenOn() else Modifier)
             .pauseOnEscape(onMenuClick)
             .safeDrawingPadding()
             .padding(12.dp),
-        contentAlignment = Alignment.Center,
     ) {
-        val sideBySide = maxWidth >= 520.dp && (maxWidth >= maxHeight || maxWidth >= 720.dp)
-        if (sideBySide) {
-            val panelWidth = (maxWidth * 0.42f).coerceIn(240.dp, 420.dp)
-            SideBySideGame(
-                gameState = gameState,
-                preferencesState = preferencesState,
-                elapsedTime = elapsedTime,
-                boardSize = minOf(maxWidth - panelWidth - SidePanelSpacing, maxHeight, BoardMaxSize),
-                panelWidth = panelWidth,
-                onSelectCell = onSelectCell,
-                onInputCell = onInputCell,
-                onToolClick = onToolSelected,
-                onMenuClick = onMenuClick,
-            )
-        } else {
-            StackedGame(
-                gameState = gameState,
-                preferencesState = preferencesState,
-                elapsedTime = elapsedTime,
-                scrollable = maxHeight < 460.dp,
-                showToolLabels = maxWidth >= 300.dp && maxHeight >= 540.dp,
-                onSelectCell = onSelectCell,
-                onInputCell = onInputCell,
-                onToolClick = onToolSelected,
-                onMenuClick = onMenuClick,
-            )
-        }
+        GameMenuButton(
+            modifier = Modifier.align(Alignment.End),
+            onMenuClick = onMenuClick,
+        )
+        Spacer(modifier = Modifier.height(6.dp))
+        GameLayout(
+            state = state,
+            elapsedTime = elapsedTime,
+            onSelectCell = onSelectCell,
+            onInputCell = onInputCell,
+            onToolClick = onToolSelected,
+            modifier = Modifier.fillMaxSize(),
+        )
     }
 
     GameDialog(
@@ -262,6 +245,47 @@ private fun Game(
 }
 
 @Composable
+private fun GameLayout(
+    state: UiState.Game,
+    elapsedTime: StateFlow<Long>,
+    onSelectCell: (BoardCell) -> Unit,
+    onInputCell: (Int) -> Unit,
+    onToolClick: (ToolAction) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    BoxWithConstraints(
+        modifier = modifier,
+        contentAlignment = Alignment.Center,
+    ) {
+        val sideBySide = maxWidth >= 520.dp && (maxWidth >= maxHeight || maxWidth >= 720.dp)
+        if (sideBySide) {
+            val panelWidth = (maxWidth * 0.42f).coerceIn(240.dp, 420.dp)
+            SideBySideGame(
+                gameState = state.gameState,
+                preferencesState = state.preferencesState,
+                elapsedTime = elapsedTime,
+                boardSize = minOf(maxWidth - panelWidth - SidePanelSpacing, maxHeight, BoardMaxSize),
+                panelWidth = panelWidth,
+                onSelectCell = onSelectCell,
+                onInputCell = onInputCell,
+                onToolClick = onToolClick,
+            )
+        } else {
+            StackedGame(
+                gameState = state.gameState,
+                preferencesState = state.preferencesState,
+                elapsedTime = elapsedTime,
+                scrollable = maxHeight < 460.dp,
+                showToolLabels = maxWidth >= 300.dp && maxHeight >= 540.dp,
+                onSelectCell = onSelectCell,
+                onInputCell = onInputCell,
+                onToolClick = onToolClick,
+            )
+        }
+    }
+}
+
+@Composable
 private fun SideBySideGame(
     gameState: GameUiState,
     preferencesState: PreferencesUiState,
@@ -271,7 +295,6 @@ private fun SideBySideGame(
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
     onToolClick: (ToolAction) -> Unit,
-    onMenuClick: () -> Unit,
 ) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
@@ -291,10 +314,6 @@ private fun SideBySideGame(
             modifier = Modifier.width(panelWidth).verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
-            GameMenuButton(
-                modifier = Modifier.align(Alignment.End),
-                onMenuClick = onMenuClick,
-            )
             InfoPanel(
                 type = gameState.type,
                 difficulty = gameState.difficulty,
@@ -329,7 +348,6 @@ private fun StackedGame(
     onSelectCell: (BoardCell) -> Unit,
     onInputCell: (Int) -> Unit,
     onToolClick: (ToolAction) -> Unit,
-    onMenuClick: () -> Unit,
 ) {
     val heightModifier = if (scrollable) Modifier.verticalScroll(rememberScrollState()) else Modifier.fillMaxHeight()
     Column(
@@ -337,11 +355,6 @@ private fun StackedGame(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier.widthIn(max = BoardMaxSize).then(heightModifier),
     ) {
-        GameMenuButton(
-            modifier = Modifier.align(Alignment.End),
-            onMenuClick = onMenuClick,
-        )
-        Spacer(modifier = Modifier.height(6.dp))
         InfoPanel(
             type = gameState.type,
             difficulty = gameState.difficulty,
