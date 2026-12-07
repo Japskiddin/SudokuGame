@@ -1,0 +1,524 @@
+<af>
+• Die speelbord en syferknoppies pas beter by verskillende skermgroottes.
+• Filtreer jou spelgeskiedenis volgens bordgrootte, speeltyd, moeilikheidsgraad en status.
+• Die gids wat met die eerste gebruik verskyn, is opgeknap.
+• Die geskiedenisskerm maak nie meer dubbel oop as jy vinnig tik nie.
+</af>
+
+<am>
+• የሱዶኩ ሰሌዳና የቁጥር አዝራሮች ከተለያዩ የማያ ገጽ መጠኖች ጋር በተሻለ ሁኔታ ይስማማሉ።
+• የጨዋታ ታሪክን በሰሌዳ መጠን፣ በጨዋታ ጊዜ፣ በችግር ደረጃና በሁኔታ ማጣራት ይቻላል።
+• ጨዋታውን ለመጀመሪያ ጊዜ ሲከፍቱ የሚታየው መመሪያ ተዘምኗል።
+• ፈጥነው በተደጋጋሚ ሲነኩ የታሪክ ገጹ ብዙ ጊዜ እንዲከፈት ያደርግ የነበረው ስህተት ተስተካክሏል።
+</am>
+
+<ar>
+• تتكيف لوحة السودوكو وأزرار الأرقام بشكل أفضل مع أحجام الشاشات المختلفة.
+• يمكنك تصفية سجل اللعب حسب حجم اللوحة ومدة اللعب ومستوى الصعوبة وحالة اللعبة.
+• تم تحديث الدليل الذي يظهر عند تشغيل اللعبة لأول مرة.
+• تم إصلاح مشكلة فتح شاشة السجل أكثر من مرة عند النقر السريع المتكرر.
+</ar>
+
+<az-AZ>
+• Sudoku lövhəsi və rəqəm düymələri müxtəlif ekran ölçülərinə daha yaxşı uyğunlaşır.
+• Oyun tarixçəsini lövhənin ölçüsünə, oyun müddətinə, çətinlik səviyyəsinə və statusa görə filtrləmək olar.
+• İlk açılışda göstərilən təlimat yeniləndi.
+• Ardıcıl sürətli toxunuşlar zamanı tarixçə ekranının bir neçə dəfə açılması düzəldildi.
+</az-AZ>
+
+<be>
+• Поле судоку і кнопкі з лічбамі лепш прыстасоўваюцца да розных памераў экрана.
+• Гісторыю партый можна фільтраваць паводле памеру поля, часу гульні, складанасці і статусу.
+• Абнавілі навучанне пры першым запуску.
+• Выправілі паўторнае адкрыццё экрана гісторыі пры хуткіх націсканнях.
+</be>
+
+<bg>
+• Полето за судоку и бутоните с цифри се адаптират по-добре към различни размери на екрана.
+• Филтрирайте историята на игрите по размер на полето, време за игра, трудност и статус.
+• Обновихме ръководството, което се показва при първото стартиране.
+• Отстранихме проблем, при който бързите последователни докосвания отваряха екрана с историята няколко пъти.
+</bg>
+
+<bn-BD>
+• সুডোকুর ছক ও সংখ্যার বোতাম এখন বিভিন্ন আকারের স্ক্রিনে আরও ভালোভাবে মানিয়ে যায়।
+• ছকের আকার, খেলার সময়, কঠিনতার স্তর ও খেলার অবস্থা অনুযায়ী খেলার ইতিহাস ফিল্টার করা যায়।
+• প্রথমবার গেম খোলার সময় দেখানো নির্দেশিকা হালনাগাদ করা হয়েছে।
+• দ্রুত বারবার ট্যাপ করলে ইতিহাসের স্ক্রিন একাধিকবার খুলে যাওয়ার সমস্যা ঠিক করা হয়েছে।
+</bn-BD>
+
+<ca>
+• La graella i els botons numèrics s’adapten millor a diferents mides de pantalla.
+• Filtra l’historial de partides per mida de la graella, temps de joc, dificultat i estat.
+• Hem actualitzat la guia que es mostra en obrir el joc per primer cop.
+• Hem corregit un error que obria la pantalla de l’historial més d’una vegada amb tocs ràpids.
+</ca>
+
+<cs-CZ>
+• Hrací mřížka a tlačítka s čísly se lépe přizpůsobí různým velikostem obrazovky.
+• Historii her můžete filtrovat podle velikosti mřížky, doby hraní, obtížnosti a stavu.
+• Upravili jsme návod, který se zobrazí při prvním spuštění.
+• Opravili jsme opakované otevírání historie při rychlém klepání.
+</cs-CZ>
+
+<da-DK>
+• Sudokubrættet og talknapperne tilpasser sig bedre til forskellige skærmstørrelser.
+• Filtrér spilhistorikken efter brættets størrelse, spilletid, sværhedsgrad og status.
+• Vi har opdateret guiden, der vises, første gang du åbner spillet.
+• Vi har rettet en fejl, hvor hurtige tryk åbnede historikken flere gange.
+</da-DK>
+
+<de-DE>
+• Das Sudoku-Feld und die Zifferntasten passen sich besser an unterschiedliche Bildschirmgrößen an.
+• Der Spielverlauf lässt sich nach Feldgröße, Spielzeit, Schwierigkeitsgrad und Status filtern.
+• Die Anleitung beim ersten Start wurde überarbeitet.
+• Ein Fehler wurde behoben, durch den sich der Spielverlauf bei schnellem Antippen mehrfach öffnete.
+</de-DE>
+
+<el-GR>
+• Το πλέγμα του Σουντόκου και τα αριθμητικά κουμπιά προσαρμόζονται καλύτερα σε διαφορετικά μεγέθη οθόνης.
+• Φιλτράρετε το ιστορικό παιχνιδιών κατά μέγεθος πλέγματος, χρόνο παιχνιδιού, δυσκολία και κατάσταση.
+• Ανανεώσαμε τον οδηγό που εμφανίζεται κατά την πρώτη εκκίνηση.
+• Διορθώσαμε ένα σφάλμα που άνοιγε την οθόνη ιστορικού πολλές φορές με γρήγορα διαδοχικά πατήματα.
+</el-GR>
+
+<en-US>
+• The Sudoku grid and number buttons adapt better to different screen sizes.
+• Filter your game history by grid size, play time, difficulty, and status.
+• We updated the guide shown when you first open the game.
+• Fixed a bug that opened the History screen multiple times after quick taps.
+</en-US>
+
+<es-419>
+• El tablero de sudoku y los botones numéricos se adaptan mejor a distintos tamaños de pantalla.
+• Filtra el historial de partidas por tamaño del tablero, tiempo de juego, dificultad y estado.
+• Actualizamos la guía que aparece al abrir el juego por primera vez.
+• Corregimos un error que abría la pantalla del historial varias veces al tocar rápidamente.
+</es-419>
+
+<es-ES>
+• La cuadrícula de sudoku y los botones numéricos se adaptan mejor a distintos tamaños de pantalla.
+• Filtra el historial de partidas por tamaño de la cuadrícula, tiempo de juego, dificultad y estado.
+• Hemos actualizado la guía que aparece al abrir el juego por primera vez.
+• Hemos corregido un error que abría varias veces la pantalla del historial al pulsar rápidamente.
+</es-ES>
+
+<et>
+• Sudokuruudustik ja numbrinupud kohanduvad paremini eri ekraanisuurustega.
+• Mänguajalugu saab filtreerida ruudustiku suuruse, mänguaja, raskusastme ja oleku järgi.
+• Uuendasime esmakäivitamisel kuvatavat juhendit.
+• Parandasime vea, mille tõttu avanes ajaloo vaade kiirel puudutamisel mitu korda.
+</et>
+
+<eu-ES>
+• Sudoku-sareta eta zenbaki-botoiak hobeto egokitzen dira pantaila-tamaina desberdinetara.
+• Partiden historia saretaren tamainaren, jokatzeko denboraren, zailtasunaren eta egoeraren arabera iragaz dezakezu.
+• Jokoa lehen aldiz irekitzean agertzen den gida eguneratu dugu.
+• Ukipen azkar eta jarraituen ondorioz historiaren pantaila behin baino gehiagotan irekitzen zuen akatsa konpondu dugu.
+</eu-ES>
+
+<fa>
+• جدول سودوکو و دکمه‌های اعداد بهتر با اندازه‌های مختلف صفحه سازگار می‌شوند.
+• تاریخچهٔ بازی‌ها را بر اساس اندازهٔ جدول، مدت بازی، درجهٔ سختی و وضعیت فیلتر کنید.
+• راهنمایی که در اولین اجرای بازی نمایش داده می‌شود به‌روز شد.
+• مشکل باز شدن چندبارهٔ صفحهٔ تاریخچه هنگام ضربه‌های سریع و پیاپی برطرف شد.
+</fa>
+
+<fi-FI>
+• Sudokuruudukko ja numeropainikkeet mukautuvat paremmin erikokoisille näytöille.
+• Suodata pelihistoriaa ruudukon koon, peliajan, vaikeustason ja tilan mukaan.
+• Päivitimme ensimmäisellä käynnistyskerralla näkyvän oppaan.
+• Korjasimme virheen, joka avasi historianäkymän useita kertoja nopeasti napautettaessa.
+</fi-FI>
+
+<fil>
+• Mas umaangkop na ang Sudoku grid at mga button ng numero sa iba't ibang laki ng screen.
+• I-filter ang kasaysayan ng mga laro ayon sa laki ng grid, tagal ng paglalaro, antas ng hirap, at katayuan.
+• In-update namin ang gabay na lumalabas sa unang pagbukas ng laro.
+• Inayos namin ang bug na paulit-ulit na nagbubukas sa screen ng kasaysayan kapag mabilis na nagta-tap.
+</fil>
+
+<fr-CA>
+• La grille de sudoku et les boutons numériques s’adaptent mieux aux différentes tailles d’écran.
+• Filtrez l’historique des parties par taille de grille, durée de jeu, difficulté et état.
+• Nous avons mis à jour le guide qui s’affiche à la première ouverture du jeu.
+• Nous avons corrigé un problème qui ouvrait l’écran de l’historique plusieurs fois lors de pressions rapides.
+</fr-CA>
+
+<fr-FR>
+• La grille de sudoku et les touches numériques s’adaptent mieux aux différentes tailles d’écran.
+• Filtrez l’historique des parties par taille de grille, durée de jeu, difficulté et statut.
+• Nous avons remanié le guide qui s’affiche au premier lancement.
+• Nous avons corrigé un bug qui ouvrait plusieurs fois l’écran de l’historique en cas d’appuis rapides.
+</fr-FR>
+
+<gl-ES>
+• A cuadrícula de sudoku e os botóns numéricos adáptanse mellor a distintos tamaños de pantalla.
+• Filtra o historial de partidas por tamaño da cuadrícula, tempo de xogo, dificultade e estado.
+• Actualizamos a guía que aparece ao abrir o xogo por primeira vez.
+• Corriximos un erro que abría a pantalla do historial varias veces con toques rápidos.
+</gl-ES>
+
+<gu>
+• સુડોકુની ગ્રીડ અને આંકડાનાં બટન અલગ-અલગ કદની સ્ક્રીનને વધુ સારી રીતે અનુકૂળ થાય છે.
+• રમતનો ઇતિહાસ ગ્રીડના કદ, રમતના સમય, મુશ્કેલીના સ્તર અને સ્થિતિ પ્રમાણે ફિલ્ટર કરી શકાય છે.
+• પહેલી વાર રમત ખોલતી વખતે દેખાતી માર્ગદર્શિકા અપડેટ કરી છે.
+• ઝડપથી વારંવાર ટેપ કરવાથી ઇતિહાસની સ્ક્રીન એકથી વધુ વાર ખૂલતી હતી. આ ખામી સુધારી છે.
+</gu>
+
+<hi-IN>
+• सुडोकू की ग्रिड और अंकों के बटन अब अलग-अलग स्क्रीन आकारों के हिसाब से बेहतर ढंग से ढलते हैं।
+• ग्रिड के आकार, खेलने के समय, कठिनाई और स्थिति के आधार पर खेल का इतिहास फ़िल्टर करें।
+• पहली बार गेम खोलने पर दिखने वाली गाइड अपडेट की गई है।
+• जल्दी-जल्दी टैप करने पर इतिहास स्क्रीन के बार-बार खुलने की समस्या ठीक की गई है।
+</hi-IN>
+
+<hr>
+• Mreža sudokua i tipke s brojevima bolje se prilagođavaju različitim veličinama zaslona.
+• Povijest igara možete filtrirati prema veličini mreže, vremenu igranja, težini i statusu.
+• Ažurirali smo vodič koji se prikazuje pri prvom pokretanju.
+• Ispravili smo pogrešku zbog koje se zaslon povijesti otvarao više puta pri brzim uzastopnim dodirima.
+</hr>
+
+<hu-HU>
+• A sudoku rácsa és a számgombok jobban igazodnak a különböző képernyőméretekhez.
+• A játékelőzmények rácsméret, játékidő, nehézség és állapot szerint szűrhetők.
+• Megújult az első indításkor megjelenő útmutató.
+• Javítottuk azt a hibát, amely miatt gyors koppintásoknál többször is megnyílt az előzmények képernyője.
+</hu-HU>
+
+<hy-AM>
+• Սուդոկուի դաշտն ու թվային կոճակներն ավելի լավ են հարմարվում տարբեր չափերի էկրաններին։
+• Խաղերի պատմությունը կարող եք զտել ըստ դաշտի չափի, խաղի տևողության, բարդության և կարգավիճակի։
+• Թարմացրել ենք առաջին գործարկման ժամանակ ցուցադրվող ուղեցույցը։
+• Շտկել ենք սխալը, որի հետևանքով արագ հաջորդական հպումներից պատմության էկրանը բացվում էր մի քանի անգամ։
+</hy-AM>
+
+<id>
+• Papan Sudoku dan tombol angka kini lebih sesuai dengan berbagai ukuran layar.
+• Filter riwayat permainan berdasarkan ukuran papan, durasi bermain, tingkat kesulitan, dan status.
+• Panduan yang muncul saat game pertama kali dibuka telah diperbarui.
+• Kami memperbaiki bug yang membuat layar Riwayat terbuka beberapa kali saat diketuk dengan cepat.
+</id>
+
+<is-IS>
+• Sudoku-borðið og talnahnapparnir laga sig betur að mismunandi skjástærðum.
+• Síaðu leikjasöguna eftir stærð borðsins, leiktíma, erfiðleikastigi og stöðu.
+• Við uppfærðum leiðbeiningarnar sem birtast þegar leikurinn er opnaður í fyrsta sinn.
+• Við laguðum villu sem olli því að leikjasagan opnaðist oftar en einu sinni við snöggar endurteknar snertingar.
+</is-IS>
+
+<it-IT>
+• La griglia del sudoku e i pulsanti numerici si adattano meglio a schermi di diverse dimensioni.
+• Filtra la cronologia delle partite per dimensione della griglia, tempo di gioco, difficoltà e stato.
+• Abbiamo aggiornato la guida che compare al primo avvio del gioco.
+• Abbiamo risolto un problema per cui la schermata della cronologia si apriva più volte con tocchi rapidi.
+</it-IT>
+
+<iw-IL>
+• לוח הסודוקו וכפתורי המספרים מתאימים עכשיו טוב יותר לגדלים שונים של מסכים.
+• אפשר לסנן את היסטוריית המשחקים לפי גודל הלוח, זמן משחק, דרגת קושי וסטטוס.
+• עדכנו את המדריך שמופיע בפתיחה הראשונה של המשחק.
+• תיקנו תקלה שפתחה את מסך ההיסטוריה כמה פעמים בעקבות הקשות מהירות.
+</iw-IL>
+
+<ja-JP>
+• 数独の盤面と数字ボタンが、さまざまな画面サイズに合わせて表示されるようになりました。
+• プレイ履歴を盤面のサイズ、プレイ時間、難易度、進行状況で絞り込めるようになりました。
+• 初回起動時に表示されるガイドをリニューアルしました。
+• すばやく連続でタップすると履歴画面が重複して開く不具合を修正しました。
+</ja-JP>
+
+<ka-GE>
+• სუდოკუს დაფა და რიცხვების ღილაკები უკეთ ერგება სხვადასხვა ზომის ეკრანს.
+• თამაშების ისტორია შეგიძლიათ გაფილტროთ დაფის ზომის, თამაშის ხანგრძლივობის, სირთულისა და სტატუსის მიხედვით.
+• განვაახლეთ გზამკვლევი, რომელიც თამაშის პირველად გახსნისას ჩანს.
+• გამოვასწორეთ შეცდომა, რომლის გამოც სწრაფი, განმეორებითი შეხებისას ისტორიის ეკრანი რამდენჯერმე იხსნებოდა.
+</ka-GE>
+
+<kk>
+• Судоку тақтасы мен сан батырмалары әртүрлі экран өлшемдеріне жақсырақ бейімделеді.
+• Ойын тарихын тақта өлшемі, ойын ұзақтығы, қиындық деңгейі және күйі бойынша сүзуге болады.
+• Ойын алғаш ашылғанда көрсетілетін нұсқаулық жаңартылды.
+• Жылдам бірнеше рет басқанда тарих экранының қайта ашылуына себеп болған қате түзетілді.
+</kk>
+
+<km-KH>
+• ក្រឡាស៊ូដូគូ និងប៊ូតុងលេខសម្របបានកាន់តែល្អទៅនឹងទំហំអេក្រង់ផ្សេងៗ។
+• ត្រងប្រវត្តិហ្គេមតាមទំហំក្រឡា រយៈពេលលេង កម្រិតលំបាក និងស្ថានភាព។
+• បានធ្វើបច្ចុប្បន្នភាពការណែនាំដែលបង្ហាញនៅពេលបើកហ្គេមលើកដំបូង។
+• បានជួសជុលបញ្ហាដែលធ្វើឱ្យអេក្រង់ប្រវត្តិបើកច្រើនដងពេលចុចលឿនជាប់គ្នា។
+</km-KH>
+
+<kn-IN>
+• ಸುಡೋಕು ಗ್ರಿಡ್ ಮತ್ತು ಸಂಖ್ಯೆಯ ಬಟನ್‌ಗಳು ವಿವಿಧ ಗಾತ್ರದ ಪರದೆಗಳಿಗೆ ಈಗ ಇನ್ನಷ್ಟು ಚೆನ್ನಾಗಿ ಹೊಂದಿಕೊಳ್ಳುತ್ತವೆ.
+• ಗ್ರಿಡ್ ಗಾತ್ರ, ಆಟದ ಅವಧಿ, ಕಠಿಣತೆಯ ಮಟ್ಟ ಮತ್ತು ಸ್ಥಿತಿಯ ಆಧಾರದಲ್ಲಿ ಆಟದ ಇತಿಹಾಸವನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಬಹುದು.
+• ಮೊದಲ ಬಾರಿಗೆ ಆಟವನ್ನು ತೆರೆದಾಗ ಕಾಣುವ ಮಾರ್ಗದರ್ಶಿಯನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ.
+• ಬೇಗನೆ ಪದೇಪದೇ ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ ಇತಿಹಾಸದ ಪರದೆ ಹಲವು ಬಾರಿ ತೆರೆಯುತ್ತಿದ್ದ ದೋಷವನ್ನು ಸರಿಪಡಿಸಲಾಗಿದೆ.
+</kn-IN>
+
+<ko-KR>
+• 스도쿠 보드와 숫자 버튼이 다양한 화면 크기에 더 잘 맞도록 개선했어요.
+• 보드 크기, 플레이 시간, 난이도, 진행 상태로 플레이 기록을 필터링할 수 있어요.
+• 게임을 처음 실행할 때 표시되는 가이드를 새롭게 꾸몄어요.
+• 빠르게 연속으로 탭하면 기록 화면이 여러 번 열리던 오류를 수정했어요.
+</ko-KR>
+
+<ky-KG>
+• Судоку талаасы жана сан баскычтары ар кандай өлчөмдөгү экрандарга жакшыраак ыңгайлашат.
+• Оюн тарыхын талаанын өлчөмү, ойноо убактысы, кыйындык деңгээли жана абалы боюнча чыпкалай аласыз.
+• Оюнду биринчи жолу ачканда көрсөтүлүүчү нускама жаңыртылды.
+• Тез-тез басканда тарых экраны бир нече жолу ачылып калган ката оңдолду.
+</ky-KG>
+
+<lo-LA>
+• ຕາຕະລາງຊູໂດກູ ແລະປຸ່ມຕົວເລກປັບໃຫ້ເໝາະກັບຂະໜາດໜ້າຈໍຕ່າງໆ ໄດ້ດີຂຶ້ນ.
+• ກັ່ນຕອງປະຫວັດການຫຼິ້ນຕາມຂະໜາດຕາຕະລາງ, ເວລາຫຼິ້ນ, ລະດັບຄວາມຍາກ ແລະສະຖານະ.
+• ອັບເດດຄູ່ມືທີ່ສະແດງເມື່ອເປີດເກມຄັ້ງທຳອິດ.
+• ແກ້ໄຂບັນຫາໜ້າປະຫວັດເປີດຫຼາຍຄັ້ງເມື່ອແຕະຕິດຕໍ່ກັນໄວໆ.
+</lo-LA>
+
+<lt>
+• Sudoku tinklelis ir skaičių mygtukai geriau prisitaiko prie įvairių dydžių ekranų.
+• Žaidimų istoriją galite filtruoti pagal tinklelio dydį, žaidimo trukmę, sudėtingumą ir būseną.
+• Atnaujinome pirmą kartą paleidus žaidimą rodomą vadovą.
+• Ištaisėme klaidą, dėl kurios greitai kelis kartus bakstelėjus istorijos ekranas atsidarydavo pakartotinai.
+</lt>
+
+<lv>
+• Sudoku režģis un ciparu pogas labāk pielāgojas dažādiem ekrāna izmēriem.
+• Spēļu vēsturi var filtrēt pēc režģa izmēra, spēles ilguma, grūtības pakāpes un statusa.
+• Atjauninājām pamācību, kas redzama, pirmoreiz atverot spēli.
+• Izlabojām kļūdu, kuras dēļ, ātri pieskaroties vairākas reizes, vēstures ekrāns tika atvērts atkārtoti.
+</lv>
+
+<mk-MK>
+• Таблата за судоку и копчињата со броеви подобро се приспособуваат на различни големини на екранот.
+• Филтрирајте ја историјата на игрите според големината на таблата, времетраењето, тежината и статусот.
+• Го обновивме упатството што се прикажува при првото отворање на играта.
+• Поправивме грешка поради која екранот со историјата се отвораше повеќепати при брзи допири.
+</mk-MK>
+
+<ml-IN>
+• സുഡോകു ഗ്രിഡും അക്ക ബട്ടണുകളും വിവിധ വലുപ്പത്തിലുള്ള സ്ക്രീനുകളോട് കൂടുതൽ നന്നായി പൊരുത്തപ്പെടുന്നു.
+• ഗ്രിഡിന്റെ വലുപ്പം, കളിച്ച സമയം, ബുദ്ധിമുട്ടിന്റെ തോത്, നില എന്നിവ അനുസരിച്ച് കളിയുടെ ചരിത്രം ഫിൽട്ടർ ചെയ്യാം.
+• ആദ്യമായി ഗെയിം തുറക്കുമ്പോൾ കാണിക്കുന്ന ഗൈഡ് പുതുക്കി.
+• വേഗത്തിൽ തുടർച്ചയായി ടാപ്പ് ചെയ്യുമ്പോൾ ചരിത്ര സ്ക്രീൻ ഒന്നിലധികം തവണ തുറക്കുന്ന പ്രശ്നം പരിഹരിച്ചു.
+</ml-IN>
+
+<mn-MN>
+• Сүдокүгийн самбар болон тоон товчлуурууд өөр өөр хэмжээтэй дэлгэцэд илүү сайн тохирно.
+• Тоглоомын түүхийг самбарын хэмжээ, тоглосон хугацаа, хүндрэлийн түвшин, төлөвөөр шүүж болно.
+• Тоглоомыг анх нээхэд гардаг зааврыг шинэчиллээ.
+• Хурдан дараалан товшиход түүхийн дэлгэц олон удаа нээгддэг алдааг заслаа.
+</mn-MN>
+
+<mr-IN>
+• सुडोकूचा पट आणि अंकांची बटणे आता वेगवेगळ्या आकारांच्या स्क्रीनवर अधिक चांगली बसतात.
+• पटाचा आकार, खेळण्याचा कालावधी, अवघडपणाची पातळी आणि स्थिती यांनुसार खेळाचा इतिहास फिल्टर करता येतो.
+• पहिल्यांदा गेम उघडल्यावर दिसणारे मार्गदर्शन अद्ययावत केले.
+• पटकन सलग टॅप केल्यावर इतिहासाची स्क्रीन अनेकदा उघडण्याची समस्या दुरुस्त केली.
+</mr-IN>
+
+<ms-MY>
+• Grid Sudoku dan butang nombor kini lebih sesuai dengan pelbagai saiz skrin.
+• Tapis sejarah permainan mengikut saiz grid, tempoh bermain, tahap kesukaran dan status.
+• Panduan yang dipaparkan ketika permainan dibuka buat kali pertama telah dikemas kini.
+• Kami membetulkan masalah skrin sejarah dibuka berulang kali apabila diketuk dengan pantas.
+</ms-MY>
+
+<my-MM>
+• ဆူဒိုကုကွက်နဲ့ ဂဏန်းခလုတ်တွေက မျက်နှာပြင်အရွယ်အစားအမျိုးမျိုးနဲ့ ပိုလိုက်ဖက်လာပါတယ်။
+• ကွက်အရွယ်အစား၊ ကစားချိန်၊ အခက်အခဲအဆင့်နဲ့ အခြေအနေအလိုက် ကစားမှတ်တမ်းကို စစ်ထုတ်နိုင်ပါတယ်။
+• ဂိမ်းကို ပထမဆုံးဖွင့်တဲ့အခါ ပြတဲ့ လမ်းညွှန်ကို မွမ်းမံထားပါတယ်။
+• မြန်မြန်ဆက်တိုက်နှိပ်တဲ့အခါ မှတ်တမ်းမျက်နှာပြင် အကြိမ်ကြိမ်ပွင့်တဲ့ ပြဿနာကို ပြင်ဆင်ထားပါတယ်။
+</my-MM>
+
+<ne-NP>
+• सुडोकुको ग्रिड र अङ्कका बटनहरू अब विभिन्न आकारका स्क्रिनमा अझ राम्ररी मिल्छन्।
+• ग्रिडको आकार, खेल्ने समय, कठिनाइ र स्थितिअनुसार खेलको इतिहास फिल्टर गर्न सकिन्छ।
+• पहिलो पटक खेल खोल्दा देखिने मार्गदर्शिका अद्यावधिक गरिएको छ।
+• छिटोछिटो ट्याप गर्दा इतिहासको स्क्रिन पटकपटक खुल्ने समस्या समाधान गरिएको छ।
+</ne-NP>
+
+<nl-NL>
+• Het sudokurooster en de cijfertoetsen passen zich beter aan verschillende schermformaten aan.
+• Filter je spelgeschiedenis op roosterformaat, speeltijd, moeilijkheidsgraad en status.
+• We hebben de uitleg vernieuwd die je ziet als je het spel voor het eerst opent.
+• We hebben een fout opgelost waardoor de geschiedenis meerdere keren opende als je snel achter elkaar tikte.
+</nl-NL>
+
+<no-NO>
+• Sudokubrettet og tallknappene tilpasser seg bedre til ulike skjermstørrelser.
+• Filtrer spillhistorikken etter brettstørrelse, spilletid, vanskelighetsgrad og status.
+• Vi har oppdatert veiledningen som vises første gang du åpner spillet.
+• Vi har rettet en feil som åpnet historikkskjermen flere ganger ved raske trykk.
+</no-NO>
+
+<pa>
+• ਸੁਡੋਕੂ ਦਾ ਗ੍ਰਿਡ ਅਤੇ ਅੰਕਾਂ ਦੇ ਬਟਨ ਹੁਣ ਵੱਖ-ਵੱਖ ਆਕਾਰਾਂ ਦੀਆਂ ਸਕ੍ਰੀਨਾਂ ’ਤੇ ਬਿਹਤਰ ਢੰਗ ਨਾਲ ਫਿੱਟ ਹੁੰਦੇ ਹਨ।
+• ਗ੍ਰਿਡ ਦੇ ਆਕਾਰ, ਖੇਡਣ ਦੇ ਸਮੇਂ, ਮੁਸ਼ਕਲ ਪੱਧਰ ਅਤੇ ਸਥਿਤੀ ਮੁਤਾਬਕ ਖੇਡ ਦਾ ਇਤਿਹਾਸ ਫਿਲਟਰ ਕਰੋ।
+• ਪਹਿਲੀ ਵਾਰ ਗੇਮ ਖੋਲ੍ਹਣ ’ਤੇ ਦਿਖਾਈ ਦੇਣ ਵਾਲੀ ਗਾਈਡ ਅੱਪਡੇਟ ਕੀਤੀ ਗਈ ਹੈ।
+• ਤੇਜ਼ੀ ਨਾਲ ਵਾਰ-ਵਾਰ ਟੈਪ ਕਰਨ ’ਤੇ ਇਤਿਹਾਸ ਦੀ ਸਕ੍ਰੀਨ ਕਈ ਵਾਰ ਖੁੱਲ੍ਹਣ ਦੀ ਸਮੱਸਿਆ ਠੀਕ ਕੀਤੀ ਗਈ ਹੈ।
+</pa>
+
+<pl-PL>
+• Plansza sudoku i przyciski z cyframi lepiej dopasowują się do różnych rozmiarów ekranu.
+• Historię rozgrywek można filtrować według rozmiaru planszy, czasu gry, poziomu trudności i statusu.
+• Odświeżyliśmy samouczek wyświetlany przy pierwszym uruchomieniu gry.
+• Naprawiliśmy błąd, przez który szybkie stuknięcia otwierały ekran historii kilka razy.
+</pl-PL>
+
+<pt-BR>
+• A grade do sudoku e os botões numéricos se adaptam melhor a diferentes tamanhos de tela.
+• Filtre o histórico de partidas por tamanho da grade, tempo de jogo, dificuldade e status.
+• Atualizamos o guia que aparece na primeira vez que você abre o jogo.
+• Corrigimos um erro que abria a tela do histórico várias vezes ao tocar rapidamente.
+</pt-BR>
+
+<pt-PT>
+• A grelha de sudoku e os botões numéricos adaptam-se melhor a ecrãs de vários tamanhos.
+• Filtra o histórico de partidas por tamanho da grelha, tempo de jogo, dificuldade e estado.
+• Atualizámos o guia apresentado quando abres o jogo pela primeira vez.
+• Corrigimos um erro que abria o ecrã do histórico várias vezes ao tocar rapidamente.
+</pt-PT>
+
+<rm>
+• Il champ da sudoku ed ils buttuns cun cifras s’adattan meglier a visurs da differentas grondezzas.
+• Ti pos filtrar la cronologia da las partidas tenor la grondezza dal champ, la durada dal gieu, il grad da difficultad ed il status.
+• Nus avain actualisà las instrucziuns che cumparan cun avrir il gieu per l’emprima giada.
+• Nus avain curregì ina errur che fascheva avrir la cronologia pliras giadas suenter contacts rapids.
+</rm>
+
+<ro>
+• Grila de sudoku și butoanele cu cifre se adaptează mai bine la diferite dimensiuni ale ecranului.
+• Filtrează istoricul partidelor după dimensiunea grilei, durata jocului, dificultate și stare.
+• Am actualizat ghidul afișat la prima deschidere a jocului.
+• Am remediat o eroare care deschidea ecranul cu istoricul de mai multe ori la atingeri rapide.
+</ro>
+
+<ru-RU>
+• Поле судоку и кнопки с цифрами лучше подстраиваются под разные размеры экрана.
+• Историю партий можно фильтровать по размеру поля, времени игры, сложности и статусу.
+• Обновили обучение при первом запуске.
+• Исправили ошибку, из-за которой экран истории открывался несколько раз при быстрых нажатиях.
+</ru-RU>
+
+<si-LK>
+• සුඩෝකු දැල සහ අංක බොත්තම් විවිධ තිර ප්‍රමාණවලට වඩා හොඳින් ගැළපේ.
+• දැලේ ප්‍රමාණය, ක්‍රීඩා කළ කාලය, දුෂ්කරතා මට්ටම සහ තත්ත්වය අනුව ක්‍රීඩා ඉතිහාසය පෙරහන් කළ හැකිය.
+• ක්‍රීඩාව පළමු වරට විවෘත කරන විට පෙන්වන මාර්ගෝපදේශය යාවත්කාලීන කළෙමු.
+• වේගයෙන් කිහිප වරක් තට්ටු කළ විට ඉතිහාස තිරය නැවත නැවත විවෘත වූ දෝෂය නිවැරදි කළෙමු.
+</si-LK>
+
+<sk>
+• Hracia mriežka a tlačidlá s číslami sa lepšie prispôsobujú rôznym veľkostiam obrazovky.
+• Históriu hier môžete filtrovať podľa veľkosti mriežky, času hrania, náročnosti a stavu.
+• Aktualizovali sme návod, ktorý sa zobrazí pri prvom spustení hry.
+• Opravili sme chybu, pri ktorej sa obrazovka s históriou pri rýchlom ťukaní otvorila viackrát.
+</sk>
+
+<sl>
+• Mreža sudokuja in številski gumbi se bolje prilagajajo različnim velikostim zaslona.
+• Zgodovino iger lahko filtrirate po velikosti mreže, času igranja, težavnosti in stanju.
+• Posodobili smo vodnik, ki se prikaže ob prvem zagonu igre.
+• Odpravili smo napako, zaradi katere se je ob hitrih zaporednih dotikih zaslon z zgodovino odprl večkrat.
+</sl>
+
+<sq>
+• Rrjeta e sudokut dhe butonat me numra përshtaten më mirë me madhësi të ndryshme ekrani.
+• Filtro historikun e lojërave sipas madhësisë së rrjetës, kohëzgjatjes së lojës, vështirësisë dhe statusit.
+• Kemi përditësuar udhëzuesin që shfaqet kur hap lojën për herë të parë.
+• Kemi rregulluar një gabim që e hapte disa herë ekranin e historikut pas prekjeve të shpejta.
+</sq>
+
+<sr>
+• Судоку табла и дугмад са бројевима боље се прилагођавају различитим величинама екрана.
+• Историју партија можете да филтрирате по величини табле, времену играња, тежини и статусу.
+• Ажурирали смо упутство које се приказује при првом покретању игре.
+• Исправили смо грешку због које се екран историје отварао више пута при брзим узастопним додирима.
+</sr>
+
+<sv-SE>
+• Sudokubrädet och sifferknapparna anpassar sig bättre till olika skärmstorlekar.
+• Filtrera spelhistoriken efter brädstorlek, speltid, svårighetsgrad och status.
+• Vi har uppdaterat guiden som visas första gången du öppnar spelet.
+• Vi har åtgärdat ett fel där snabba tryck öppnade historikskärmen flera gånger.
+</sv-SE>
+
+<sw>
+• Jedwali la Sudoku na vitufe vya nambari sasa vinaendana vizuri zaidi na ukubwa tofauti wa skrini.
+• Chuja historia ya michezo kwa ukubwa wa jedwali, muda wa kucheza, kiwango cha ugumu na hali.
+• Tumesasisha mwongozo unaoonekana unapofungua mchezo kwa mara ya kwanza.
+• Tumerekebisha hitilafu iliyosababisha skrini ya historia kufunguka mara kadhaa unapogusa kwa haraka mfululizo.
+</sw>
+
+<ta-IN>
+• சுடோகு கட்டமும் எண் பொத்தான்களும் வெவ்வேறு அளவுள்ள திரைகளுக்கு இப்போது சிறப்பாகப் பொருந்துகின்றன.
+• கட்டத்தின் அளவு, விளையாடிய நேரம், கடினத்தன்மை, நிலை ஆகியவற்றின் அடிப்படையில் விளையாட்டு வரலாற்றை வடிகட்டலாம்.
+• விளையாட்டை முதல் முறையாகத் திறக்கும்போது காட்டப்படும் வழிகாட்டி புதுப்பிக்கப்பட்டுள்ளது.
+• அடுத்தடுத்து வேகமாகத் தட்டும்போது வரலாற்றுத் திரை பலமுறை திறக்கும் சிக்கல் சரிசெய்யப்பட்டது.
+</ta-IN>
+
+<te-IN>
+• సుడోకు గ్రిడ్, సంఖ్యల బటన్లు ఇప్పుడు వేర్వేరు పరిమాణాల స్క్రీన్‌లకు మరింత బాగా సరిపోతాయి.
+• గ్రిడ్ పరిమాణం, ఆడిన సమయం, కఠినత స్థాయి, స్థితి ఆధారంగా ఆటల చరిత్రను ఫిల్టర్ చేయవచ్చు.
+• గేమ్‌ను మొదటిసారి తెరిచినప్పుడు కనిపించే మార్గదర్శిని నవీకరించాం.
+• వేగంగా వరుసగా ట్యాప్ చేస్తే చరిత్ర స్క్రీన్ పలుమార్లు తెరుచుకునే సమస్యను పరిష్కరించాం.
+</te-IN>
+
+<th>
+• ตารางซูโดกุและปุ่มตัวเลขปรับให้เข้ากับหน้าจอขนาดต่าง ๆ ได้ดีขึ้น
+• กรองประวัติการเล่นตามขนาดตาราง เวลาเล่น ระดับความยาก และสถานะได้แล้ว
+• ปรับปรุงคู่มือที่แสดงเมื่อเปิดเกมครั้งแรก
+• แก้ไขปัญหาที่หน้าประวัติเปิดซ้ำเมื่อแตะเร็ว ๆ ติดต่อกัน
+</th>
+
+<tr-TR>
+• Sudoku tahtası ve sayı düğmeleri farklı ekran boyutlarına daha iyi uyum sağlıyor.
+• Oyun geçmişini tahta boyutu, oynama süresi, zorluk ve duruma göre filtreleyebilirsiniz.
+• Oyunu ilk açtığınızda gösterilen rehberi yeniledik.
+• Hızlıca art arda dokunulduğunda geçmiş ekranının birden fazla kez açılmasına yol açan hatayı düzelttik.
+</tr-TR>
+
+<uk>
+• Поле судоку та кнопки з цифрами краще підлаштовуються під різні розміри екрана.
+• Історію партій можна фільтрувати за розміром поля, часом гри, складністю та статусом.
+• Оновили навчання під час першого запуску.
+• Виправили помилку, через яку екран історії відкривався кілька разів після швидких натискань.
+</uk>
+
+<ur>
+• سوڈوکو کا گرڈ اور نمبروں کے بٹن اب مختلف سائز کی اسکرینوں پر بہتر انداز میں فٹ ہوتے ہیں۔
+• گیم کی ہسٹری کو گرڈ کے سائز، کھیلنے کے وقت، مشکل کی سطح اور حالت کے مطابق فلٹر کریں۔
+• پہلی بار گیم کھولنے پر دکھائی دینے والی گائیڈ کو اپ ڈیٹ کیا گیا ہے۔
+• تیزی سے بار بار ٹیپ کرنے پر ہسٹری کی اسکرین کئی مرتبہ کھلنے کی خرابی درست کر دی گئی ہے۔
+</ur>
+
+<vi>
+• Lưới Sudoku và các nút số hiển thị phù hợp hơn trên nhiều kích thước màn hình.
+• Lọc lịch sử chơi theo kích thước lưới, thời gian chơi, độ khó và trạng thái.
+• Đã cập nhật phần hướng dẫn hiển thị khi mở trò chơi lần đầu.
+• Đã sửa lỗi màn hình lịch sử mở nhiều lần khi chạm nhanh liên tiếp.
+</vi>
+
+<zh-CN>
+• 数独棋盘和数字按钮能更好地适配不同尺寸的屏幕。
+• 可按棋盘大小、游戏时长、难度和状态筛选游戏记录。
+• 更新了首次启动游戏时显示的新手指南。
+• 修复了快速连续点击时重复打开历史记录页面的问题。
+</zh-CN>
+
+<zh-HK>
+• 數獨棋盤和數字按鈕更適合不同大小的螢幕。
+• 可按棋盤大小、遊玩時間、難度和狀態篩選遊戲紀錄。
+• 更新了首次開啟遊戲時顯示的新手指南。
+• 修正了快速連續點按時重複開啟遊戲紀錄頁面的問題。
+</zh-HK>
+
+<zh-TW>
+• 數獨盤面和數字按鈕可更好地配合不同尺寸的螢幕。
+• 可依盤面大小、遊玩時間、難度和狀態篩選遊戲紀錄。
+• 更新了首次開啟遊戲時顯示的新手教學。
+• 修正快速連點時重複開啟遊戲紀錄頁面的問題。
+</zh-TW>
