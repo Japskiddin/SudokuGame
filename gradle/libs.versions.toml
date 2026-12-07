@@ -48,8 +48,8 @@ android-compileSdk = "37"
 android-compileSdkMinor = "1"
 android-targetSdk = "37"
 
-app-versionName = "1.0.11"
-app-versionCode = "17"
+app-versionName = "1.1.0"
+app-versionCode = "18"
 
 jvm = "21"
 
