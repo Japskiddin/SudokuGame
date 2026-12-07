@@ -99,7 +99,7 @@ public class HomeViewModel(
     }
 
     private fun showHistory() {
-        appNavigator.tryNavigateTo(Destination.History())
+        appNavigator.tryNavigateTo(Destination.History(), isSingleTop = true)
     }
 
     private fun closeError() {
