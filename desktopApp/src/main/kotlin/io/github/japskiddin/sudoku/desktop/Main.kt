@@ -13,9 +13,7 @@ import org.jetbrains.compose.resources.stringResource
 import java.io.File
 
 fun main() {
-    val dataDirectory = File(System.getProperty("user.home"), ".sudoku").apply {
-        check(isDirectory || mkdirs()) { "Cannot create Sudoku data directory: $this" }
-    }
+    val dataDirectory = prepareDesktopDataDirectory()
     val graph = createGraphFactory<AppGraph.Factory>().create(
         database = SudokuDatabase(File(dataDirectory, "sudoku").absolutePath),
         settingsDatastore = SettingsDatastore(File(dataDirectory, "settings.preferences_pb")),

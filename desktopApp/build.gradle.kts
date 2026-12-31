@@ -13,6 +13,7 @@ dependencies {
     implementation(projects.core.ui)
     implementation(libs.compose.ui)
     implementation(libs.compose.foundation)
+    testImplementation(kotlin("test"))
 }
 
 val appVersion = libs.versions.app.versionName.get()

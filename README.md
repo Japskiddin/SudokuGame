@@ -29,9 +29,13 @@ On Windows, use `gradlew.bat` in place of `./gradlew`.
 ./gradlew :desktopApp:run
 ```
 
-The APK is written to `androidApp/build/outputs/apk/debug/`. Desktop data is stored
-in `~/.sudoku/`: the Room database is named `sudoku`, and preferences are stored in
-`settings.preferences_pb`.
+The APK is written to `androidApp/build/outputs/apk/debug/`. Desktop stores the Room
+database in `sudoku` and preferences in `settings.preferences_pb`.
+
+On Windows, both files are in `%LOCALAPPDATA%\Japskiddin\Sudoku`. If
+`LOCALAPPDATA` is unset, the location is `%USERPROFILE%\AppData\Local\Japskiddin\Sudoku`.
+The first Windows launch after updating moves the previous `~/.sudoku/` directory
+when the new location is absent. On macOS and Linux, the data directory is `~/.sudoku/`.
 
 ## Project layout
 
